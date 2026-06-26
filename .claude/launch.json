@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "aso-web",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "aso", "web", "--port", "8765"],
+      "port": 8765
+    }
+  ]
+}

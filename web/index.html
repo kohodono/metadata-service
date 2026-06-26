@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>aso-service</title>
+<style>
+  :root {
+    /* light theme tokens */
+    --bg:#f5f6f8; --surface:#ffffff; --surface-2:#f3f5f7; --inset:#f8fafc;
+    --border:#e5e8ec; --border-strong:#d6dbe1;
+    --text:#1b1f27; --text-2:#586172; --text-3:#8b95a5;
+    --accent:#3b5bdb; --accent-weak:#eef2ff; --accent-hover:#324bc0;
+    --ok:#0f7a34; --ok-bg:#e9f6ed;
+    --warn:#9a6a00; --warn-bg:#fdf3da; --warn-border:#efdca0;
+    --add-fg:#0f7a34; --add-bg:#e9f6ed; --add-border:#aedcba;
+    --del-fg:#b42318; --del-bg:#fdeceb; --del-border:#f2c0bb;
+    --shadow:0 1px 2px rgba(20,30,50,.05), 0 1px 3px rgba(20,30,50,.06);
+    --radius:10px;
+    --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  * { box-sizing:border-box; }
+  html,body { height:100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         -webkit-font-smoothing:antialiased; }
+
+  /* top bar */
+  header { display:flex; align-items:center; gap:10px; padding:0 18px; height:54px;
+           background:var(--surface); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:10; }
+  .brand { font-weight:700; font-size:15px; letter-spacing:-.2px; margin-right:8px; }
+  .brand .dot { color:var(--accent); }
+  header label { color:var(--text-3); font-size:12px; }
+  select { appearance:none; background:var(--surface); color:var(--text); border:1px solid var(--border-strong);
+           border-radius:8px; padding:6px 28px 6px 10px; font:inherit; cursor:pointer;
+           background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238b95a5' fill='none' stroke-width='1.5'/%3E%3C/svg%3E");
+           background-repeat:no-repeat; background-position:right 10px center; }
+  .spacer { flex:1; }
+  .status { color:var(--text-3); font-size:12.5px; }
+  button { font:inherit; cursor:pointer; border-radius:8px; border:1px solid var(--border-strong);
+           background:var(--surface); color:var(--text); padding:7px 12px; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  button.primary:hover { background:var(--accent-hover); }
+  button:disabled { opacity:.55; cursor:default; }
+
+  .layout { display:grid; grid-template-columns:280px 1fr; height:calc(100vh - 54px); }
+
+  /* sidebar */
+  .side { border-right:1px solid var(--border); overflow:auto; background:var(--surface); }
+  .side h3 { font-size:11px; text-transform:uppercase; letter-spacing:.7px; color:var(--text-3);
+             margin:16px 16px 6px; font-weight:600; }
+  .loc { display:flex; align-items:center; gap:10px; padding:9px 16px; cursor:pointer; border-left:3px solid transparent; }
+  .loc:hover { background:var(--surface-2); }
+  .loc.sel { background:var(--accent-weak); border-left-color:var(--accent); }
+  .loc .name { font-weight:600; font-size:13.5px; }
+  .loc .sub { color:var(--text-3); font-size:11.5px; font-family:var(--mono); margin-left:auto; }
+  .sdot { width:7px; height:7px; border-radius:50%; flex:none; }
+  .sdot.ok { background:var(--ok); } .sdot.warn { background:var(--warn); }
+  .leakcard { margin:14px; padding:12px 14px; background:var(--warn-bg); border:1px solid var(--warn-border);
+              border-radius:var(--radius); color:#6b4e00; font-size:12.5px; line-height:1.6; }
+  .leakcard b { display:block; text-transform:uppercase; letter-spacing:.5px; font-size:10.5px; margin-bottom:6px; color:#8a6a12; }
+
+  /* main */
+  main { overflow:auto; padding:22px 26px 60px; }
+  .canvas { max-width:880px; margin:0 auto; }
+  .lochead { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+  .lochead h1 { font-size:22px; margin:0; letter-spacing:-.3px; }
+  .pill { font-size:11.5px; font-weight:600; padding:3px 9px; border-radius:20px; }
+  .pill.ok { background:var(--ok-bg); color:var(--ok); }
+  .pill.warn { background:var(--warn-bg); color:var(--warn); }
+
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+          box-shadow:var(--shadow); margin-bottom:16px; overflow:hidden; }
+  .card .top { display:flex; align-items:center; gap:10px; padding:13px 18px 10px; }
+  .card .top .ftitle { flex:1; }
+  .card .ftitle { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.6px; color:var(--text-2); }
+  .meter { display:flex; align-items:center; gap:8px; }
+  .meter .count { font-family:var(--mono); font-size:12px; color:var(--text-3); }
+  .meter .count.over { color:var(--del-fg); font-weight:600; }
+  .bar { width:70px; height:5px; border-radius:3px; background:var(--surface-2); overflow:hidden; }
+  .bar > i { display:block; height:100%; background:var(--accent); }
+  .bar > i.over { background:var(--del-fg); }
+
+  .ba { padding:2px 18px 14px; }
+  .row { display:grid; grid-template-columns:64px 1fr; gap:10px; align-items:baseline; padding:5px 0; }
+  .row .lab { font-size:10.5px; text-transform:uppercase; letter-spacing:.5px; color:var(--text-3); }
+  .val { font-family:var(--mono); font-size:14.5px; }
+  .val.cur { color:var(--text-3); }
+  .val.prop { color:var(--text); font-weight:600; }
+
+  .copy-btn { flex:none; display:inline-flex; align-items:center; justify-content:center;
+              width:28px; height:28px; padding:0; border:1px solid var(--border-strong);
+              border-radius:7px; background:var(--surface-2); color:var(--text-3);
+              cursor:pointer; transition:all .12s; }
+  .copy-btn:hover { background:var(--accent-weak); color:var(--accent); border-color:var(--accent); }
+  .copy-btn.copied { background:var(--ok-bg); color:var(--ok); border-color:var(--add-border); }
+  .copy-btn svg { width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .copy-btn .check { display:none; }
+  .copy-btn.copied .clip { display:none; }
+  .copy-btn.copied .check { display:block; }
+
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { font-family:var(--mono); font-size:12.5px; padding:2px 9px; border-radius:6px;
+          border:1px solid var(--border-strong); background:var(--inset); color:var(--text-2); }
+  .chip.add { background:var(--add-bg); border-color:var(--add-border); color:var(--add-fg); }
+  .chip.del { background:var(--del-bg); border-color:var(--del-border); color:var(--del-fg); text-decoration:line-through; }
+  .kwnote { color:var(--text-3); font-size:12px; margin-top:9px; font-family:var(--mono); }
+  .legend { display:flex; gap:14px; font-size:11px; color:var(--text-3); margin-top:10px; }
+  .legend i { display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:4px; vertical-align:-1px; }
+
+  .why { display:flex; gap:10px; padding:12px 18px; background:var(--inset); border-top:1px solid var(--border); }
+  .why .k { font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; color:var(--accent);
+            flex:none; padding-top:2px; }
+  .why .t { color:var(--text-2); font-size:13px; line-height:1.6; flex:1; }
+  .why .t ul { margin:0; padding-left:0; list-style:none; }
+  .why .t li { position:relative; padding-left:16px; margin:3px 0; }
+  .why .t li::before { content:""; position:absolute; left:3px; top:9px; width:5px; height:5px; border-radius:50%;
+                       background:var(--accent); opacity:.55; }
+  .why .t p { margin:4px 0; }
+  .why .t strong { color:var(--text); font-weight:650; }
+
+  .rejected { color:var(--text-3); font-size:12.5px; margin:4px 2px 18px; }
+  details.trace { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); }
+  details.trace summary { cursor:pointer; padding:13px 18px; font-weight:600; font-size:13px; color:var(--text-2); }
+  .tracebody { padding:10px 14px 14px; border-top:1px solid var(--border); max-height:480px; overflow:auto; background:var(--inset); }
+  .tentry { border-radius:8px; padding:8px 11px; margin:8px 0; font-size:12.5px; line-height:1.55; }
+  .tentry .tag { font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:.6px;
+                 display:inline-block; padding:1px 6px; border-radius:4px; margin-bottom:5px; }
+  .tentry.think { background:#fbfcfe; border:1px solid var(--border); color:var(--text-2); }
+  .tentry.think .tag { background:#eef1f6; color:var(--text-3); }
+  .tentry.tool { background:var(--accent-weak); border:1px solid #d8e0fb; }
+  .tentry.tool .tag { background:var(--accent); color:#fff; }
+  .tentry.tool code { font-family:var(--mono); font-size:11.5px; color:#27305c; word-break:break-word; }
+  .empty { color:var(--text-3); text-align:center; padding:80px 20px; }
+
+  /* pending locale rows + spinner */
+  .loc.pending { cursor:default; color:var(--text-3); }
+  .spin { width:12px; height:12px; border-radius:50%; flex:none;
+          border:2px solid var(--border-strong); border-top-color:var(--accent); animation:spin .7s linear infinite; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .loc .state { margin-left:auto; font-size:11px; color:var(--text-3); }
+  .errbar { margin:14px; padding:10px 14px; background:var(--del-bg); border:1px solid var(--del-border);
+            border-radius:var(--radius); color:var(--del-fg); font-size:12.5px; white-space:pre-wrap; }
+  .runmeta { color:var(--text-3); font-size:11.5px; margin:-8px 0 14px; }
+
+  /* modal */
+  .scrim { position:fixed; inset:0; background:rgba(20,28,45,.32); display:none; align-items:center; justify-content:center; z-index:50; }
+  .scrim.open { display:flex; }
+  .modal { background:var(--surface); border:1px solid var(--border); border-radius:14px; width:380px; max-width:92vw;
+           box-shadow:0 12px 40px rgba(20,30,60,.22); padding:20px 22px; }
+  .modal h2 { margin:0 0 16px; font-size:17px; }
+  .field { margin-bottom:14px; }
+  .field label { display:block; font-size:11px; text-transform:uppercase; letter-spacing:.5px; color:var(--text-3); margin-bottom:5px; }
+  .field select { width:100%; }
+  .modal .actions { display:flex; justify-content:flex-end; gap:8px; margin-top:20px; }
+  .seg { display:flex; gap:6px; }
+  .seg button { flex:1; padding:7px 0; }
+  .seg button.on { background:var(--accent-weak); border-color:var(--accent); color:var(--accent); font-weight:600; }
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">aso<span class="dot">·</span>service</span>
+  <label>app</label><select id="app"></select>
+  <label>run</label><select id="run"></select>
+  <div class="spacer"></div>
+  <span id="status" class="status"></span>
+  <button id="new" class="primary">+ New run</button>
+</header>
+
+<div class="layout">
+  <aside class="side">
+    <h3>Locales</h3>
+    <div id="loclist"></div>
+    <div id="leaks"></div>
+  </aside>
+  <main><div class="canvas" id="detail"><div class="empty">Select a locale to review its proposal.</div></div></main>
+</div>
+
+<div class="scrim" id="scrim">
+  <div class="modal">
+    <h2>New run</h2>
+    <div class="field"><label>App</label><select id="m-app"></select></div>
+    <div class="field"><label>Base release (read current metadata from)</label><select id="m-version"></select></div>
+    <div class="field"><label>Model</label>
+      <div class="seg" id="m-model">
+        <button data-v="sonnet" class="on">Sonnet</button>
+        <button data-v="opus">Opus</button>
+      </div>
+    </div>
+    <div class="field"><label>Parallel locales</label>
+      <div class="seg" id="m-conc">
+        <button data-v="2">2</button><button data-v="4" class="on">4</button>
+        <button data-v="6">6</button><button data-v="8">8</button>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="m-cancel">Cancel</button>
+      <button id="m-run" class="primary">Run all locales</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const api = (p,o) => fetch(p,o).then(r=>r.json());
+const esc = s => (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const bold = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+let cur = { app:null, run:null, locale:null, timer:null };
+
+// Copy to clipboard — toggles to a check icon for 1.8 s
+function copyText(btn, text){
+  navigator.clipboard.writeText(text).then(()=>{
+    btn.classList.add('copied');
+    setTimeout(()=>btn.classList.remove('copied'), 1800);
+  });
+}
+const _ICON_CLIP = `<svg class="clip" viewBox="0 0 16 16"><rect x="5" y="2" width="8" height="11" rx="1.5"/><path d="M3 4.5A1.5 1.5 0 0 0 1.5 6v7A1.5 1.5 0 0 0 3 14.5h6a1.5 1.5 0 0 0 1.5-1.5"/></svg>`;
+const _ICON_CHECK = `<svg class="check" viewBox="0 0 16 16"><polyline points="2.5,8.5 6,12 13.5,4"/></svg>`;
+function copyBtn(id, val){
+  return `<button class="copy-btn" title="Copy" data-copy="${id}" data-val="${esc(val)}" onclick="copyText(this,this.dataset.val)">${_ICON_CLIP}${_ICON_CHECK}</button>`;
+}
+
+// renderer: accepts an array of bullet strings, or markdown-ish text. **bold** supported.
+function rich(text){
+  if(!text) return '';
+  if(Array.isArray(text)){
+    if(!text.length) return '';
+    return '<ul>'+text.map(t=>`<li>${bold(t)}</li>`).join('')+'</ul>';
+  }
+  const lines = String(text).split('\n');
+  let html='', inUl=false;
+  const closeUl = () => { if(inUl){ html+='</ul>'; inUl=false; } };
+  for(const raw of lines){
+    const line = raw.trim();
+    if(/^[-•]\s+/.test(line)){
+      if(!inUl){ html+='<ul>'; inUl=true; }
+      html += `<li>${bold(line.replace(/^[-•]\s+/,''))}</li>`;
+    } else if(line){ closeUl(); html += `<p>${bold(line)}</p>`; }
+  }
+  closeUl();
+  return html;
+}
+
+// split a captured trace ("THINK: …\n\nTOOL: …") into labeled blocks
+function renderTrace(text){
+  if(!text) return '(none)';
+  const parts = String(text).replace(/^#.*\n/,'').split(/\n\n(?=THINK:|TOOL:)/);
+  return parts.map(p => {
+    const t = p.trim();
+    if(t.startsWith('TOOL:')) return `<div class="tentry tool"><span class="tag">tool</span><code>${esc(t.slice(5).trim())}</code></div>`;
+    if(t.startsWith('THINK:')) return `<div class="tentry think"><span class="tag">thinking</span>${esc(t.slice(6).trim())}</div>`;
+    return t ? `<div class="tentry think">${esc(t)}</div>` : '';
+  }).join('');
+}
+
+async function init(){
+  const {apps} = await api('/api/apps');
+  $('#app').innerHTML = apps.map(a=>`<option>${a}</option>`).join('');
+  $('#app').onchange = ()=>loadApp($('#app').value);
+  $('#run').onchange = ()=>loadRun(cur.app,$('#run').value);
+  $('#new').onclick = openRunModal;
+  if(apps.length) await loadApp(apps[0]);
+}
+async function loadApp(a){
+  cur.app=a;
+  const {runs}=await api(`/api/apps/${a}/runs`);
+  $('#run').innerHTML = runs.map(r=>`<option>${r}</option>`).join('');
+  if(runs.length) await loadRun(a,runs[0]);
+  else { $('#loclist').innerHTML=''; $('#detail').innerHTML='<div class="empty">No runs yet — click + New run.</div>'; }
+}
+function runSummaryHTML(d){
+  const prog = d.finished ? `${(d.locales||[]).length} locales done`
+                          : `running ${d.done.length}/${d.requested.length||'?'}`;
+  const bits = [d.model && `model ${d.model}`, d.base_version && `release ${d.base_version}`, prog].filter(Boolean);
+  return `<div class="empty">
+    <div style="font-size:16px;color:var(--text);margin-bottom:6px">${d.run}</div>
+    <div>${bits.join('  ·  ')}</div>
+    ${d.error?`<div class="errbar" style="text-align:left;margin:18px auto 0;max-width:640px">Run error:\n${esc(d.error)}</div>`:''}
+    <div style="margin-top:16px;color:var(--text-3)">${d.finished?'Select a locale to review its proposal.':'Locales appear on the left as they finish.'}</div>
+  </div>`;
+}
+async function loadRun(a,r){
+  cur.run=r; cur.locale=null;
+  const apply = d => { renderList(d); renderLeaks(d.leaks);
+    if(!cur.locale) $('#detail').innerHTML = runSummaryHTML(d);
+    $('#status').textContent = d.finished ? '' : `running ${d.done.length}/${d.requested.length||'?'}`; };
+  const d=await api(`/api/apps/${a}/runs/${r}`);
+  apply(d);
+  clearInterval(cur.timer);
+  if(!d.finished){
+    cur.timer=setInterval(async()=>{
+      const x=await api(`/api/apps/${a}/runs/${r}`);
+      apply(x);
+      if(x.finished) clearInterval(cur.timer);
+    },4000);
+  }
+}
+function renderList(d){
+  const done = Object.fromEntries((d.locales||[]).map(l=>[l.locale,l]));
+  const order = (d.requested && d.requested.length) ? d.requested : (d.locales||[]).map(l=>l.locale);
+  $('#loclist').innerHTML = order.map(loc=>{
+    const l = done[loc];
+    if(l) return `
+      <div class="loc ${loc===cur.locale?'sel':''}" data-loc="${loc}">
+        <span class="sdot ${l.ok?'ok':'warn'}"></span>
+        <span class="name">${loc}</span>
+        <span class="sub">${l.keywords_len}/100</span>
+      </div>`;
+    return `<div class="loc pending"><span class="spin"></span><span class="name">${loc}</span><span class="state">${d.finished?'—':'working…'}</span></div>`;
+  }).join('') || '<div class="loc pending"><span class="spin"></span><span class="name">starting…</span></div>';
+  document.querySelectorAll('.loc[data-loc]').forEach(e=>e.onclick=()=>loadLocale(e.dataset.loc));
+}
+function renderLeaks(md){
+  if(!md || /-\s*none/.test(md)){ $('#leaks').innerHTML=''; return; }
+  const body = esc(md.replace(/^#.*\n/,'').trim());
+  $('#leaks').innerHTML = `<div class="leakcard"><b>Same-language leak check</b>${body}</div>`;
+}
+function meter(len,limit){
+  const pct=Math.min(100,Math.round(len/limit*100)), over=len>limit;
+  return `<div class="meter"><span class="count ${over?'over':''}">${len} / ${limit}</span>
+          <span class="bar"><i class="${over?'over':''}" style="width:${pct}%"></i></span></div>`;
+}
+function fieldCard(name,limit,curVal,propVal,len,why){
+  const slug = name.toLowerCase();
+  return `<div class="card">
+    <div class="top"><span class="ftitle">${name}</span>${meter(len,limit)}${propVal?copyBtn(slug,propVal):''}</div>
+    <div class="ba">
+      <div class="row"><span class="lab">Current</span><span class="val cur">${esc(curVal)||'—'}</span></div>
+      <div class="row"><span class="lab">Proposed</span><span class="val prop">${esc(propVal)||'—'}</span></div>
+    </div>
+    ${why?`<div class="why"><span class="k">Why</span><div class="t">${rich(why)}</div></div>`:''}
+  </div>`;
+}
+function kwCard(curStr,propStr,dropped,len,why){
+  const c=new Set((curStr||'').split(',').map(s=>s.trim()).filter(Boolean));
+  const p=(propStr||'').split(',').map(s=>s.trim()).filter(Boolean);
+  const pSet=new Set(p);
+  const proposed=p.map(k=>`<span class="chip ${c.has(k)?'':'add'}">${esc(k)}</span>`).join('');
+  const removed=[...c].filter(k=>!pSet.has(k)).map(k=>`<span class="chip del">${esc(k)}</span>`).join('');
+  return `<div class="card">
+    <div class="top"><span class="ftitle">Keywords</span>${meter(len,100)}${propStr?copyBtn('keywords',propStr):''}</div>
+    <div class="ba">
+      <div class="chips">${proposed}${removed}</div>
+      <div class="legend"><span><i style="background:var(--add-bg);border:1px solid var(--add-border)"></i>added</span>
+        <span><i style="background:var(--inset);border:1px solid var(--border-strong)"></i>kept</span>
+        <span><i style="background:var(--del-bg);border:1px solid var(--del-border)"></i>removed</span></div>
+      ${dropped&&dropped.length?`<div class="kwnote">dropped (overflow): ${esc(dropped.join(', '))}</div>`:''}
+    </div>
+    ${why?`<div class="why"><span class="k">Why</span><div class="t">${rich(why)}</div></div>`:''}
+  </div>`;
+}
+async function loadLocale(loc){
+  cur.locale=loc;
+  document.querySelectorAll('.loc[data-loc]').forEach(e=>e.classList.toggle('sel',e.dataset.loc===loc));
+  const d=await api(`/api/apps/${cur.app}/runs/${cur.run}/locales/${loc}`);
+  const cm=d.current||{}, pr=d.proposed||{}, v=d.validation||{}, R=d.reasoning||{};
+  const kwWhy = R.keywords || d.rationale || '';
+  $('#detail').innerHTML = `
+    <div class="lochead">
+      <h1>${loc}</h1>
+      ${v.ok?'<span class="pill ok">valid</span>':'<span class="pill warn">'+esc((v.issues||[]).join('; '))+'</span>'}
+    </div>
+    ${fieldCard('Title',30,cm.name,pr.title,v.title_len,R.title)}
+    ${fieldCard('Subtitle',30,cm.subtitle,pr.subtitle,v.subtitle_len,R.subtitle)}
+    ${kwCard(cm.keywords,pr.keywords,pr.dropped_overflow,v.keywords_len,kwWhy)}
+    ${d.rejected_offlimits&&d.rejected_offlimits.length?`<div class="rejected">Rejected for honesty: ${esc(d.rejected_offlimits.join(', '))}</div>`:''}
+    <details class="trace"><summary>Agent reasoning trace — thinking + tool calls</summary><div class="tracebody">${renderTrace(d.reasoning_trace)}</div></details>
+  `;
+}
+// --- New run modal ---
+function segValue(id){ return document.querySelector(`#${id} button.on`)?.dataset.v; }
+function wireSeg(id){ document.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(`#${id} button`).forEach(x=>x.classList.remove('on')); b.classList.add('on'); }); }
+
+async function loadVersions(appName){
+  const sel=$('#m-version'); sel.innerHTML='<option>loading…</option>';
+  try {
+    const {versions}=await api(`/api/apps/${appName}/versions`);
+    sel.innerHTML = versions.map(v=>`<option value="${v.version}">${v.version} — ${v.state}</option>`).join('')
+                    || '<option value="">(latest)</option>';
+  } catch { sel.innerHTML='<option value="">(latest)</option>'; }
+}
+async function openRunModal(){
+  const {apps}=await api('/api/apps');
+  $('#m-app').innerHTML = apps.map(a=>`<option ${a===cur.app?'selected':''}>${a}</option>`).join('');
+  $('#m-app').onchange=()=>loadVersions($('#m-app').value);
+  await loadVersions($('#m-app').value);
+  $('#scrim').classList.add('open');
+}
+async function submitRun(){
+  const appName=$('#m-app').value;
+  const body={ model:segValue('m-model'), concurrency:Number(segValue('m-conc')), base_version:$('#m-version').value||null };
+  $('#m-run').disabled=true; $('#m-run').textContent='starting…';
+  const res=await api(`/api/apps/${appName}/runs`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  $('#m-run').disabled=false; $('#m-run').textContent='Run all locales';
+  $('#scrim').classList.remove('open');
+  if(appName!==cur.app){ cur.app=appName; $('#app').value=appName; }
+  const {runs}=await api(`/api/apps/${appName}/runs`);
+  $('#run').innerHTML=runs.map(r=>`<option ${r===res.run?'selected':''}>${r}</option>`).join('');
+  await loadRun(appName,res.run);
+}
+wireSeg('m-model'); wireSeg('m-conc');
+$('#m-cancel').onclick=()=>$('#scrim').classList.remove('open');
+$('#m-run').onclick=submitRun;
+$('#scrim').onclick=e=>{ if(e.target.id==='scrim') $('#scrim').classList.remove('open'); };
+init();
+</script>
+</body>
+</html>

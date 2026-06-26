@@ -1,0 +1,37 @@
+[project]
+name = "aso-service"
+version = "0.1.0"
+description = "Multi-app App Store Optimization service: research, propose, diff, and (on approval) push App Store metadata."
+requires-python = ">=3.11"
+dependencies = [
+    "pyjwt[crypto]>=2.8.0",
+    "requests>=2.31.0",
+    "snowballstemmer>=2.2.0",
+    "python-dotenv>=1.0.0",
+    "anyio>=4.0.0",
+]
+
+[project.optional-dependencies]
+agent = [
+    "claude-agent-sdk>=0.1.0",
+]
+web = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.29.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+aso = "aso.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["aso"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

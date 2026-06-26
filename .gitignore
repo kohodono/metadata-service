@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Per-run artifacts may contain unpublished metadata
+runs/
+
+# Never commit secrets
+.secret/
+*.p8
+/.env
+/apps.toml

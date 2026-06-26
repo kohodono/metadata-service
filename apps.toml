@@ -1,0 +1,22 @@
+# App registry. One entry per app the service manages.
+#
+# source_path: absolute local path to the app's repo (read-only; the agent greps
+#              its source to build the honest feature inventory).
+# secrets:     where to read API credentials from. Either point at the app repo's
+#              own .secret/ dir, or centralize in this repo's .secret/.
+
+[waverate]
+asc_app_id            = "6762268275"
+appfigures_product_id = "338539449760"
+applyra_app_id        = ""   # fill in: Applyra internal app id (numeric)
+bundle_id             = "com.kohodono-ar.waverate"
+source_path           = "/Users/kohodono/PycharmProjects/currency-converter"
+ios_glob              = "apps/ios/CurrencyConverter/**/*.swift"
+android_glob          = "apps/android/**/res/values*/strings.xml"
+locales = [
+    "en-US", "en-CA", "es-ES", "es-MX", "de-DE",
+    "fr-FR", "fr-CA", "pt-BR", "ru", "ja", "ko", "zh-Hans",
+]
+
+# Secrets are read from .env using the app-name prefix: WAVERATE_ASC_ISSUER_ID, etc.
+# See .env (gitignored). No secrets belong in this file.
