@@ -14,7 +14,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from aso.engine.indexing import _stem_word, _stemmer, _words, is_cjk, lang_of
+from aso.engine.indexing import _stem_word, _stemmer, _words, is_substring_indexed, lang_of
 
 
 def language_clusters(locales: list[str]) -> dict[str, list[str]]:
@@ -28,8 +28,8 @@ def language_clusters(locales: list[str]) -> dict[str, list[str]]:
 
 def _titlesub_terms(locale: str, title: str, subtitle: str) -> set[str]:
     blob = f"{title or ''} {subtitle or ''}"
-    if is_cjk(locale):
-        # crude: split CJK title/subtitle on separators into comparable units
+    if is_substring_indexed(locale):
+        # crude: split spaceless (CJK/Thai) title/subtitle on separators into comparable units
         for sep in ("·", "・", "/", ",", "，", " "):
             blob = blob.replace(sep, "\n")
         return {t.strip() for t in blob.split("\n") if t.strip()}

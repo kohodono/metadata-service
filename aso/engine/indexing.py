@@ -10,8 +10,9 @@ auto-combines individual keywords with title/subtitle words at query time. So:
     its words isn't already indexed — Apple combines single keywords for you.
 
 This module makes those rules deterministic, so the agent proposes and the code
-enforces. Latin/Cyrillic locales are stemmed via Snowball; CJK locales (zh/ja/ko)
-have no stemmer, so dedup falls back to exact-token + substring matching.
+enforces. Latin/Cyrillic locales are stemmed via Snowball; spaceless scripts
+(CJK zh/ja/ko + Thai) have no stemmer, so dedup falls back to exact-token +
+substring matching.
 """
 
 from __future__ import annotations
@@ -30,8 +31,13 @@ _SNOWBALL = {
     "en": "english", "es": "spanish", "de": "german", "fr": "french",
     "pt": "portuguese", "ru": "russian", "it": "italian", "nl": "dutch",
     "sv": "swedish", "no": "norwegian", "da": "danish", "fi": "finnish",
-    "tr": "turkish",
+    "tr": "turkish", "id": "indonesian",
 }
+# Scripts Apple indexes without whitespace tokenization: CJK has no spaces, and
+# Thai writes words contiguously too. For these we have no useful stemmer, so
+# dedup/overlap falls back to exact-token + substring matching (see stem_key /
+# _title_sub_index) instead of word stemming.
+_SUBSTRING_LANGS = {"zh", "ja", "ko", "th"}
 _WORD_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
 
 
@@ -39,8 +45,8 @@ def lang_of(locale: str) -> str:
     return locale.split("-")[0].lower()
 
 
-def is_cjk(locale: str) -> bool:
-    return lang_of(locale) in {"zh", "ja", "ko"}
+def is_substring_indexed(locale: str) -> bool:
+    return lang_of(locale) in _SUBSTRING_LANGS
 
 
 def _stemmer(locale: str):
@@ -67,10 +73,10 @@ def stem_key(locale: str, keyword: str) -> str:
     """Canonical stem of a keyword (whole phrase) for equality comparison.
 
     Non-CJK: stem each word, join sorted — so "exchange rate" == "rate exchange"
-    and singular/plural collapse. CJK: identity (lowercased), no stemming.
+    and singular/plural collapse. Spaceless (CJK/Thai): identity (lowercased), no stemming.
     """
     keyword = keyword.strip()
-    if is_cjk(locale):
+    if is_substring_indexed(locale):
         return keyword.lower()
     st = _stemmer(locale)
     ws = _words(keyword)
@@ -82,7 +88,7 @@ def stem_key(locale: str, keyword: str) -> str:
 
 def _title_sub_index(locale: str, title: str, subtitle: str):
     """Return a membership test for 'is this keyword already in title/subtitle'."""
-    if is_cjk(locale):
+    if is_substring_indexed(locale):
         blob = f"{title or ''} {subtitle or ''}"
         return lambda kw: kw.strip() and kw.strip() in blob
     st = _stemmer(locale)
@@ -151,7 +157,7 @@ def analyze_keywords(locale: str, title: str, subtitle: str, keyword_field: str)
             dupes.append(kw)
         else:
             seen[key] = kw
-        if not is_cjk(locale) and " " in kw:
+        if not is_substring_indexed(locale) and " " in kw:
             multiword.append(kw)
 
     length = len(keyword_field or "")

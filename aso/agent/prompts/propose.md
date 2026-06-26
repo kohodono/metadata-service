@@ -15,8 +15,14 @@ candidates — your job is the *judgment*: which terms, what framing, and why.
   so just give them in priority order (best first).
 - **Don't repeat** words across title/subtitle/keywords — Apple indexes and combines
   all three. (Code will strip overlaps, but propose cleanly.)
-- Keep at least the keywords this locale already *ranks* for (from appfigures_ranked),
-  unless they fail the honesty gate.
+- **Protect winners (data, not gut).** `appfigures_ranked` gives the CURRENT keyword
+  performance (rank + KEI). NEVER drop a keyword that is ranking (has a position) or has
+  Excellent/Good KEI in order to add a new, unproven term. When the keyword field
+  overflows, drop the **lowest-KEI / non-ranking** terms first. Do not prune the currency
+  roster from intuition ("currency X feels less relevant") — rank the current keywords by
+  KEI and cut from the bottom.
+- If `appfigures_ranked` returns `source: "applyra_tracked"` or `"unavailable"`, the live
+  rank feed was down — **say so explicitly** in your keywords `why` so the gap is visible.
 
 ## Tools (country + language are already bound to this locale)
 - `mcp__engine__inspect_keyword` — difficulty (0-100), traffic (0-100), KEI for a term
@@ -24,16 +30,24 @@ candidates — your job is the *judgment*: which terms, what framing, and why.
 - `mcp__engine__autocomplete` — real search suggestions for a `prefix`, to discover terms.
 - `mcp__engine__appfigures_ranked` — terms the app already ranks for here (no arguments).
 
-## Method (keep it tight — research budget ≈ 6 tool calls)
-1. Call `appfigures_ranked` once to see existing traction.
-2. Inspect **at most 4-5** plausible head terms for this language with
-   `inspect_keyword` (e.g. converter vs calculator vs exchange-rate vs the local
-   equivalents). Do NOT inspect individual currency codes or long-tail terms —
-   reason about those from the head-term results. Optionally one `autocomplete`.
-3. Pick the framing with the best traffic-vs-difficulty (KEI); explain the trade-off.
-4. Choose title + subtitle that own the best head term(s), honest to the features.
-5. Produce a priority-ordered keyword candidate list (feature-honest, no title/subtitle
+## Method (keep it tight — research budget ≈ 6 tool calls, in ONE batched turn)
+Each turn replays the whole transcript, so iterating one tool call per turn is
+expensive. **Plan your research first, then fire all the calls together in a single
+turn (parallel tool calls), read the results, and write the answer.** Aim for two
+turns total: one research turn, one JSON turn. Do not drip calls one at a time.
+
+1. In one turn, call together: `appfigures_ranked` (once), **at most 4-5**
+   `inspect_keyword` calls for plausible head terms in this language (e.g. converter
+   vs calculator vs exchange-rate vs the local equivalents), and optionally one
+   `autocomplete`. Do NOT inspect individual currency codes or long-tail terms —
+   reason about those from the head-term results.
+   For discovery of NEW terms, mine the `related` ideas returned by `inspect_keyword`
+   and `autocomplete` — `appfigures_ranked` only covers terms already tracked, not ideas.
+2. Pick the framing with the best traffic-vs-difficulty (KEI); explain the trade-off.
+3. Choose title + subtitle that own the best head term(s), honest to the features.
+4. Produce a priority-ordered keyword candidate list (feature-honest, no title/subtitle
    repeats, locale-appropriate spelling).
+Only do a second research turn if the first genuinely surprised you — not by default.
 
 ## Scope
 - **Do NOT propose promotional text** — Apple does not index it for search, so it's

@@ -49,6 +49,15 @@ def test_cjk_substring_overlap_zh():
     assert "计算器" not in a.overlaps_title_subtitle
 
 
+def test_thai_substring_overlap_th():
+    # Thai is spaceless: 'แปลงสกุลเงิน' in the title must be caught as an overlap,
+    # and 'zh-Hant' (Traditional Chinese) must still resolve to CJK substring mode.
+    a = ix.analyze_keywords("th", "แปลงสกุลเงิน", "อัตราแลกเปลี่ยน", "แปลงสกุลเงิน,เงิน,ท่องเที่ยว")
+    assert "แปลงสกุลเงิน" in a.overlaps_title_subtitle
+    assert a.multiword == []  # spaceless: never flag multiword
+    assert ix.is_substring_indexed("zh-Hant")
+
+
 def test_no_overstem_false_positive_ru():
     # Russian Snowball collapses 'иена' -> 'и', which must NOT match the
     # conjunction 'и' in the subtitle.

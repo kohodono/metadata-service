@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import functools
 import json
+import sys
 
 import anyio
 from claude_agent_sdk import create_sdk_mcp_server, tool
@@ -26,6 +27,9 @@ LOCALE_COUNTRIES = {
     "es-ES": "ES", "es-MX": "MX", "de-DE": "DE", "fr-FR": "FR",
     "fr-CA": "CA", "pt-BR": "BR", "ru": "RU", "ja": "JP",
     "ko": "KR", "zh-Hans": "CN",
+    # new locales (app localized these in 2026-06)
+    "zh-Hant": "TW", "th": "TH", "tr": "TR", "id": "ID",
+    "pl": "PL", "vi": "VN", "it": "IT",
 }
 
 APPFIGURES_TOP = 12  # cap discovered ranks fed to the agent
@@ -41,10 +45,15 @@ def build_engine_server(app: AppConfig, locale: str):
     applyra = ApplyraClient.for_app(app)
     af = AppfiguresClient.for_app(app)
 
+    def _payload(source: str, rows: list[dict]):
+        body = {"source": source, "keywords": rows}
+        return {"content": [{"type": "text", "text": json.dumps(body, ensure_ascii=False)}]}
+
     @tool(
         "inspect_keyword",
         "Keyword opportunity in THIS locale: difficulty (0-100), traffic (0-100), "
-        "KEI. Lower difficulty at similar traffic = better. Pass just the keyword.",
+        "KEI, plus a few `related` keyword ideas (discovery, same call). Lower "
+        "difficulty at similar traffic = better. Pass just the keyword.",
         {"keyword": str},
     )
     async def inspect_keyword(args):
@@ -67,17 +76,44 @@ def build_engine_server(app: AppConfig, locale: str):
 
     @tool(
         "appfigures_ranked",
-        "Keywords this app already ranks for in this locale's country (top by "
-        "importance, with position/popularity/delta). No arguments.",
+        "CURRENT keyword performance for this app in this locale: the keywords it "
+        "already ranks for / tracks, with rank and KEI. Use this to protect winners "
+        "— never drop a ranking or high-KEI term for an unproven new one. The result "
+        "carries a `source`: 'appfigures' (live ranks) or 'applyra_tracked' (fallback) "
+        "or 'unavailable' (no rank data — say so in your reasoning). No arguments.",
         {},
     )
     async def appfigures_ranked(args):
-        terms = (await anyio.to_thread.run_sync(af.ranked_terms, country))[:APPFIGURES_TOP]
-        rows = [
-            {"term": t.term, "pos": t.position, "pop": t.popularity, "delta": t.delta}
-            for t in terms
-        ]
-        return {"content": [{"type": "text", "text": json.dumps(rows, ensure_ascii=False)}]}
+        # Primary: Appfigures live ranks. Fallback: Applyra tracked keywords (rank +
+        # KEI), which is reliable when the Appfigures account hits its quota.
+        try:
+            terms = (await anyio.to_thread.run_sync(af.ranked_terms, country))[:APPFIGURES_TOP]
+            if terms:
+                rows = [
+                    {"term": t.term, "pos": t.position, "pop": t.popularity, "delta": t.delta}
+                    for t in terms
+                ]
+                return _payload("appfigures", rows)
+        except Exception as e:  # appfigures down/over-quota -> fall back, don't fail the locale
+            print(f"  [{locale}] appfigures_ranked failed ({e}); falling back to Applyra", file=sys.stderr)
+
+        if app.applyra_app_id:
+            try:
+                tracked = await anyio.to_thread.run_sync(
+                    functools.partial(applyra.tracked_keywords, app.applyra_app_id, country, locale)
+                )
+                if tracked:
+                    rows = [
+                        {"term": t["keyword"], "rank": t["rank"], "kei": t["kei"],
+                         "difficulty": t["difficulty"], "traffic": t["traffic"]}
+                        for t in tracked[:APPFIGURES_TOP]
+                    ]
+                    return _payload("applyra_tracked", rows)
+            except Exception as e:
+                print(f"  [{locale}] applyra tracked_keywords failed ({e})", file=sys.stderr)
+
+        print(f"  [{locale}] no rank data available from any source", file=sys.stderr)
+        return _payload("unavailable", [])
 
     return create_sdk_mcp_server(
         name="engine", version="0.1.0",

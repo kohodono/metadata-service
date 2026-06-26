@@ -91,7 +91,10 @@ async def propose_locale(
         allowed_tools=_ALLOWED,
         permission_mode="bypassPermissions",
         system_prompt=_PROMPT,
-        max_turns=16,
+        # Research is meant to be one batched turn (parallel tool calls) + a write
+        # turn; 8 is a hard ceiling that cuts the expensive quadratic-replay tail
+        # without starving a well-behaved session. See "Method" in propose.md.
+        max_turns=8,
         model=model,
     )
 
