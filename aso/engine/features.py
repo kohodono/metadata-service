@@ -1,71 +1,74 @@
-"""Deterministic feature inventory — the honesty gate.
+"""Feature inventory — the honest capability ground truth.
 
-Greps the app's real source for capability signals and confirms which off-limits
-classes are genuinely absent. This is fed to the agent as ground truth so it
-cannot propose keywords for features the app doesn't ship, and a post-check
-rejects any that slip through.
+Built by an agent that reads the app's REAL source (see `aso/agent/inventory.py`),
+not by regex/grep: deciding what a codebase ships, and judging whether a keyword
+honestly maps to it, is semantic, multilingual work the agent does. This module
+only holds the data structure the agent fills and the prompt block the other
+agents consume. Honesty enforcement on proposals is the auditor agent
+(`aso/agent/audit.py`), not a regex post-check.
 """
 
 from __future__ import annotations
 
-import re
+import json
 from dataclasses import dataclass, field
 from pathlib import Path
-
-from aso.config import AppConfig
-
-# signal -> regex that, if found in source, means the feature ships
-_SHIPS = {
-    "offline mode": r"\boffline\b",
-    "calculator": r"[Cc]alculator",
-    "rate history charts": r"\b(chart|history|sparkline)\b",
-    "customizable currency list": r"\b(SavedCurrency|favorite|reorder)\b",
-    "premium / subscription": r"\b(subscription|paywall|premium)\b",
-}
-
-# class -> regex; if NONE found, the class is confirmed off-limits
-_OFF_LIMITS = {
-    "crypto / bitcoin": r"\b(crypto|bitcoin|btc|ethereum)\b",
-    "forex / trading / stocks": r"\b(forex|trading|stocks?|invest)\b",
-    "money transfer / remittance": r"\b(remittance|wire transfer|send money|transfer money)\b",
-    "widgets": r"\bWidgetKit\b|\bWidget\b",
-    "watch app": r"\bWKInterface|watchOS\b",
-    "push alerts / notifications": r"\bUNUserNotification|UNNotification\b",
-}
 
 
 @dataclass
 class FeatureInventory:
-    ships: list[str] = field(default_factory=list)
-    off_limits: list[str] = field(default_factory=list)
+    ships: list[str] = field(default_factory=list)        # capabilities actually present
+    off_limits: list[str] = field(default_factory=list)   # capability classes the app lacks
+    core: str = ""                                         # honest positioning ("what the app IS")
+    seed_hints: list[str] = field(default_factory=list)    # locale-neutral head terms for discovery
+    evidence: dict[str, str] = field(default_factory=dict) # capability -> file:symbol seen in source
     source_files_scanned: int = 0
+    notes: list[str] = field(default_factory=list)
 
     def as_prompt_block(self) -> str:
         ships = "\n".join(f"- {s}" for s in self.ships) or "- (none detected)"
         off = "\n".join(f"- {o}" for o in self.off_limits) or "- (none confirmed)"
         return (
+            f"## Core category (honest positioning — what the app IS)\n"
+            f"{self.core or '(unspecified)'}\n\n"
             f"## Features that SHIP (honest to claim)\n{ships}\n\n"
-            f"## OFF-LIMITS — verified absent, never propose keywords for these\n{off}"
+            f"## OFF-LIMITS — capabilities the app does NOT have, never claim these\n{off}"
+        )
+
+    def as_json(self) -> dict:
+        return {
+            "core": self.core,
+            "ships": self.ships,
+            "off_limits": self.off_limits,
+            "seed_hints": self.seed_hints,
+            "evidence": self.evidence,
+            "source_files_scanned": self.source_files_scanned,
+            "notes": self.notes,
+        }
+
+    @classmethod
+    def from_json(cls, d: dict | None) -> "FeatureInventory":
+        d = d or {}
+        return cls(
+            ships=list(d.get("ships") or []),
+            off_limits=list(d.get("off_limits") or []),
+            core=str(d.get("core") or ""),
+            seed_hints=list(d.get("seed_hints") or []),
+            evidence=dict(d.get("evidence") or {}),
+            source_files_scanned=int(d.get("source_files_scanned") or 0),
+            notes=list(d.get("notes") or []),
         )
 
 
-def build_inventory(app: AppConfig) -> FeatureInventory:
-    files = _source_files(app)
-    blob = "\n".join(_read(f) for f in files)
-    ships = [name for name, pat in _SHIPS.items() if re.search(pat, blob)]
-    off_limits = [name for name, pat in _OFF_LIMITS.items() if not re.search(pat, blob, re.IGNORECASE)]
-    return FeatureInventory(ships=ships, off_limits=off_limits, source_files_scanned=len(files))
+def load_manual_inventory(path: Path) -> FeatureInventory | None:
+    """Load a hand-maintained inventory file, or None if it's missing/unreadable.
 
-
-def _source_files(app: AppConfig) -> list[Path]:
-    root = app.source_path
-    if not app.ios_glob:
-        return []
-    return [p for p in root.glob(app.ios_glob) if p.is_file()][:600]
-
-
-def _read(p: Path) -> str:
+    Lets a run pin the feature inventory (and skip the inventory agent) while honesty
+    gating stays agent-driven. JSON keys ignore a leading `_comment`.
+    """
+    if not path or not path.exists():
+        return None
     try:
-        return p.read_text(errors="ignore")
-    except OSError:
-        return ""
+        return FeatureInventory.from_json(json.loads(path.read_text()))
+    except (OSError, json.JSONDecodeError):
+        return None

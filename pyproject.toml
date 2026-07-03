@@ -15,6 +15,9 @@ dependencies = [
 agent = [
     "claude-agent-sdk>=0.1.0",
 ]
+openai = [
+    "openai-agents>=0.1.0",
+]
 web = [
     "fastapi>=0.110.0",
     "uvicorn[standard]>=0.29.0",

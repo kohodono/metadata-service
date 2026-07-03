@@ -1,41 +1,34 @@
 """Per-locale propose step: an agent session that researches and proposes, with
 its reasoning captured. The agent decides; engine code (caller) enforces.
+
+Provider-agnostic: the agent runs via `aso.agent.provider.get_provider(app)`
+(Anthropic subscription by default, OpenAI when ASO_LLM_PROVIDER=openai).
 """
 
 from __future__ import annotations
 
 import json
+import logging
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from claude_agent_sdk import (
-    AssistantMessage,
-    ClaudeAgentOptions,
-    TextBlock,
-    ThinkingBlock,
-    ToolUseBlock,
-    query,
-)
-
-from aso.agent.tools import build_engine_server, country_for
+from aso.agent.provider import get_provider
+from aso.agent.tools import ResearchSession, build_engine_tools, build_research_session
 from aso.config import AppConfig
 from aso.engine.features import FeatureInventory
+from aso.markets import country_for
+
+log = logging.getLogger("aso.propose")
 
 _PROMPT = (Path(__file__).parent / "prompts" / "propose.md").read_text()
-
-# All research is via in-process engine tools (Applyra REST, trimmed). No external
-# Applyra MCP server — its raw payloads were the token hog.
-_ALLOWED = [
-    "mcp__engine__inspect_keyword",
-    "mcp__engine__autocomplete",
-    "mcp__engine__appfigures_ranked",
-]
+_REPAIR_PROMPT = (Path(__file__).parent / "prompts" / "repair.md").read_text()
 
 
 @dataclass
 class Proposal:
     locale: str
+    declared_locale: str | None
     title: str
     subtitle: str
     keyword_candidates: list[str]
@@ -47,10 +40,13 @@ class Proposal:
     raw_text: str = ""
 
 
-def _user_prompt(locale: str, current: dict, features: FeatureInventory) -> str:
+def _user_prompt(
+    locale: str, current: dict, features: FeatureInventory, asc_source: dict | None = None
+) -> str:
     return (
         f"Locale: {locale}  (storefront country: {country_for(locale)})\n\n"
-        f"## Current live metadata\n"
+        f"## Current App Store Connect metadata — authoritative installed baseline\n"
+        f"- ASC source: {json.dumps(asc_source or {}, ensure_ascii=False)}\n"
         f"- title: {current.get('name')!r}\n"
         f"- subtitle: {current.get('subtitle')!r}\n"
         f"- keywords: {current.get('keywords')!r}\n\n"
@@ -79,6 +75,7 @@ def _as_bullets(x) -> list[str]:
     return []
 
 
+<<<<<<< HEAD
 async def propose_locale(
     app: AppConfig,
     locale: str,
@@ -97,43 +94,40 @@ async def propose_locale(
         max_turns=8,
         model=model,
     )
+=======
+def _clean_metadata_value(value) -> str:
+    text = str(value or "").strip()
+    if len(text) >= 2 and text[0] == text[-1] and text[0] in ("'", '"'):
+        text = text[1:-1].strip()
+    return text
+>>>>>>> e7a6cf6 (fixes, final proposition)
 
-    trace: list[str] = []
-    final_text = ""
-    async for msg in query(prompt=_user_prompt(locale, current, features), options=options):
-        if isinstance(msg, AssistantMessage):
-            for block in msg.content:
-                if isinstance(block, ThinkingBlock):
-                    trace.append("THINK: " + block.thinking.strip())
-                elif isinstance(block, ToolUseBlock):
-                    trace.append(f"TOOL: {block.name} {json.dumps(block.input, ensure_ascii=False)}")
-                elif isinstance(block, TextBlock):
-                    final_text = block.text  # keep the last text block (contains JSON)
 
+def _proposal_from_result(locale: str, final_text: str, trace: list[str]) -> Proposal:
     try:
         data = _parse_json(final_text)
-    except Exception as e:  # surface the raw output so a parse break is debuggable
+    except Exception as e:
         raise ValueError(f"JSON parse failed: {e} | raw: {final_text[-400:]!r}") from e
 
     def _field(key: str) -> tuple[str, list[str]]:
-        """Support per-field {value, why[]} schema and fall back to flat strings."""
         v = data.get(key)
         if isinstance(v, dict):
-            return str(v.get("value", "")).strip(), _as_bullets(v.get("why"))
-        return str(v or "").strip(), []
+            return _clean_metadata_value(v.get("value", "")), _as_bullets(v.get("why"))
+        return _clean_metadata_value(v), []
 
     title, title_why = _field("title")
     subtitle, subtitle_why = _field("subtitle")
     kw = data.get("keywords")
     if isinstance(kw, dict):
-        candidates = [k.strip() for k in kw.get("candidates", []) if k.strip()]
+        candidates = [_clean_metadata_value(k) for k in kw.get("candidates", []) if _clean_metadata_value(k)]
         keywords_why = _as_bullets(kw.get("why"))
-    else:  # legacy flat schema
-        candidates = [k.strip() for k in data.get("keyword_candidates", []) if k.strip()]
+    else:
+        candidates = [_clean_metadata_value(k) for k in data.get("keyword_candidates", []) if _clean_metadata_value(k)]
         keywords_why = _as_bullets(data.get("rationale"))
 
     return Proposal(
         locale=locale,
+        declared_locale=_clean_metadata_value(data.get("locale")) or None,
         title=title,
         subtitle=subtitle,
         keyword_candidates=candidates,
@@ -144,3 +138,69 @@ async def propose_locale(
         reasoning_trace=trace,
         raw_text=final_text,
     )
+
+
+async def propose_locale(
+    app: AppConfig,
+    locale: str,
+    current: dict,
+    features: FeatureInventory,
+    model: str | None = None,
+    asc_source: dict | None = None,
+    research_session: ResearchSession | None = None,
+) -> Proposal:
+    research_session = research_session or build_research_session(app, locale, current, features)
+    tools = build_engine_tools(
+        app, locale, current=current, features=features, session=research_session
+    )
+    result = await get_provider(app).run(
+        system_prompt=_PROMPT,
+        user_prompt=_user_prompt(locale, current, features, asc_source),
+        tools=tools,
+        model=model,
+        max_turns=8,
+        label=locale,
+    )
+    return _proposal_from_result(locale, result.final_text, result.trace)
+
+
+async def repair_locale(
+    app: AppConfig,
+    locale: str,
+    current: dict,
+    features: FeatureInventory,
+    proposal: Proposal,
+    issues: list[str],
+    research: dict,
+    model: str | None = None,
+    asc_source: dict | None = None,
+) -> Proposal:
+    original = {
+        "locale": proposal.declared_locale or locale,
+        "title": {"value": proposal.title, "why": proposal.title_why},
+        "subtitle": {"value": proposal.subtitle, "why": proposal.subtitle_why},
+        "keywords": {"candidates": proposal.keyword_candidates, "why": proposal.keywords_why},
+        "rejected_offlimits": proposal.rejected_offlimits,
+    }
+    user_prompt = (
+        f"Locale: {locale}\n\n"
+        f"## Current App Store Connect metadata\n"
+        f"Source: {json.dumps(asc_source or {}, ensure_ascii=False)}\n"
+        f"{json.dumps(current, ensure_ascii=False, indent=2)}\n\n"
+        f"## Research snapshot\n{json.dumps(research, ensure_ascii=False, indent=2)}\n\n"
+        f"## Original proposal\n{json.dumps(original, ensure_ascii=False, indent=2)}\n\n"
+        f"## Validation issues to fix\n- " + "\n- ".join(issues) + "\n\n"
+        f"{features.as_prompt_block()}"
+    )
+    result = await get_provider(app).run(
+        system_prompt=_REPAIR_PROMPT,
+        user_prompt=user_prompt,
+        tools=[],
+        model=model,
+        max_turns=3,
+        label=f"{locale}-repair",
+    )
+    repaired = _proposal_from_result(
+        locale, result.final_text, proposal.reasoning_trace + ["REPAIR"] + result.trace
+    )
+    return repaired

@@ -9,6 +9,8 @@ separate, explicitly-guarded `asc_write` module (phase 3).
 from __future__ import annotations
 
 import time
+from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 
 import jwt
@@ -17,6 +19,29 @@ import requests
 from aso.config import AppConfig
 
 BASE = "https://api.appstoreconnect.apple.com/v1"
+
+# Apple has used both names for the live/distributable state. Prefer these when
+# the caller did not explicitly choose a release; draft metadata must never be
+# silently presented to the agent as the live App Store baseline.
+LIVE_VERSION_STATES = {"READY_FOR_SALE", "READY_FOR_DISTRIBUTION"}
+
+
+@dataclass(frozen=True)
+class ASCMetadataSnapshot:
+    metadata: dict[str, dict]
+    version: str
+    version_id: str
+    version_state: str
+    fetched_at: str
+
+    def source_json(self) -> dict:
+        return {
+            "kind": "app_store_connect_metadata",
+            "version": self.version,
+            "version_id": self.version_id,
+            "version_state": self.version_state,
+            "fetched_at": self.fetched_at,
+        }
 
 
 class ASCReadClient:
@@ -80,6 +105,18 @@ class ASCReadClient:
     def in_app_events(self, app_id: str) -> dict:
         return self.get(f"/apps/{app_id}/appEvents", {"limit": 50})
 
+    def analytics_report_requests(self, app_id: str) -> dict:
+        return self.get(f"/apps/{app_id}/analyticsReportRequests", {"limit": 50})
+
+    def analytics_reports(self, request_id: str) -> dict:
+        return self.get(f"/analyticsReportRequests/{request_id}/reports", {"limit": 50})
+
+    def analytics_report_instances(self, report_id: str) -> dict:
+        return self.get(f"/analyticsReports/{report_id}/instances", {"limit": 50})
+
+    def analytics_report_segments(self, instance_id: str) -> dict:
+        return self.get(f"/analyticsReportInstances/{instance_id}/segments", {"limit": 50})
+
     # --- higher-level: current metadata per locale ----------------------------
 
     def list_versions(self, app_id: str) -> list[dict]:
@@ -97,7 +134,7 @@ class ASCReadClient:
         out.sort(key=lambda x: _ver_key(x["version"] or "0"), reverse=True)
         return out
 
-    def current_metadata(self, app_id: str, version_string: str | None = None) -> dict[str, dict]:
+    def metadata_snapshot(self, app_id: str, version_string: str | None = None) -> ASCMetadataSnapshot:
         """Return {locale: {name, subtitle, keywords, promotionalText, description,
         whatsNew}} for the given version (default: newest) + live app info.
 
@@ -125,17 +162,46 @@ class ASCReadClient:
                 (v for v in versions if v.get("attributes", {}).get("versionString") == version_string),
                 None,
             )
-        chosen = chosen or (versions[0] if versions else None)
-        if chosen:
-            for loc in self.version_localizations(chosen["id"]).get("data", []):
-                a = loc.get("attributes", {})
-                out.setdefault(a.get("locale", ""), {}).update(
-                    keywords=a.get("keywords"),
-                    promotionalText=a.get("promotionalText"),
-                    description=a.get("description"),
-                    whatsNew=a.get("whatsNew"),
+            if chosen is None:
+                available = ", ".join(
+                    v.get("attributes", {}).get("versionString", "?") for v in versions
+                ) or "none"
+                raise ValueError(
+                    f"App Store Connect version {version_string!r} not found; available: {available}"
                 )
-        return out
+        else:
+            chosen = next(
+                (
+                    v for v in versions
+                    if _version_state(v) in LIVE_VERSION_STATES
+                ),
+                None,
+            )
+            if chosen is None:
+                raise ValueError(
+                    "no live App Store version found; choose base_version explicitly for draft metadata"
+                )
+
+        for loc in self.version_localizations(chosen["id"]).get("data", []):
+            a = loc.get("attributes", {})
+            out.setdefault(a.get("locale", ""), {}).update(
+                keywords=a.get("keywords"),
+                promotionalText=a.get("promotionalText"),
+                description=a.get("description"),
+                whatsNew=a.get("whatsNew"),
+            )
+        attrs = chosen.get("attributes", {})
+        return ASCMetadataSnapshot(
+            metadata=out,
+            version=attrs.get("versionString") or "",
+            version_id=chosen.get("id") or "",
+            version_state=_version_state(chosen),
+            fetched_at=datetime.now(timezone.utc).isoformat(),
+        )
+
+    def current_metadata(self, app_id: str, version_string: str | None = None) -> dict[str, dict]:
+        """Backward-compatible metadata-only view of :meth:`metadata_snapshot`."""
+        return self.metadata_snapshot(app_id, version_string).metadata
 
 
 def _ver_key(s: str) -> tuple:
@@ -143,3 +209,8 @@ def _ver_key(s: str) -> tuple:
     for chunk in str(s).split("."):
         parts.append(int(chunk) if chunk.isdigit() else 0)
     return tuple(parts)
+
+
+def _version_state(version: dict) -> str:
+    attrs = version.get("attributes", {})
+    return attrs.get("appStoreState") or attrs.get("state") or "UNKNOWN"

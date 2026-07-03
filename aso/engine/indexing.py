@@ -183,6 +183,8 @@ def dedupe(locale: str, candidates: list[str], title: str, subtitle: str) -> lis
         kw = kw.strip()
         if not kw or covered(kw):
             continue
+        if not is_substring_indexed(locale) and " " in kw:
+            continue  # Apple auto-combines single keywords; drop multi-word phrases
         key = stem_key(locale, kw)
         if key in seen:
             continue

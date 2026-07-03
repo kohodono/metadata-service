@@ -35,6 +35,14 @@ def test_dedupe_drops_overlap_and_dupe():
     assert kept == ["money", "chart"]  # offline overlaps subtitle; 'moneys' stems to money
 
 
+def test_dedupe_drops_multiword_for_spaced_scripts():
+    # Apple auto-combines single keywords, so multi-word phrases are dropped (ru/en).
+    assert ix.dedupe("ru", ["курс", "курс доллара", "доллар", "история курса"], "", "") == ["курс", "доллар"]
+    assert ix.dedupe("en-US", ["rate", "exchange rate", "chart"], "", "") == ["rate", "chart"]
+    # spaceless scripts (ja) are not word-split, so a spaced term is kept as-is
+    assert "円 ドル" in ix.dedupe("ja", ["円 ドル", "ドル"], "", "")
+
+
 def test_over_limit_detected():
     field = ",".join(["keyword"] * 20)  # well over 100 chars
     a = ix.analyze_keywords("en-US", "T", "S", field)

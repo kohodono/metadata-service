@@ -146,7 +146,7 @@
   /* modal */
   .scrim { position:fixed; inset:0; background:rgba(20,28,45,.32); display:none; align-items:center; justify-content:center; z-index:50; }
   .scrim.open { display:flex; }
-  .modal { background:var(--surface); border:1px solid var(--border); border-radius:14px; width:380px; max-width:92vw;
+  .modal { background:var(--surface); border:1px solid var(--border); border-radius:14px; width:460px; max-width:92vw;
            box-shadow:0 12px 40px rgba(20,30,60,.22); padding:20px 22px; }
   .modal h2 { margin:0 0 16px; font-size:17px; }
   .field { margin-bottom:14px; }
@@ -156,6 +156,17 @@
   .seg { display:flex; gap:6px; }
   .seg button { flex:1; padding:7px 0; }
   .seg button.on { background:var(--accent-weak); border-color:var(--accent); color:var(--accent); font-weight:600; }
+  .locale-tools { display:flex; align-items:center; gap:8px; margin-bottom:7px; }
+  .locale-tools button { padding:3px 8px; font-size:11.5px; }
+  .locale-count { margin-left:auto; color:var(--text-3); font-size:11.5px; }
+  .locale-picker { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px 12px;
+                   height:210px; overflow:auto; padding:6px 8px; border:1px solid var(--border-strong);
+                   border-radius:8px; background:var(--inset); }
+  .locale-option { display:flex; align-items:center; gap:8px; min-width:0; padding:6px 4px; cursor:pointer; }
+  .locale-option input { margin:0; accent-color:var(--accent); }
+  .locale-option .locale-code { font-family:var(--mono); font-size:12.5px; }
+  .locale-option .locale-kind { margin-left:auto; color:var(--text-3); font-size:10.5px; }
+  .locale-loading { grid-column:1/-1; padding:16px; color:var(--text-3); text-align:center; }
 </style>
 </head>
 <body>
@@ -182,10 +193,24 @@
     <h2>New run</h2>
     <div class="field"><label>App</label><select id="m-app"></select></div>
     <div class="field"><label>Base release (read current metadata from)</label><select id="m-version"></select></div>
+    <div class="field">
+      <label>Locales</label>
+      <div class="locale-tools">
+        <button id="m-all">Select all</button><button id="m-clear">Clear</button>
+        <span class="locale-count" id="m-locale-count">0 selected</span>
+      </div>
+      <div class="locale-picker" id="m-locales"><div class="locale-loading">loading…</div></div>
+    </div>
+    <div class="field"><label>Provider</label>
+      <div class="seg" id="m-provider">
+        <button data-v="anthropic" class="on">Claude (sub)</button>
+        <button data-v="openai">OpenAI (API)</button>
+      </div>
+    </div>
     <div class="field"><label>Model</label>
       <div class="seg" id="m-model">
-        <button data-v="sonnet" class="on">Sonnet</button>
-        <button data-v="opus">Opus</button>
+        <button data-v="sonnet">Sonnet</button>
+        <button data-v="opus" class="on">Opus</button>
       </div>
     </div>
     <div class="field"><label>Parallel locales</label>
@@ -196,7 +221,7 @@
     </div>
     <div class="actions">
       <button id="m-cancel">Cancel</button>
-      <button id="m-run" class="primary">Run all locales</button>
+      <button id="m-run" class="primary" disabled>Run selected</button>
     </div>
   </div>
 </div>
@@ -204,7 +229,7 @@
 <script>
 const $ = s => document.querySelector(s);
 const api = (p,o) => fetch(p,o).then(r=>r.json());
-const esc = s => (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const esc = s => String(s ?? '').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const bold = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
 let cur = { app:null, run:null, locale:null, timer:null };
 
@@ -272,7 +297,7 @@ async function loadApp(a){
 function runSummaryHTML(d){
   const prog = d.finished ? `${(d.locales||[]).length} locales done`
                           : `running ${d.done.length}/${d.requested.length||'?'}`;
-  const bits = [d.model && `model ${d.model}`, d.base_version && `release ${d.base_version}`, prog].filter(Boolean);
+  const bits = [d.provider && `${d.provider}`, d.model && `model ${d.model}`, d.base_version && `release ${d.base_version}`, prog].filter(Boolean);
   return `<div class="empty">
     <div style="font-size:16px;color:var(--text);margin-bottom:6px">${d.run}</div>
     <div>${bits.join('  ·  ')}</div>
@@ -321,10 +346,10 @@ function meter(len,limit){
   return `<div class="meter"><span class="count ${over?'over':''}">${len} / ${limit}</span>
           <span class="bar"><i class="${over?'over':''}" style="width:${pct}%"></i></span></div>`;
 }
-function fieldCard(name,limit,curVal,propVal,len,why){
+function fieldCard(name,limit,curVal,propVal,len,why,canCopy=true){
   const slug = name.toLowerCase();
   return `<div class="card">
-    <div class="top"><span class="ftitle">${name}</span>${meter(len,limit)}${propVal?copyBtn(slug,propVal):''}</div>
+    <div class="top"><span class="ftitle">${name}</span>${meter(len,limit)}${propVal&&canCopy?copyBtn(slug,propVal):''}</div>
     <div class="ba">
       <div class="row"><span class="lab">Current</span><span class="val cur">${esc(curVal)||'—'}</span></div>
       <div class="row"><span class="lab">Proposed</span><span class="val prop">${esc(propVal)||'—'}</span></div>
@@ -332,14 +357,14 @@ function fieldCard(name,limit,curVal,propVal,len,why){
     ${why?`<div class="why"><span class="k">Why</span><div class="t">${rich(why)}</div></div>`:''}
   </div>`;
 }
-function kwCard(curStr,propStr,dropped,len,why){
+function kwCard(curStr,propStr,dropped,len,why,canCopy=true){
   const c=new Set((curStr||'').split(',').map(s=>s.trim()).filter(Boolean));
   const p=(propStr||'').split(',').map(s=>s.trim()).filter(Boolean);
   const pSet=new Set(p);
   const proposed=p.map(k=>`<span class="chip ${c.has(k)?'':'add'}">${esc(k)}</span>`).join('');
   const removed=[...c].filter(k=>!pSet.has(k)).map(k=>`<span class="chip del">${esc(k)}</span>`).join('');
   return `<div class="card">
-    <div class="top"><span class="ftitle">Keywords</span>${meter(len,100)}${propStr?copyBtn('keywords',propStr):''}</div>
+    <div class="top"><span class="ftitle">Keywords</span>${meter(len,100)}${propStr&&canCopy?copyBtn('keywords',propStr):''}</div>
     <div class="ba">
       <div class="chips">${proposed}${removed}</div>
       <div class="legend"><span><i style="background:var(--add-bg);border:1px solid var(--add-border)"></i>added</span>
@@ -350,20 +375,34 @@ function kwCard(curStr,propStr,dropped,len,why){
     ${why?`<div class="why"><span class="k">Why</span><div class="t">${rich(why)}</div></div>`:''}
   </div>`;
 }
+function researchCard(source){
+  const ranked=(source.ranked_search_terms||[]).map(x=>`<span class="chip">${esc(x.term)} · #${esc(x.rank)} · ${esc(x.source)}</span>`).join('');
+  const tracked=(source.tracked_terms||[]).map(x=>`<span class="chip">${esc(x.term)} · tracked only</span>`).join('');
+  const errors=(source.source_errors||[]).map(esc).join('<br>');
+  return `<details class="trace"><summary>Research evidence — separate from ASC metadata</summary><div class="tracebody">
+    <div class="kwnote">Ranked search terms (observed performance, not installed keywords)</div><div class="chips">${ranked||'—'}</div>
+    <div class="kwnote">Sonar tracked without rank (research only, not winners)</div><div class="chips">${tracked||'—'}</div>
+    ${errors?`<div class="errbar">${errors}</div>`:''}
+  </div></details>`;
+}
 async function loadLocale(loc){
   cur.locale=loc;
   document.querySelectorAll('.loc[data-loc]').forEach(e=>e.classList.toggle('sel',e.dataset.loc===loc));
   const d=await api(`/api/apps/${cur.app}/runs/${cur.run}/locales/${loc}`);
   const cm=d.current||{}, pr=d.proposed||{}, v=d.validation||{}, R=d.reasoning||{};
+  const asc=d.asc_source||{}, research=d.research_sources||{};
   const kwWhy = R.keywords || d.rationale || '';
   $('#detail').innerHTML = `
     <div class="lochead">
       <h1>${loc}</h1>
-      ${v.ok?'<span class="pill ok">valid</span>':'<span class="pill warn">'+esc((v.issues||[]).join('; '))+'</span>'}
+      ${v.ok?'<span class="pill ok">valid</span>':'<span class="pill warn">rejected · '+esc((v.issues||[]).join('; '))+'</span>'}
     </div>
-    ${fieldCard('Title',30,cm.name,pr.title,v.title_len,R.title)}
-    ${fieldCard('Subtitle',30,cm.subtitle,pr.subtitle,v.subtitle_len,R.subtitle)}
-    ${kwCard(cm.keywords,pr.keywords,pr.dropped_overflow,v.keywords_len,kwWhy)}
+    <div class="kwnote">ASC baseline: ${esc(asc.version||'unknown')} · ${esc(asc.version_state||'unknown state')} · ranked/tracked research is shown separately</div>
+    ${fieldCard('Title',30,cm.name,pr.title,v.title_len,R.title,v.ok)}
+    ${fieldCard('Subtitle',30,cm.subtitle,pr.subtitle,v.subtitle_len,R.subtitle,v.ok)}
+    ${kwCard(cm.keywords,pr.keywords,pr.dropped_overflow,v.keywords_len,kwWhy,v.ok)}
+    ${!v.ok?'<div class="errbar">Invalid proposal is rejected. Copy is disabled.</div>':''}
+    ${researchCard(research)}
     ${d.rejected_offlimits&&d.rejected_offlimits.length?`<div class="rejected">Rejected for honesty: ${esc(d.rejected_offlimits.join(', '))}</div>`:''}
     <details class="trace"><summary>Agent reasoning trace — thinking + tool calls</summary><div class="tracebody">${renderTrace(d.reasoning_trace)}</div></details>
   `;
@@ -376,31 +415,92 @@ function wireSeg(id){ document.querySelectorAll(`#${id} button`).forEach(b=>b.on
 async function loadVersions(appName){
   const sel=$('#m-version'); sel.innerHTML='<option>loading…</option>';
   try {
-    const {versions}=await api(`/api/apps/${appName}/versions`);
-    sel.innerHTML = versions.map(v=>`<option value="${v.version}">${v.version} — ${v.state}</option>`).join('')
+    const {versions,default_version}=await api(`/api/apps/${appName}/versions`);
+    sel.innerHTML = versions.map(v=>`<option value="${v.version}" ${v.version===default_version?'selected':''}>${v.version} — ${v.state}${v.version===default_version?' (live default)':''}</option>`).join('')
                     || '<option value="">(latest)</option>';
   } catch { sel.innerHTML='<option value="">(latest)</option>'; }
 }
+function selectedLocales(){
+  return [...document.querySelectorAll('#m-locales input[type="checkbox"]:checked')].map(x=>x.value);
+}
+function updateLocaleSelection(){
+  const count=selectedLocales().length;
+  $('#m-locale-count').textContent=`${count} selected`;
+  $('#m-run').disabled=count===0;
+}
+async function loadLocales(appName){
+  const box=$('#m-locales');
+  box.innerHTML='<div class="locale-loading">loading…</div>';
+  $('#m-run').disabled=true;
+  $('#m-locale-count').textContent='0 selected';
+  const version=$('#m-version').value;
+  const query=version?`?base_version=${encodeURIComponent(version)}`:'';
+  try {
+    const {locales}=await api(`/api/apps/${appName}/locales${query}`);
+    box.innerHTML=(locales||[]).map(item=>`
+      <label class="locale-option">
+        <input type="checkbox" value="${esc(item.locale)}">
+        <span class="locale-code">${esc(item.locale)}</span>
+        <span class="locale-kind">${item.is_initial?'new':'current'}</span>
+      </label>`).join('') || '<div class="locale-loading">No supported locales found.</div>';
+    box.querySelectorAll('input').forEach(input=>input.onchange=updateLocaleSelection);
+    updateLocaleSelection();
+  } catch {
+    box.innerHTML='<div class="locale-loading">Could not load locales.</div>';
+    updateLocaleSelection();
+  }
+}
 async function openRunModal(){
+  $('#m-version').innerHTML='<option>loading…</option>';
+  $('#m-locales').innerHTML='<div class="locale-loading">loading…</div>';
+  $('#m-locale-count').textContent='0 selected';
+  $('#m-run').disabled=true;
+  $('#scrim').classList.add('open');
   const {apps}=await api('/api/apps');
   $('#m-app').innerHTML = apps.map(a=>`<option ${a===cur.app?'selected':''}>${a}</option>`).join('');
-  $('#m-app').onchange=()=>loadVersions($('#m-app').value);
+  $('#m-app').onchange=async()=>{ await loadVersions($('#m-app').value); await loadLocales($('#m-app').value); };
   await loadVersions($('#m-app').value);
-  $('#scrim').classList.add('open');
+  $('#m-version').onchange=()=>loadLocales($('#m-app').value);
+  await loadLocales($('#m-app').value);
 }
 async function submitRun(){
   const appName=$('#m-app').value;
-  const body={ model:segValue('m-model'), concurrency:Number(segValue('m-conc')), base_version:$('#m-version').value||null };
+  const locales=selectedLocales();
+  if(!locales.length) return;
+  const body={ locales, provider:segValue('m-provider'), model:modelValue(), concurrency:Number(segValue('m-conc')), base_version:$('#m-version').value||null };
   $('#m-run').disabled=true; $('#m-run').textContent='starting…';
   const res=await api(`/api/apps/${appName}/runs`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
-  $('#m-run').disabled=false; $('#m-run').textContent='Run all locales';
+  $('#m-run').disabled=false; $('#m-run').textContent='Run selected';
   $('#scrim').classList.remove('open');
   if(appName!==cur.app){ cur.app=appName; $('#app').value=appName; }
   const {runs}=await api(`/api/apps/${appName}/runs`);
   $('#run').innerHTML=runs.map(r=>`<option ${r===res.run?'selected':''}>${r}</option>`).join('');
   await loadRun(appName,res.run);
 }
-wireSeg('m-model'); wireSeg('m-conc');
+const OAI_MODELS=['gpt-5.4-mini','gpt-5.4','gpt-5.5','gpt-5-mini','gpt-5','gpt-4.1','gpt-4o-mini'];
+function setModelOptions(p){
+  const seg=$('#m-model');
+  if(p==='openai'){
+    seg.classList.remove('seg');
+    seg.innerHTML='<input id="m-model-text" list="oai-models" value="gpt-5.4" placeholder="model id (e.g. gpt-5.4)" style="width:100%;padding:6px 8px;font:inherit;box-sizing:border-box;">'
+      +'<datalist id="oai-models">'+OAI_MODELS.map(m=>`<option value="${m}">`).join('')+'</datalist>';
+  } else {
+    seg.classList.add('seg');
+    seg.innerHTML='<button data-v="sonnet">Sonnet</button><button data-v="opus" class="on">Opus</button>';
+    wireSeg('m-model');
+  }
+}
+function modelValue(){
+  const t=document.querySelector('#m-model-text');
+  return t ? t.value.trim() : segValue('m-model');
+}
+document.querySelectorAll('#m-provider button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#m-provider button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); setModelOptions(b.dataset.v);
+});
+setModelOptions('anthropic'); wireSeg('m-conc');
+$('#m-all').onclick=()=>{ document.querySelectorAll('#m-locales input').forEach(x=>x.checked=true); updateLocaleSelection(); };
+$('#m-clear').onclick=()=>{ document.querySelectorAll('#m-locales input').forEach(x=>x.checked=false); updateLocaleSelection(); };
 $('#m-cancel').onclick=()=>$('#scrim').classList.remove('open');
 $('#m-run').onclick=submitRun;
 $('#scrim').onclick=e=>{ if(e.target.id==='scrim') $('#scrim').classList.remove('open'); };

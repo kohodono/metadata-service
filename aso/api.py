@@ -9,19 +9,73 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
+from contextlib import asynccontextmanager
 from pathlib import Path
 
+import anyio
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from aso.config import REPO_ROOT, list_apps, load_app
+from aso.locales import resolve_proposal_locales
 from aso.pipeline import propose_all, run_dir
 
 RUNS_ROOT = REPO_ROOT / "runs"
 WEB_DIR = REPO_ROOT / "web"
+_RUN_OPTIONS_CACHE: dict[str, dict] = {}
+_ACTIVE_RUN_TASKS: dict[str, asyncio.Task] = {}
 
-app = FastAPI(title="aso-service")
+
+def _locale_options(cfg, metadata: dict[str, dict]) -> list[dict]:
+    return [
+        {
+            "locale": locale,
+            "has_metadata": bool(metadata.get(locale)),
+            "is_initial": not any(
+                (metadata.get(locale) or {}).get(field)
+                for field in ("name", "subtitle", "keywords")
+            ),
+        }
+        for locale in resolve_proposal_locales(cfg, metadata)
+    ]
+
+
+def _load_run_options(app_name: str) -> dict:
+    from aso.clients.asc_read import ASCReadClient
+
+    cfg = load_app(app_name)
+    client = ASCReadClient.for_app(cfg)
+    versions = client.list_versions(cfg.asc_app_id)
+    snapshot = client.metadata_snapshot(cfg.asc_app_id)
+    default_version = snapshot.version
+    metadata = snapshot.metadata
+    return {
+        "versions": versions,
+        "latest_version": default_version,
+        "default_version": default_version,
+        "default_source": snapshot.source_json(),
+        "locales_by_version": {default_version: _locale_options(cfg, metadata)},
+    }
+
+
+def _warm_run_options_cache() -> None:
+    for app_name in list_apps():
+        try:
+            _RUN_OPTIONS_CACHE[app_name] = _load_run_options(app_name)
+        except Exception as e:
+            # A temporary ASC failure must not prevent the local UI from starting.
+            print(f"ASC startup preload failed for {app_name}: {e}", flush=True)
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    await anyio.to_thread.run_sync(_warm_run_options_cache)
+    yield
+
+
+app = FastAPI(title="aso-service", lifespan=lifespan)
 
 
 def _runs_for(app_name: str) -> list[str]:
@@ -45,10 +99,35 @@ def api_apps() -> dict:
 
 @app.get("/api/apps/{app_name}/versions")
 def api_versions(app_name: str) -> dict:
-    cfg = load_app(app_name)
-    from aso.clients.asc_read import ASCReadClient
+    cached = _RUN_OPTIONS_CACHE.get(app_name)
+    if not cached:
+        cached = _load_run_options(app_name)
+        _RUN_OPTIONS_CACHE[app_name] = cached
+    return {
+        "versions": cached["versions"],
+        "default_version": cached.get("default_version") or cached.get("latest_version"),
+    }
 
-    return {"versions": ASCReadClient.for_app(cfg).list_versions(cfg.asc_app_id)}
+
+@app.get("/api/apps/{app_name}/locales")
+def api_locales(app_name: str, base_version: str | None = None) -> dict:
+    cfg = load_app(app_name)
+    cached = _RUN_OPTIONS_CACHE.get(app_name)
+    if not cached:
+        cached = _load_run_options(app_name)
+        _RUN_OPTIONS_CACHE[app_name] = cached
+
+    version = base_version or cached.get("latest_version") or ""
+    locales_by_version = cached["locales_by_version"]
+    if version not in locales_by_version:
+        from aso.clients.asc_read import ASCReadClient
+
+        try:
+            metadata = ASCReadClient.for_app(cfg).current_metadata(cfg.asc_app_id, base_version)
+        except ValueError as e:
+            raise HTTPException(400, str(e)) from e
+        locales_by_version[version] = _locale_options(cfg, metadata)
+    return {"locales": locales_by_version[version]}
 
 
 @app.get("/api/apps/{app_name}/runs")
@@ -61,12 +140,15 @@ def api_run(app_name: str, run: str) -> dict:
     p = _run_path(app_name, run)
     meta = _read_json(p / "_run.json", {})
     requested = meta.get("locales", [])
-    done = sorted(f.stem for f in p.glob("*.json") if f.name not in ("_run.json",))
+    done = []
     locales = []
     for f in sorted(p.glob("*.json")):
         if f.name == "_run.json":
             continue
         d = _read_json(f, {})
+        if not d.get("locale"):
+            continue
+        done.append(d.get("locale", f.stem))
         v = d.get("validation", {})
         locales.append(
             {
@@ -75,6 +157,7 @@ def api_run(app_name: str, run: str) -> dict:
                 "subtitle_len": v.get("subtitle_len"),
                 "keywords_len": v.get("keywords_len"),
                 "ok": v.get("ok"),
+                "status": d.get("status") or ("valid" if v.get("ok") else "rejected"),
             }
         )
     leaks = (p / "leak_warnings.md").read_text() if (p / "leak_warnings.md").exists() else ""
@@ -83,7 +166,9 @@ def api_run(app_name: str, run: str) -> dict:
         "app": app_name,
         "run": run,
         "model": meta.get("model"),
+        "provider": meta.get("provider"),
         "base_version": meta.get("base_version"),
+        "asc_source": meta.get("asc_source"),
         "requested": requested,
         "done": [d for d in done],
         "finished": (p / "proposal.md").exists(),
@@ -109,20 +194,42 @@ def api_locale(app_name: str, run: str, locale: str) -> dict:
 async def api_start_run(app_name: str, body: dict | None = None) -> dict:
     body = body or {}
     cfg = load_app(app_name)  # validates app exists
-    out = run_dir(cfg)
-    locales = body.get("locales") or None
-    model = body.get("model") or "sonnet"
-    concurrency = int(body.get("concurrency") or 4)
+    active = _ACTIVE_RUN_TASKS.get(app_name)
+    if active is not None and not active.done():
+        raise HTTPException(409, f"a run for {app_name} is already in progress")
+    raw_locales = body.get("locales")
+    locales = None
+    if raw_locales is not None:
+        if not isinstance(raw_locales, list):
+            raise HTTPException(400, "locales must be an array")
+        locales = list(dict.fromkeys(str(locale).strip() for locale in raw_locales if str(locale).strip()))
+        if not locales:
+            raise HTTPException(400, "select at least one locale")
+    provider = (body.get("provider") or "anthropic").lower()
+    if provider not in ("anthropic", "openai"):
+        raise HTTPException(400, "provider must be 'anthropic' or 'openai'")
+    # process-wide selection (local single-user tool; mirrors the CLI --provider flag)
+    os.environ["ASO_LLM_PROVIDER"] = provider
+    model = body.get("model") or ("gpt-5.4" if provider == "openai" else "opus")
+    concurrency = int(body.get("concurrency") or 2)
+    if concurrency < 1:
+        raise HTTPException(400, "concurrency must be at least 1")
     base_version = body.get("base_version") or None
+    out = run_dir(cfg)
 
     async def _go():
         try:
             await propose_all(cfg, locales, model, concurrency, out=out, base_version=base_version)
         except Exception as e:  # surface in the run dir
             (out / "_error.txt").write_text(repr(e))
+        finally:
+            current = asyncio.current_task()
+            if _ACTIVE_RUN_TASKS.get(app_name) is current:
+                _ACTIVE_RUN_TASKS.pop(app_name, None)
 
-    asyncio.create_task(_go())
-    return {"app": app_name, "run": out.name}
+    task = asyncio.create_task(_go())
+    _ACTIVE_RUN_TASKS[app_name] = task
+    return {"app": app_name, "run": out.name, "provider": provider, "model": model}
 
 
 # --- static frontend (mounted last so /api wins) --------------------------------

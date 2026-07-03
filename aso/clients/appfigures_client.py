@@ -1,7 +1,7 @@
 """Appfigures rank client.
 
-Used purely for **discovery**: which keywords the app already ranks for in a
-country, and how those ranks are moving. Applyra (via the agent's MCP) handles
+Used to protect existing winners: which keywords the app already ranks for in a
+country, and how those ranks are moving. Applyra's trimmed REST client handles
 opportunity research (difficulty/traffic/KEI). The two are complementary.
 
 Endpoints (v2):

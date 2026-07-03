@@ -5,8 +5,12 @@ resolves credentials from `.env` using a per-app prefix (e.g. WAVERATE_*).
 
 .env lookup order per app named "waverate":
   WAVERATE_ASC_ISSUER_ID, WAVERATE_ASC_KEY_ID, WAVERATE_ASC_KEY_PATH  (or ASC_KEY inline PEM)
+  ASC_SALES_AND_REPORTS_KEY_ID, ASC_SALES_AND_REPORTS_KEY  (optional App Analytics key)
   WAVERATE_APPFIGURES_PAT
   WAVERATE_APPLYRA_KEY
+  SONAR_KEY (global) or WAVERATE_SONAR_KEY
+  CLAUDE_CODE_OAUTH_TOKEN (global; from `claude setup-token`) — runs the agent on
+    the Claude subscription instead of a paid API key
 
 Global overrides (no app prefix) take precedence over per-app vars for ASC:
   ASC_KEY (inline PEM), ASC_KEY_ID, ASC_ISSUER_ID
@@ -36,10 +40,20 @@ class Secrets:
     asc_key_pem: str | None = None  # inline PEM takes precedence over path
     _appfigures_pat: str | None = field(default=None, compare=False, repr=False)
     _applyra_key: str | None = field(default=None, compare=False, repr=False)
+    _sonar_key: str | None = field(default=None, compare=False, repr=False)
+    # Claude subscription OAuth token (`claude setup-token`) for the agent SDK —
+    # runs propose/describe on the subscription, not a paid API key.
+    _claude_oauth_token: str | None = field(default=None, compare=False, repr=False)
+    _openai_api_key: str | None = field(default=None, compare=False, repr=False)
     # Phase 3 write-back (App-Manager scoped key)
     asc_write_issuer_id: str | None = None
     asc_write_key_id: str | None = None
     asc_write_key_path: Path | None = None
+    # Sales and Reports scoped key for App Analytics reports.
+    asc_analytics_issuer_id: str | None = None
+    asc_analytics_key_id: str | None = None
+    asc_analytics_key_path: Path | None = None
+    asc_analytics_key_pem: str | None = None
 
     def asc_private_key(self) -> str:
         if self.asc_key_pem:
@@ -51,11 +65,34 @@ class Secrets:
             "<APP>_ASC_KEY_PATH in .env"
         )
 
+    def asc_analytics_private_key(self) -> str:
+        if self.asc_analytics_key_pem:
+            return self.asc_analytics_key_pem
+        if self.asc_analytics_key_path:
+            return Path(self.asc_analytics_key_path).read_text()
+        return self.asc_private_key()
+
+    def asc_analytics_credentials(self) -> tuple[str, str, str]:
+        return (
+            self.asc_analytics_issuer_id or self.asc_issuer_id,
+            self.asc_analytics_key_id or self.asc_key_id,
+            self.asc_analytics_private_key(),
+        )
+
     def appfigures_pat(self) -> str | None:
         return self._appfigures_pat
 
     def applyra_key(self) -> str | None:
         return self._applyra_key
+
+    def sonar_key(self) -> str | None:
+        return self._sonar_key
+
+    def claude_oauth_token(self) -> str | None:
+        return self._claude_oauth_token
+
+    def openai_api_key(self) -> str | None:
+        return self._openai_api_key
 
 
 @dataclass(frozen=True)
@@ -70,6 +107,8 @@ class AppConfig:
     android_glob: str
     locales: list[str]
     secrets: Secrets = field(repr=False)
+    sonar_app_id: str = ""  # trysonar.app internal app uuid (live rank source)
+    features_path: str = ""  # optional manual feature-inventory file (rel to repo root)
 
 
 def _env(key: str) -> str | None:
@@ -86,6 +125,7 @@ def _load_secrets_from_env(app_name: str) -> Secrets:
     Per-app vars: <PREFIX>_ASC_ISSUER_ID, <PREFIX>_ASC_KEY_ID, <PREFIX>_ASC_KEY_PATH,
                   <PREFIX>_APPFIGURES_PAT, <PREFIX>_APPLYRA_KEY
     Global override: ASC_KEY (inline PEM), ASC_KEY_ID, ASC_ISSUER_ID
+    Analytics override: ASC_SALES_AND_REPORTS_KEY/KEY_ID/KEY_PATH/ISSUER_ID
     """
     prefix = app_name.upper()
 
@@ -93,6 +133,9 @@ def _load_secrets_from_env(app_name: str) -> Secrets:
     asc_key_id = _env("ASC_KEY_ID") or _env(f"{prefix}_ASC_KEY_ID") or ""
     asc_key_pem = _env("ASC_KEY")  # global inline PEM (from .env ASC_KEY block)
     asc_key_path_str = _env(f"{prefix}_ASC_KEY_PATH")
+    analytics_key_path_str = _env("ASC_SALES_AND_REPORTS_KEY_PATH") or _env(
+        f"{prefix}_ASC_SALES_AND_REPORTS_KEY_PATH"
+    )
 
     return Secrets(
         asc_issuer_id=asc_issuer,
@@ -101,6 +144,20 @@ def _load_secrets_from_env(app_name: str) -> Secrets:
         asc_key_path=Path(asc_key_path_str) if asc_key_path_str else None,
         _appfigures_pat=_env(f"{prefix}_APPFIGURES_PAT"),
         _applyra_key=_env(f"{prefix}_APPLYRA_KEY"),
+        _sonar_key=_env("SONAR_KEY") or _env(f"{prefix}_SONAR_KEY"),
+        _claude_oauth_token=_env("CLAUDE_CODE_OAUTH_TOKEN") or _env(f"{prefix}_CLAUDE_CODE_OAUTH_TOKEN"),
+        _openai_api_key=_env("OPENAI_API_KEY") or _env(f"{prefix}_OPENAI_API_KEY"),
+        asc_analytics_issuer_id=(
+            _env("ASC_SALES_AND_REPORTS_ISSUER_ID")
+            or _env(f"{prefix}_ASC_SALES_AND_REPORTS_ISSUER_ID")
+        ),
+        asc_analytics_key_id=(
+            _env("ASC_SALES_AND_REPORTS_KEY_ID") or _env(f"{prefix}_ASC_SALES_AND_REPORTS_KEY_ID")
+        ),
+        asc_analytics_key_path=Path(analytics_key_path_str) if analytics_key_path_str else None,
+        asc_analytics_key_pem=(
+            _env("ASC_SALES_AND_REPORTS_KEY") or _env(f"{prefix}_ASC_SALES_AND_REPORTS_KEY")
+        ),
     )
 
 
@@ -116,6 +173,8 @@ def _registry() -> dict[str, AppConfig]:
             asc_app_id=raw["asc_app_id"],
             appfigures_product_id=raw["appfigures_product_id"],
             applyra_app_id=raw.get("applyra_app_id", ""),
+            sonar_app_id=raw.get("sonar_app_id", ""),
+            features_path=raw.get("features_path", ""),
             bundle_id=raw["bundle_id"],
             source_path=Path(raw["source_path"]),
             ios_glob=raw.get("ios_glob", ""),

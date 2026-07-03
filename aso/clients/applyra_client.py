@@ -63,12 +63,12 @@ class ApplyraClient:
             raise RuntimeError("APPLYRA_ASO key not found in configured secrets")
         return cls(key)
 
-    def _get(self, path: str, params: dict) -> dict:
+    def _get(self, path: str, params: dict, timeout: int = 30) -> dict:
         r = requests.get(
             f"{BASE}{path}",
             params={k: v for k, v in params.items() if v not in (None, "")},
             headers={"X-API-Key": self._key},
-            timeout=30,
+            timeout=timeout,
         )
         if r.status_code >= 400:
             raise RuntimeError(f"GET {path} -> {r.status_code}: {r.text[:200]}")
@@ -120,3 +120,115 @@ class ApplyraClient:
         for it in items[:limit]:
             out.append(it if isinstance(it, str) else (it.get("keyword") or it.get("term") or ""))
         return [s for s in out if s]
+
+    def niche_analysis(
+        self,
+        topic: str,
+        country: str,
+        lang: str,
+        store: str = "ITUNES",
+        limit: int = 20,
+    ) -> list[dict]:
+        """Wide keyword discovery from Applyra's niche analysis endpoint.
+
+        REST docs/dashboard route points to the same API base; live validation
+        confirmed `/niches` requires `topic` and `store`, and accepts the same
+        locale params as inspect/autocomplete. The endpoint can be slow because
+        it computes broader niche ideas, so discovery calls it sparingly.
+        """
+        d = self._get(
+            "/niches",
+            {"topic": topic, "store": store, "country": country, "lang": lang},
+            timeout=125,
+        )
+        rows = _extract_rows(d)
+        out: list[dict] = []
+        for row in rows:
+            item = _normalize_keyword_row(row)
+            if item:
+                out.append(item)
+            if len(out) >= limit:
+                break
+        return out
+
+
+def _extract_rows(value) -> list:
+    if isinstance(value, list):
+        return value
+    if not isinstance(value, dict):
+        return []
+
+    clusters = value.get("clusters")
+    if isinstance(clusters, list):
+        rows = []
+        for cluster in clusters:
+            if not isinstance(cluster, dict):
+                continue
+            keywords = cluster.get("keywords")
+            if isinstance(keywords, list):
+                rows.extend(keywords)
+        if rows:
+            return rows
+
+    preferred_keys = (
+        "keywords",
+        "keyword_ideas",
+        "keywordIdeas",
+        "suggestions",
+        "results",
+        "opportunities",
+        "niches",
+        "terms",
+        "related_keywords",
+        "relatedKeywords",
+    )
+    for key in preferred_keys:
+        child = value.get(key)
+        if isinstance(child, list):
+            return child
+        if isinstance(child, dict):
+            rows = _extract_rows(child)
+            if rows:
+                return rows
+
+    for child in value.values():
+        rows = _extract_rows(child)
+        if rows:
+            return rows
+    return []
+
+
+def _normalize_keyword_row(row) -> dict | None:
+    if isinstance(row, str):
+        term = row.strip()
+        return {"keyword": term} if term else None
+    if not isinstance(row, dict):
+        return None
+
+    term = (
+        row.get("keyword")
+        or row.get("term")
+        or row.get("query")
+        or row.get("phrase")
+        or row.get("name")
+    )
+    if not term:
+        return None
+
+    difficulty = row.get("difficulty") or row.get("difficulty_score") or row.get("difficultyScore")
+    traffic = row.get("traffic") or row.get("traffic_score") or row.get("trafficScore")
+    kei = row.get("kei")
+    kei_score = kei.get("score") if isinstance(kei, dict) else kei
+    kei_level = kei.get("level") if isinstance(kei, dict) else row.get("kei_level")
+    if kei_score in (None, "") and difficulty and traffic:
+        try:
+            kei_score = round(float(traffic) / float(difficulty), 2)
+        except (TypeError, ValueError, ZeroDivisionError):
+            kei_score = None
+    return {
+        "keyword": str(term).strip(),
+        "difficulty": difficulty,
+        "traffic": traffic,
+        "kei": kei_score or row.get("kei_score"),
+        "kei_level": kei_level,
+    }
