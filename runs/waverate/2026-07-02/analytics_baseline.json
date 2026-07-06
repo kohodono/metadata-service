@@ -1,23 +1,25 @@
 {
-  "captured_on": "2026-07-03",
+  "captured_on": "2026-07-06",
   "window_days": 14,
   "metrics": {
-    "impressions": null,
-    "product_page_views": null,
-    "first_time_downloads": null,
+    "impressions": 585,
+    "product_page_views": 14,
+    "first_time_downloads": 3,
     "redownloads": null,
     "updates": null,
-    "downloads": null,
+    "downloads": 3,
     "installs": null,
     "proceeds_usd": null,
     "paying_users": null,
     "in_app_purchases": null,
-    "product_page_conversion": null
+    "product_page_conversion": 0.21428571428571427
   },
-  "reports_used": [],
-  "source_notes": [],
-  "source_errors": [
-    "analytics report request creation failed: POST https://api.appstoreconnect.apple.com/v1/analyticsReportRequests -> 403\n{\n  \"errors\" : [ {\n    \"id\" : \"86f324c4-79d6-4247-beb0-ec62952724e9\",\n    \"status\" : \"403\",\n    \"code\" : \"FORBIDDEN_ERROR\",\n    \"title\" : \"This request is forbidden for security reasons\",\n    \"detail\" : \"The API key in use does not allow this request\"\n  } ]\n}",
-    "no analytics report requests found for app"
-  ]
+  "reports_used": [
+    "App Downloads Standard",
+    "App Store Discovery and Engagement Standard"
+  ],
+  "source_notes": [
+    "regenerated 2026-07-06 with fixed row-date windowing; original 2026-07-03 capture failed with 403 (key lacked Admin role to create report requests). Data through 2026-07-04 is all pre-deploy: metadata pushed 2026-07-04, released with 1.2.0 on 2026-07-06."
+  ],
+  "source_errors": []
 }
