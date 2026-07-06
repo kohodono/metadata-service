@@ -1,0 +1,319 @@
+{
+  "captured_on": "2026-07-06",
+  "coverage": {
+    "from": "2026-05-05",
+    "to": "2026-07-04"
+  },
+  "note": "all-time daily ASC analytics; ONE_TIME_SNAPSHOT authoritative through 2026-07-03, ONGOING daily reports after that",
+  "totals": {
+    "impressions": 2141,
+    "product_page_views": 99,
+    "first_time_downloads": 38,
+    "redownloads": 2,
+    "updates": 19,
+    "downloads": 38,
+    "product_page_conversion": 0.3838383838383838
+  },
+  "daily": {
+    "2026-05-05": {
+      "impressions": 23,
+      "product_page_views": 16,
+      "first_time_downloads": 7,
+      "downloads": 7,
+      "product_page_conversion": 0.4375
+    },
+    "2026-05-06": {
+      "impressions": 23,
+      "product_page_views": 4,
+      "first_time_downloads": 2,
+      "downloads": 2,
+      "product_page_conversion": 0.5
+    },
+    "2026-05-07": {
+      "impressions": 34,
+      "product_page_views": 2
+    },
+    "2026-05-08": {
+      "impressions": 31,
+      "product_page_views": 5
+    },
+    "2026-05-09": {
+      "impressions": 30,
+      "first_time_downloads": 3,
+      "downloads": 3
+    },
+    "2026-05-10": {
+      "impressions": 31,
+      "product_page_views": 2,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 0.5
+    },
+    "2026-05-11": {
+      "impressions": 35
+    },
+    "2026-05-12": {
+      "impressions": 29,
+      "product_page_views": 2,
+      "first_time_downloads": 1,
+      "updates": 5,
+      "downloads": 1,
+      "product_page_conversion": 0.5
+    },
+    "2026-05-13": {
+      "impressions": 29,
+      "updates": 1
+    },
+    "2026-05-14": {
+      "impressions": 25
+    },
+    "2026-05-15": {
+      "impressions": 29,
+      "product_page_views": 2,
+      "first_time_downloads": 2,
+      "redownloads": 1,
+      "downloads": 2,
+      "product_page_conversion": 1.0
+    },
+    "2026-05-16": {
+      "impressions": 35,
+      "product_page_views": 10
+    },
+    "2026-05-17": {
+      "impressions": 22,
+      "product_page_views": 1,
+      "updates": 1
+    },
+    "2026-05-18": {
+      "impressions": 38,
+      "product_page_views": 1,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 1.0
+    },
+    "2026-05-19": {
+      "impressions": 26
+    },
+    "2026-05-20": {
+      "impressions": 86,
+      "product_page_views": 1
+    },
+    "2026-05-21": {
+      "impressions": 26
+    },
+    "2026-05-22": {
+      "impressions": 30,
+      "updates": 4
+    },
+    "2026-05-23": {
+      "impressions": 24,
+      "product_page_views": 1
+    },
+    "2026-05-24": {
+      "impressions": 40,
+      "first_time_downloads": 1,
+      "downloads": 1
+    },
+    "2026-05-25": {
+      "impressions": 22
+    },
+    "2026-05-26": {
+      "impressions": 28,
+      "product_page_views": 2
+    },
+    "2026-05-27": {
+      "impressions": 47,
+      "product_page_views": 1,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 1.0
+    },
+    "2026-05-28": {
+      "impressions": 41,
+      "product_page_views": 4,
+      "first_time_downloads": 2,
+      "downloads": 2,
+      "product_page_conversion": 0.5
+    },
+    "2026-05-29": {
+      "impressions": 55,
+      "product_page_views": 2,
+      "first_time_downloads": 1,
+      "redownloads": 1,
+      "updates": 4,
+      "downloads": 1,
+      "product_page_conversion": 0.5
+    },
+    "2026-05-30": {
+      "impressions": 31,
+      "product_page_views": 3,
+      "first_time_downloads": 1,
+      "updates": 2,
+      "downloads": 1,
+      "product_page_conversion": 0.3333333333333333
+    },
+    "2026-05-31": {
+      "impressions": 36,
+      "product_page_views": 4,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 0.25
+    },
+    "2026-06-01": {
+      "impressions": 43,
+      "product_page_views": 1,
+      "updates": 1
+    },
+    "2026-06-02": {
+      "impressions": 35,
+      "product_page_views": 1
+    },
+    "2026-06-03": {
+      "impressions": 32,
+      "product_page_views": 1,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 1.0
+    },
+    "2026-06-04": {
+      "impressions": 28,
+      "product_page_views": 2
+    },
+    "2026-06-05": {
+      "impressions": 35,
+      "product_page_views": 1
+    },
+    "2026-06-06": {
+      "impressions": 21
+    },
+    "2026-06-07": {
+      "impressions": 18,
+      "first_time_downloads": 1,
+      "updates": 1,
+      "downloads": 1
+    },
+    "2026-06-08": {
+      "impressions": 41,
+      "product_page_views": 1,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 1.0
+    },
+    "2026-06-09": {
+      "impressions": 37,
+      "product_page_views": 1
+    },
+    "2026-06-10": {
+      "impressions": 31,
+      "product_page_views": 2
+    },
+    "2026-06-11": {
+      "impressions": 37,
+      "product_page_views": 3
+    },
+    "2026-06-12": {
+      "impressions": 19
+    },
+    "2026-06-13": {
+      "impressions": 28,
+      "product_page_views": 2,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 0.5
+    },
+    "2026-06-14": {
+      "impressions": 42
+    },
+    "2026-06-15": {
+      "impressions": 34,
+      "product_page_views": 2
+    },
+    "2026-06-16": {
+      "impressions": 24,
+      "product_page_views": 1,
+      "first_time_downloads": 2,
+      "downloads": 2,
+      "product_page_conversion": 2.0
+    },
+    "2026-06-17": {
+      "impressions": 33
+    },
+    "2026-06-18": {
+      "impressions": 26,
+      "first_time_downloads": 1,
+      "downloads": 1
+    },
+    "2026-06-19": {
+      "impressions": 45,
+      "product_page_views": 4,
+      "first_time_downloads": 4,
+      "downloads": 4,
+      "product_page_conversion": 1.0
+    },
+    "2026-06-20": {
+      "impressions": 23
+    },
+    "2026-06-21": {
+      "impressions": 18
+    },
+    "2026-06-22": {
+      "impressions": 29,
+      "product_page_views": 1
+    },
+    "2026-06-23": {
+      "impressions": 35,
+      "product_page_views": 1
+    },
+    "2026-06-24": {
+      "impressions": 71,
+      "product_page_views": 2,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 0.5
+    },
+    "2026-06-25": {
+      "impressions": 63,
+      "product_page_views": 1
+    },
+    "2026-06-26": {
+      "impressions": 54
+    },
+    "2026-06-27": {
+      "impressions": 58,
+      "product_page_views": 1
+    },
+    "2026-06-28": {
+      "impressions": 62,
+      "product_page_views": 2
+    },
+    "2026-06-29": {
+      "impressions": 37,
+      "product_page_views": 2,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 0.5
+    },
+    "2026-06-30": {
+      "impressions": 58,
+      "product_page_views": 1
+    },
+    "2026-07-01": {
+      "impressions": 36,
+      "product_page_views": 1,
+      "first_time_downloads": 1,
+      "downloads": 1,
+      "product_page_conversion": 1.0
+    },
+    "2026-07-02": {
+      "impressions": 23
+    },
+    "2026-07-03": {
+      "impressions": 30,
+      "product_page_views": 1
+    },
+    "2026-07-04": {
+      "impressions": 29,
+      "product_page_views": 1
+    }
+  }
+}

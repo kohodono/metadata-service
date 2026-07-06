@@ -11,6 +11,7 @@ import asyncio
 import json
 import os
 from contextlib import asynccontextmanager
+from datetime import datetime, timezone
 from pathlib import Path
 
 import anyio
@@ -26,6 +27,7 @@ RUNS_ROOT = REPO_ROOT / "runs"
 WEB_DIR = REPO_ROOT / "web"
 _RUN_OPTIONS_CACHE: dict[str, dict] = {}
 _ACTIVE_RUN_TASKS: dict[str, asyncio.Task] = {}
+_ACTIVE_DEPLOY_TASKS: dict[str, asyncio.Task] = {}
 
 
 def _locale_options(cfg, metadata: dict[str, dict]) -> list[dict]:
@@ -230,6 +232,79 @@ async def api_start_run(app_name: str, body: dict | None = None) -> dict:
     task = asyncio.create_task(_go())
     _ACTIVE_RUN_TASKS[app_name] = task
     return {"app": app_name, "run": out.name, "provider": provider, "model": model}
+
+
+def _mark_applied(run_path: Path) -> None:
+    """Flip lifecycle.applied_to_app_store on every valid locale after a deploy."""
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for f in run_path.glob("*.json"):
+        if f.name.startswith("_"):
+            continue
+        data = _read_json(f, {})
+        if data.get("locale") and data.get("status") == "valid":
+            lifecycle = data.setdefault("lifecycle", {})
+            lifecycle["applied_to_app_store"] = True
+            lifecycle["applied_at"] = now
+            f.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+
+
+@app.get("/api/apps/{app_name}/runs/{run}/deploy")
+def api_deploy_status(app_name: str, run: str) -> dict:
+    p = _run_path(app_name, run)
+    state = _read_json(p / "_deploy.json", {})
+    log = p / "_deploy.log"
+    if log.exists():
+        state["log_tail"] = "\n".join(log.read_text().splitlines()[-40:])
+    return state
+
+
+@app.post("/api/apps/{app_name}/runs/{run}/deploy")
+async def api_deploy(app_name: str, run: str) -> dict:
+    """Deploy a run's proposals to the store: the app repo's deploy script
+    regenerates the fastlane layout from the run dir and runs fastlane deliver.
+    Status lives in _deploy.json/_deploy.log inside the run dir, so it survives
+    server restarts the same way run progress does."""
+    cfg = load_app(app_name)
+    p = _run_path(app_name, run)
+    active = _ACTIVE_DEPLOY_TASKS.get(app_name)
+    if active is not None and not active.done():
+        raise HTTPException(409, f"a deploy for {app_name} is already in progress")
+    script = Path(cfg.source_path) / "analytics/aso/deploy_ios.sh"
+    if not script.exists():
+        raise HTTPException(400, f"deploy script not found in app repo: {script}")
+
+    started = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    status_file = p / "_deploy.json"
+    log_file = p / "_deploy.log"
+    status_file.write_text(json.dumps({"status": "running", "started_at": started}))
+
+    async def _go():
+        result: dict = {"status": "failed", "started_at": started}
+        try:
+            with log_file.open("wb") as log:
+                proc = await asyncio.create_subprocess_exec(
+                    "bash", str(script), str(p),
+                    cwd=cfg.source_path,
+                    stdout=log,
+                    stderr=asyncio.subprocess.STDOUT,
+                )
+                code = await proc.wait()
+            result["exit_code"] = code
+            if code == 0:
+                result["status"] = "succeeded"
+                _mark_applied(p)
+        except Exception as e:
+            result["error"] = repr(e)
+        finally:
+            result["finished_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            status_file.write_text(json.dumps(result))
+            current = asyncio.current_task()
+            if _ACTIVE_DEPLOY_TASKS.get(app_name) is current:
+                _ACTIVE_DEPLOY_TASKS.pop(app_name, None)
+
+    task = asyncio.create_task(_go())
+    _ACTIVE_DEPLOY_TASKS[app_name] = task
+    return {"app": app_name, "run": run, "status": "running"}
 
 
 # --- static frontend (mounted last so /api wins) --------------------------------

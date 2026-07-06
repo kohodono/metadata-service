@@ -12,12 +12,8 @@ from __future__ import annotations
 
 import functools
 import json
-<<<<<<< HEAD
-import sys
-=======
 import logging
 from dataclasses import dataclass, field
->>>>>>> e7a6cf6 (fixes, final proposition)
 
 import anyio
 
@@ -30,20 +26,7 @@ from aso.engine.features import FeatureInventory
 from aso.engine.protection import KeywordEvidence
 from aso.markets import market_for
 
-<<<<<<< HEAD
-# locale -> Appfigures/Applyra country code
-LOCALE_COUNTRIES = {
-    "en-US": "US", "en-CA": "CA", "en-GB": "GB", "en-AU": "AU",
-    "es-ES": "ES", "es-MX": "MX", "de-DE": "DE", "fr-FR": "FR",
-    "fr-CA": "CA", "pt-BR": "BR", "ru": "RU", "ja": "JP",
-    "ko": "KR", "zh-Hans": "CN",
-    # new locales (app localized these in 2026-06)
-    "zh-Hant": "TW", "th": "TH", "tr": "TR", "id": "ID",
-    "pl": "PL", "vi": "VN", "it": "IT",
-}
-=======
 log = logging.getLogger("aso.agent.tools")
->>>>>>> e7a6cf6 (fixes, final proposition)
 
 APPFIGURES_TOP = 12  # cap discovered ranks fed to the agent
 
@@ -67,22 +50,6 @@ class ResearchSession:
     _appfigures_terms: list = field(default_factory=list)
     _sonar_terms: list = field(default_factory=list)
 
-<<<<<<< HEAD
-    def _payload(source: str, rows: list[dict]):
-        body = {"source": source, "keywords": rows}
-        return {"content": [{"type": "text", "text": json.dumps(body, ensure_ascii=False)}]}
-
-    @tool(
-        "inspect_keyword",
-        "Keyword opportunity in THIS locale: difficulty (0-100), traffic (0-100), "
-        "KEI, plus a few `related` keyword ideas (discovery, same call). Lower "
-        "difficulty at similar traffic = better. Pass just the keyword.",
-        {"keyword": str},
-    )
-    async def inspect_keyword(args):
-        d = await anyio.to_thread.run_sync(
-            functools.partial(applyra.inspect, args["keyword"], country, locale)
-=======
     def __post_init__(self) -> None:
         market = market_for(self.locale)
         self.market = market
@@ -153,63 +120,8 @@ class ResearchSession:
                 "source_errors": self.source_errors,
             },
             ensure_ascii=False,
->>>>>>> e7a6cf6 (fixes, final proposition)
         )
 
-<<<<<<< HEAD
-    @tool(
-        "autocomplete",
-        "Real App Store search suggestions starting with a prefix, in THIS locale. "
-        "Use to discover what users actually search. Pass just the prefix.",
-        {"prefix": str},
-    )
-    async def autocomplete(args):
-        sugg = await anyio.to_thread.run_sync(
-            functools.partial(applyra.autocomplete, args["prefix"], country, locale)
-        )
-        return {"content": [{"type": "text", "text": json.dumps(sugg, ensure_ascii=False)}]}
-
-    @tool(
-        "appfigures_ranked",
-        "CURRENT keyword performance for this app in this locale: the keywords it "
-        "already ranks for / tracks, with rank and KEI. Use this to protect winners "
-        "— never drop a ranking or high-KEI term for an unproven new one. The result "
-        "carries a `source`: 'appfigures' (live ranks) or 'applyra_tracked' (fallback) "
-        "or 'unavailable' (no rank data — say so in your reasoning). No arguments.",
-        {},
-    )
-    async def appfigures_ranked(args):
-        # Primary: Appfigures live ranks. Fallback: Applyra tracked keywords (rank +
-        # KEI), which is reliable when the Appfigures account hits its quota.
-        try:
-            terms = (await anyio.to_thread.run_sync(af.ranked_terms, country))[:APPFIGURES_TOP]
-            if terms:
-                rows = [
-                    {"term": t.term, "pos": t.position, "pop": t.popularity, "delta": t.delta}
-                    for t in terms
-                ]
-                return _payload("appfigures", rows)
-        except Exception as e:  # appfigures down/over-quota -> fall back, don't fail the locale
-            print(f"  [{locale}] appfigures_ranked failed ({e}); falling back to Applyra", file=sys.stderr)
-
-        if app.applyra_app_id:
-            try:
-                tracked = await anyio.to_thread.run_sync(
-                    functools.partial(applyra.tracked_keywords, app.applyra_app_id, country, locale)
-                )
-                if tracked:
-                    rows = [
-                        {"term": t["keyword"], "rank": t["rank"], "kei": t["kei"],
-                         "difficulty": t["difficulty"], "traffic": t["traffic"]}
-                        for t in tracked[:APPFIGURES_TOP]
-                    ]
-                    return _payload("applyra_tracked", rows)
-            except Exception as e:
-                print(f"  [{locale}] applyra tracked_keywords failed ({e})", file=sys.stderr)
-
-        print(f"  [{locale}] no rank data available from any source", file=sys.stderr)
-        return _payload("unavailable", [])
-=======
     async def evidence(self) -> tuple[list[KeywordEvidence], list[str]]:
         await self.load_performance()
         evidence = [
@@ -233,7 +145,6 @@ class ResearchSession:
             for t in self._sonar_terms if t.term
         )
         return evidence, list(self.source_errors)
->>>>>>> e7a6cf6 (fixes, final proposition)
 
     def as_json(self) -> dict:
         return {

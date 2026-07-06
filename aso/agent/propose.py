@@ -75,32 +75,11 @@ def _as_bullets(x) -> list[str]:
     return []
 
 
-<<<<<<< HEAD
-async def propose_locale(
-    app: AppConfig,
-    locale: str,
-    current: dict,
-    features: FeatureInventory,
-    model: str | None = None,
-) -> Proposal:
-    options = ClaudeAgentOptions(
-        mcp_servers={"engine": build_engine_server(app, locale)},
-        allowed_tools=_ALLOWED,
-        permission_mode="bypassPermissions",
-        system_prompt=_PROMPT,
-        # Research is meant to be one batched turn (parallel tool calls) + a write
-        # turn; 8 is a hard ceiling that cuts the expensive quadratic-replay tail
-        # without starving a well-behaved session. See "Method" in propose.md.
-        max_turns=8,
-        model=model,
-    )
-=======
 def _clean_metadata_value(value) -> str:
     text = str(value or "").strip()
     if len(text) >= 2 and text[0] == text[-1] and text[0] in ("'", '"'):
         text = text[1:-1].strip()
     return text
->>>>>>> e7a6cf6 (fixes, final proposition)
 
 
 def _proposal_from_result(locale: str, final_text: str, trace: list[str]) -> Proposal:

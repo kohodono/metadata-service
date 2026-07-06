@@ -9,11 +9,8 @@
 asc_app_id            = "6762268275"
 appfigures_product_id = "338539449760"
 applyra_app_id        = "229306"   # Applyra internal app id (numeric) — tracked-keyword source
-<<<<<<< HEAD
-=======
 sonar_app_id          = "6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8"  # trysonar.app iOS app uuid — live rank source
 features_path         = "features/waverate.json"  # manual feature inventory; delete file to have the agent rebuild it
->>>>>>> e7a6cf6 (fixes, final proposition)
 bundle_id             = "com.kohodono-ar.waverate"
 source_path           = "/Users/kohodono/PycharmProjects/currency-converter"
 ios_glob              = "apps/ios/CurrencyConverter/**/*.swift"

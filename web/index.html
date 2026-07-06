@@ -176,6 +176,8 @@
   <label>run</label><select id="run"></select>
   <div class="spacer"></div>
   <span id="status" class="status"></span>
+  <span id="deploystate" class="status"></span>
+  <button id="deploy" title="Regenerate the fastlane layout in the app repo from this run and push it to App Store Connect">→ App Store</button>
   <button id="new" class="primary">+ New run</button>
 </header>
 
@@ -285,6 +287,7 @@ async function init(){
   $('#app').onchange = ()=>loadApp($('#app').value);
   $('#run').onchange = ()=>loadRun(cur.app,$('#run').value);
   $('#new').onclick = openRunModal;
+  $('#deploy').onclick = startDeploy;
   if(apps.length) await loadApp(apps[0]);
 }
 async function loadApp(a){
@@ -307,11 +310,14 @@ function runSummaryHTML(d){
 }
 async function loadRun(a,r){
   cur.run=r; cur.locale=null;
+  clearInterval(cur.dtimer);
   const apply = d => { renderList(d); renderLeaks(d.leaks);
     if(!cur.locale) $('#detail').innerHTML = runSummaryHTML(d);
     $('#status').textContent = d.finished ? '' : `running ${d.done.length}/${d.requested.length||'?'}`; };
   const d=await api(`/api/apps/${a}/runs/${r}`);
   apply(d);
+  $('#deploy').disabled = !d.finished;
+  refreshDeploy(a,r).then(s=>{ if(s.status==='running') pollDeploy(); });
   clearInterval(cur.timer);
   if(!d.finished){
     cur.timer=setInterval(async()=>{
@@ -321,6 +327,38 @@ async function loadRun(a,r){
     },4000);
   }
 }
+// --- deploy to App Store (fastlane layout + deliver, runs in the app repo) ---
+async function refreshDeploy(a,r){
+  const d = await api(`/api/apps/${a}/runs/${r}/deploy`);
+  if(a!==cur.app || r!==cur.run) return d;   // stale response after run switch
+  const el = $('#deploystate'), btn = $('#deploy');
+  if(d.status==='running'){ el.textContent='deploying…'; btn.disabled=true; }
+  else if(d.status==='succeeded'){ el.textContent=`deployed ${(d.finished_at||'').replace('T',' ').replace('+00:00',' UTC')}`; }
+  else if(d.status==='failed'){ el.textContent='deploy failed'; }
+  else el.textContent='';
+  return d;
+}
+function pollDeploy(){
+  clearInterval(cur.dtimer);
+  cur.dtimer = setInterval(async()=>{
+    const d = await refreshDeploy(cur.app,cur.run);
+    if(d.status && d.status!=='running'){
+      clearInterval(cur.dtimer);
+      $('#deploy').disabled = false;
+      if(d.status==='failed') alert('Deploy failed. Log tail:\n\n'+(d.log_tail||d.error||'(no log)'));
+    }
+  },3000);
+}
+async function startDeploy(){
+  if(!cur.app||!cur.run) return;
+  if(!confirm(`Deploy run ${cur.run} to App Store Connect?\n\nThis regenerates the fastlane layout in the app repo and pushes metadata + screenshots for all valid locales via fastlane deliver.`)) return;
+  const res = await api(`/api/apps/${cur.app}/runs/${cur.run}/deploy`,{method:'POST'});
+  if(res.detail){ alert(res.detail); return; }
+  $('#deploystate').textContent='deploying…';
+  $('#deploy').disabled = true;
+  pollDeploy();
+}
+
 function renderList(d){
   const done = Object.fromEntries((d.locales||[]).map(l=>[l.locale,l]));
   const order = (d.requested && d.requested.length) ? d.requested : (d.locales||[]).map(l=>l.locale);

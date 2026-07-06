@@ -121,6 +121,8 @@ def test_create_analytics_report_request_payload(monkeypatch):
 
 
 def test_collect_snapshot_can_initialize_missing_report_request():
+    created_types = []
+
     class FakeClient:
         def analytics_report_requests(self, app_id):
             assert app_id == "1234567890"
@@ -128,16 +130,20 @@ def test_collect_snapshot_can_initialize_missing_report_request():
 
         def create_analytics_report_request(self, app_id, access_type="ONGOING"):
             assert app_id == "1234567890"
-            assert access_type == "ONGOING"
-            return {"data": {"id": "request-1", "type": "analyticsReportRequests"}}
+            created_types.append(access_type)
+            return {"data": {"id": f"request-{access_type}", "type": "analyticsReportRequests"}}
 
         def analytics_reports(self, request_id):
-            assert request_id == "request-1"
+            assert request_id in ("request-ONGOING", "request-ONE_TIME_SNAPSHOT")
             return {"data": []}
 
     snapshot = collect_asc_analytics_snapshot(FakeClient(), "1234567890", ensure_report_request=True)
 
+    assert created_types == ["ONGOING", "ONE_TIME_SNAPSHOT"]
     assert snapshot.metrics["impressions"] is None
     assert snapshot.reports_used == []
-    assert snapshot.source_notes == ["analytics report request created; report files may become available later"]
+    assert snapshot.source_notes == [
+        "ONGOING report request created; report files may become available later",
+        "ONE_TIME_SNAPSHOT report request created; report files may become available later",
+    ]
     assert snapshot.source_errors == []

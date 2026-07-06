@@ -94,12 +94,15 @@ def collect_asc_analytics_snapshot(
     window_days: int = 14,
     max_segments: int = 30,
     ensure_report_request: bool = False,
-    report_request_access_type: str = "ONGOING",
+    report_request_access_type: str = "BOTH",
 ) -> ASCAnalyticsSnapshot:
     errors: list[str] = []
     notes: list[str] = []
     reports_used: list[str] = []
-    all_rows: list[dict[str, str]] = []
+    # Rows are kept per request accessType: a ONE_TIME_SNAPSHOT instance holds
+    # the full history in one file, so its rows overlap the ONGOING dailies and
+    # must be deduplicated by row date before aggregation.
+    rows_by_access: dict[str, list[dict[str, str]]] = {}
 
     try:
         requests_data = client.analytics_report_requests(app_id).get("data", [])
@@ -112,17 +115,32 @@ def collect_asc_analytics_snapshot(
             source_errors=[f"analytics report requests unavailable: {e}"],
         )
 
-    if not requests_data and ensure_report_request and hasattr(client, "create_analytics_report_request"):
-        try:
-            created = client.create_analytics_report_request(  # type: ignore[attr-defined]
-                app_id, access_type=report_request_access_type
-            )
-            created_data = created.get("data")
-            if created_data:
-                requests_data = [created_data]
-            notes.append("analytics report request created; report files may become available later")
-        except Exception as e:
-            errors.append(f"analytics report request creation failed: {e}")
+    if ensure_report_request and hasattr(client, "create_analytics_report_request"):
+        # ONGOING feeds the recurring daily reports (first files ~24-48h later);
+        # ONE_TIME_SNAPSHOT backfills all available history — needed for baselines.
+        # Creation requires an Admin-role key (one time); reads work with
+        # Sales and Reports / Finance keys afterwards.
+        existing_types = {
+            str((r.get("attributes") or {}).get("accessType") or "").upper() for r in requests_data
+        }
+        wanted = (
+            ("ONGOING", "ONE_TIME_SNAPSHOT")
+            if report_request_access_type.upper() in ("", "BOTH")
+            else (report_request_access_type.upper(),)
+        )
+        for access_type in wanted:
+            if access_type in existing_types:
+                continue
+            try:
+                created = client.create_analytics_report_request(  # type: ignore[attr-defined]
+                    app_id, access_type=access_type
+                )
+                created_data = created.get("data")
+                if created_data:
+                    requests_data.append(created_data)
+                notes.append(f"{access_type} report request created; report files may become available later")
+            except Exception as e:
+                errors.append(f"{access_type} report request creation failed: {e}")
 
     if not requests_data:
         return ASCAnalyticsSnapshot(
@@ -139,6 +157,8 @@ def collect_asc_analytics_snapshot(
         request_id = request.get("id")
         if not request_id:
             continue
+        access_type = str((request.get("attributes") or {}).get("accessType") or "").upper()
+        request_rows = rows_by_access.setdefault(access_type, [])
         try:
             reports = client.analytics_reports(request_id).get("data", [])
         except Exception as e:
@@ -168,7 +188,7 @@ def collect_asc_analytics_snapshot(
                     if not url:
                         continue
                     try:
-                        all_rows.extend(read_report_rows(download_report_segment(url)))
+                        request_rows.extend(read_report_rows(download_report_segment(url)))
                         reports_used.append(report_name)
                     except Exception as e:
                         errors.append(f"download failed for report {report_name}: {e}")
@@ -181,6 +201,17 @@ def collect_asc_analytics_snapshot(
                 break
         if downloaded >= max_segments:
             break
+
+    # The snapshot is authoritative up to its last row date; ONGOING dailies
+    # only contribute days after that. Then keep only rows inside the window
+    # by their own Date column — instance processingDate says when the file
+    # was generated, not which days its rows cover.
+    snapshot_rows = rows_by_access.get("ONE_TIME_SNAPSHOT", [])
+    other_rows = [r for access, rows in rows_by_access.items() if access != "ONE_TIME_SNAPSHOT" for r in rows]
+    snapshot_max = max((d for d in (_row_date(r) for r in snapshot_rows) if d), default="")
+    merged = snapshot_rows + [r for r in other_rows if _row_date(r) > snapshot_max]
+    cutoff_iso = cutoff.isoformat()
+    all_rows = [r for r in merged if not _row_date(r) or _row_date(r) >= cutoff_iso]
 
     return ASCAnalyticsSnapshot(
         captured_on=date.today().isoformat(),
@@ -348,13 +379,33 @@ def _norm_value(value: str | None) -> str:
 
 
 def _looks_relevant_report(name: str) -> bool:
-    n = name.lower()
-    return any(word in n for word in ("app store", "download", "install", "discovery", "engagement", "page"))
+    """Only the two reports that carry the App Analytics page metrics.
+
+    'App Store Discovery and Engagement Standard' → impressions, page views, taps.
+    'App Downloads Standard' → first-time downloads, redownloads, updates.
+    Exact names on purpose: substring matching on 'app store' used to pull in
+    purchases/commerce reports, and reading Standard + Detailed together would
+    double-count the same events.
+    """
+    return name.lower() in ("app store discovery and engagement standard", "app downloads standard")
+
+
+def _row_date(row: dict[str, str]) -> str:
+    """ISO date (YYYY-MM-DD) of a report row, or '' when the row has none."""
+    return str(row.get("Date") or row.get("date") or "")[:10]
 
 
 def _instance_in_window(instance: dict, cutoff: date) -> bool:
+    """Accept only DAILY instances inside the window.
+
+    ONGOING requests generate DAILY, WEEKLY and MONTHLY instances for the same
+    dates; summing them all would count each day up to three times.
+    """
     attrs = instance.get("attributes") or {}
-    raw = attrs.get("granularity") or attrs.get("processingDate") or attrs.get("date")
+    granularity = str(attrs.get("granularity") or "").upper()
+    if granularity and granularity != "DAILY":
+        return False
+    raw = attrs.get("processingDate") or attrs.get("date")
     if not raw:
         return True
     try:
