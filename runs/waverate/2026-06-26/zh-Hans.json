@@ -1,0 +1,73 @@
+{
+  "locale": "zh-Hans",
+  "current": {
+    "name": "Waverate：汇率转换器",
+    "subtitle": "实时汇率·离线·走势图·旅行换汇",
+    "keywords": "换算,计算器,货币换算,币种转换,出国换汇,美元,欧元,日元,英镑,港元,人民币,韩元,外币,多币种,兑换,换汇,日元汇率,澳元,欧元汇率,加元,印度卢比,离线汇率,旅游"
+  },
+  "proposed": {
+    "title": "Waverate：货币换算计算器",
+    "subtitle": "实时汇率查询·离线·走势图",
+    "keywords": "汇率计算器,货币兑换,汇率转换器,货币转换器,货币汇率,外币,出国换汇,旅游,多币种,兑换,换汇,币种转换,美元,欧元,日元,英镑,港元,人民币,韩元,澳元,加元,印度卢比,日元汇率,欧元汇率",
+    "keyword_candidates": [
+      "汇率计算器",
+      "货币兑换",
+      "汇率转换器",
+      "货币转换器",
+      "货币汇率",
+      "外币",
+      "出国换汇",
+      "旅游",
+      "多币种",
+      "兑换",
+      "换汇",
+      "币种转换",
+      "美元",
+      "欧元",
+      "日元",
+      "英镑",
+      "港元",
+      "人民币",
+      "韩元",
+      "澳元",
+      "加元",
+      "印度卢比",
+      "日元汇率",
+      "欧元汇率"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "**货币换算** is the single best head term: traffic **82**, difficulty **21**, KEI **3.90** — lowest difficulty of all inspected terms at equal traffic",
+      "Appending **计算器** in the same title string indexes 货币计算器 (autocomplete hit) and 换算计算器 for zero extra slots",
+      "Frees **汇率转换器** (old title anchor, traffic **63**) into the keyword field where it gains a fresh slot",
+      "16 chars — well under the **30-char cap**, no truncation risk"
+    ],
+    "subtitle": [
+      "**汇率查询** (traffic **69**, KEI **2.65**) is the highest-KEI term not yet covered by title; anchoring it here indexes 实时汇率查询 as a phrase",
+      "**离线** signals the offline-mode differentiator — a top feature absent from most competitor titles in CN",
+      "**走势图** covers rate-history-chart searchers; distinct from conversion terms so no overlap with title",
+      "13 chars — leaves subtitle budget intact, all three concepts unambiguous"
+    ],
+    "keywords": [
+      "**汇率计算器** leads: traffic **82**, KEI **2.83** — same traffic tier as 货币换算 but now unclaimed by title/subtitle, so it earns a dedicated keyword slot",
+      "Autocomplete-sourced terms (**货币兑换, 货币转换器, 货币汇率**) are real user queries confirmed by the suggest API; they add new surface area not covered by title characters",
+      "Currency codes (美元→印度卢比) are long-tail but searcher-intent is high-precision; carried forward from current metadata as all are feature-honest (app supports each)",
+      "**日元汇率 / 欧元汇率** retained from current keywords as possible existing-rank holders (appfigures_ranked unavailable); their components appear in subtitle so overlap risk is low"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 16,
+    "subtitle_len": 13,
+    "keywords_len": 96
+  },
+  "rejected_offlimits": [
+    "货币交易平台 — appeared in autocomplete but maps to forex/trading (off-limits)",
+    "货币基金 — appeared in autocomplete but maps to money-market investment (off-limits)",
+    "比特币 / 加密货币 — crypto class, off-limits",
+    "汇款 / 转账 — money transfer / remittance, off-limits"
+  ]
+}

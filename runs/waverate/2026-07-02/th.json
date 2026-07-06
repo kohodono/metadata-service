@@ -1,0 +1,632 @@
+{
+  "locale": "th",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "th",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "อัตราแลกเปลี่ยน",
+          "แปลง",
+          "ค่าเงิน"
+        ],
+        "candidates": [
+          {
+            "term": "อัตราแลกเปลี่ยนเงิน",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "อัตราแลกเปลี่ยน",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "อัตราแลกเปลี่ยนเงินวันนี้",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "อัตราแลกเปลี่ยน",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "อัตราแลกเปลี่ยน สกุลเงินทั้งหมด",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "อัตราแลกเปลี่ยน",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "อัตราแลกเปลี่ยน",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "อัตราแลกเปลี่ยน",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงวิดีโอเป็นmp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงไฟล์ pdf",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงรูปเป็นpdf",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงค่าเงิน",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงไฟล์ jpg",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงไฟล์ mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงสกุลเงิน",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงไฟล์ pdf ฟรี",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงไฟล์",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "แปลงเสียง",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "แปลง",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "ค่าเงินต่างประเทศ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "ค่าเงิน",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "ค่าเงิน",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "ค่าเงิน",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "อัตราแลกเปลี่ยน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "อัตราแลกเปลี่ยน",
+            "difficulty": 56,
+            "traffic": 89,
+            "kei": 1.59,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "แปลงสกุลเงิน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "แปลงสกุลเงิน",
+            "difficulty": 59,
+            "traffic": 43,
+            "kei": 0.73,
+            "kei_level": "good"
+          },
+          {
+            "term": "แปลงเงิน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "แปลงเงิน",
+            "difficulty": 23,
+            "traffic": 25,
+            "kei": 1.09,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "ค่าเงิน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "ค่าเงิน",
+            "difficulty": 44,
+            "traffic": 56,
+            "kei": 1.27,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "ค่าเงินบาท",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "ค่าเงินบาท",
+            "difficulty": 21,
+            "traffic": 8,
+            "kei": 0.38,
+            "kei_level": "low"
+          },
+          {
+            "term": "แลกเงิน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "แลกเงิน",
+            "difficulty": 37,
+            "traffic": 66,
+            "kei": 1.78,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "เรทเงิน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "เรทเงิน",
+            "difficulty": 35,
+            "traffic": 68,
+            "kei": 1.94,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "สกุลเงิน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "สกุลเงิน",
+            "difficulty": 63,
+            "traffic": 60,
+            "kei": 0.95,
+            "kei_level": "good"
+          },
+          {
+            "term": "ดอลลาร์",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "ดอลลาร์",
+            "difficulty": 18,
+            "traffic": 8,
+            "kei": 0.44,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "เยน",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "เยน",
+            "difficulty": 22,
+            "traffic": 8,
+            "kei": 0.36,
+            "kei_level": "low"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'TH', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "th",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: อัตราแลกเปลี่ยน",
+    "subtitle": "แปลงสกุลเงิน เรทสด ออฟไลน์",
+    "keywords": "ค่าเงิน,แลกเงิน,เรทเงิน,ดอลลาร์,เยน,ยูโร,บาท,usd,eur,กราฟ,ปอนด์,วอน,หยวน,แปลงเงิน,คำนวณ,เที่ยว",
+    "keyword_candidates": [
+      "ค่าเงิน",
+      "แลกเงิน",
+      "เรทเงิน",
+      "ดอลลาร์",
+      "เยน",
+      "ยูโร",
+      "บาท",
+      "usd",
+      "eur",
+      "กราฟ",
+      "ปอนด์",
+      "วอน",
+      "หยวน",
+      "แปลงเงิน",
+      "คำนวณ",
+      "เที่ยว"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — อัตราแลกเปลี่ยน (exchange rate) KEI 1.59 (d56/t89) is the TH head; 25/30"
+    ],
+    "subtitle": [
+      "แปลงสกุลเงิน (currency conversion, 0.73) + เรทสด (live rate) + ออฟไลน์ (offline); 26/30"
+    ],
+    "keywords": [
+      "**เรทเงิน** KEI 1.94 (d35/t68) and **แลกเงิน** 1.78 (d37/t66) — top measured TH opportunities",
+      "**ค่าเงิน** 1.27 (d44/t56) currency-value head; บาท anchors THB combos",
+      "currency names ดอลลาร์/เยน/ยูโร/ปอนด์/วอน/หยวน + usd/eur codes",
+      "[intent-rebalance 2026-07-02, applyra-verified] +แปลงเงิน (d23/t25, KEI 1.09), +คำนวณ (d58/t96, KEI 1.66 — calculate), +เที่ยว (d67/t48, KEI 0.72 — travel)",
+      "[intent-rebalance 2026-07-02, applyra-verified] วันนี้ t8 / 'ค่าเงินวันนี้' t8 — skipped (doc hypothesis not supported); หยวน KEI 1.6 kept"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 25,
+    "subtitle_len": 26,
+    "keywords_len": 94
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'TH', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "ค่าเงิน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "แลกเงิน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "เรทเงิน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ดอลลาร์",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "เยน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ยูโร",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "บาท",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "กราฟ",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ปอนด์",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "วอน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "หยวน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "แปลงเงิน",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "คำนวณ",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "เที่ยว",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'TH', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

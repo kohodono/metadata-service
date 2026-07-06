@@ -1,0 +1,65 @@
+{
+  "locale": "ru",
+  "current": {
+    "name": "Waverate: Конвертер валют",
+    "subtitle": "Курсы онлайн и офлайн, графики",
+    "keywords": "обмен,доллар,евро,рубль,тенге,лира,иена,юань,бат,история,калькулятор,converter,франк,фунт,usd,eur"
+  },
+  "proposed": {
+    "title": "Обмен валют — Waverate",
+    "subtitle": "Конвертер, офлайн, графики",
+    "keywords": "курс,калькулятор,история,доллар,евро,рубль,юань,тенге,дирхам,лира,иена,франк,фунт,converter,usd,eur",
+    "keyword_candidates": [
+      "курс",
+      "калькулятор",
+      "история",
+      "доллар",
+      "евро",
+      "рубль",
+      "юань",
+      "тенге",
+      "дирхам",
+      "лира",
+      "иена",
+      "франк",
+      "фунт",
+      "converter",
+      "usd",
+      "eur"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "'обмен валют': difficulty **27**, traffic **79**, KEI **2.93** — best ratio of all inspected head terms",
+      "Displaces 'конвертер валют' (KEI 1.76, difficulty 34) from title; 'конвертер' moves to subtitle for uninterrupted coverage",
+      "Brand 'Waverate' anchored at end; **22 chars** — 8 below limit, no wasted space"
+    ],
+    "subtitle": [
+      "'Конвертер' covers 'конвертер валют' searches (traffic **60**) without repeating 'валют' from title",
+      "Autocomplete confirmed 'офлайн конвертер' as a live user query — makes offline mode a first-class signal",
+      "'графики' surfaces the rate-history-charts feature; **26 chars**, all three terms are feature-honest"
+    ],
+    "keywords": [
+      "'курс' leads — pairs with 'валют' already in the title to help index the phrase 'курс валют' (traffic **63**) at zero duplication cost in the keyword field",
+      "'калькулятор' (calculator SHIPS) and 'история' (rate-history charts SHIP) preserved from live metadata; both feature-honest",
+      "Currency roster retained from live metadata; 'дирхам' added — UAE is a top Russian expat and travel market; 'бат' dropped (lowest relevance) to fit **99 chars**",
+      "'converter', 'usd', 'eur' kept for Latin-script cross-language searches common among bilingual Russian App Store users"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 22,
+    "subtitle_len": 26,
+    "keywords_len": 99
+  },
+  "rejected_offlimits": [
+    "крипто / биткоин — crypto does not ship",
+    "форекс / трейдинг / акции — no trading or stocks feature",
+    "перевод / денежные переводы — no money-transfer or remittance feature",
+    "уведомления / оповещения — no push alerts shipped",
+    "Apple Watch / часы — no watch app",
+    "валюта онлайн — KEI 0.28, traffic 9; too weak for a keyword slot even though honest"
+  ]
+}

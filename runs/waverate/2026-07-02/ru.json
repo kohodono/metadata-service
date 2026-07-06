@@ -1,0 +1,1155 @@
+{
+  "locale": "ru",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "ru",
+    "ranked_search_terms": [
+      {
+        "term": "waverate: курс валют",
+        "rank": 1,
+        "kei": 0.42,
+        "traffic": 5,
+        "difficulty": 12,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "лира",
+        "rank": 4,
+        "kei": 0.33,
+        "traffic": 5,
+        "difficulty": 15,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "юань",
+        "rank": 7,
+        "kei": 0.26,
+        "traffic": 5,
+        "difficulty": 19,
+        "delta": 1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "конвертер и калькулятор офлайн",
+        "rank": 12,
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 37,
+        "delta": 1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "бат",
+        "rank": 21,
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "фунт",
+        "rank": 22,
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 27,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "тенге",
+        "rank": 23,
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 41,
+        "delta": 2,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "иена",
+        "rank": 57,
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 65,
+        "delta": 1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "рубль",
+        "rank": 89,
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 46,
+        "delta": -9,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "франк",
+        "rank": 97,
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 50,
+        "delta": 0,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "евро",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 60,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "история",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 47,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "онлайн",
+        "kei": 0.87,
+        "traffic": 77,
+        "difficulty": 89,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "обмен",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 50,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 69,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "графики",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 41,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "eur",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 47,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "валютный",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 47,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "доллар",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 47,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "курс",
+          "конвертер"
+        ],
+        "candidates": [
+          {
+            "term": "курс валют",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курсы валют",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курский транспорт",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курсы",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курсы обучение",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курс валют виджет",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курсовая работа",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курсы валют онлайн",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курс пилатеса",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "курс пилатеса бесплатно",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "курс",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер валют",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер pdf",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер видео",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер jpg",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер видео в mp4",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер плюс",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер фото",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер изображений",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "конвертер аудио",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "конвертер",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "дирхам",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "дирхам",
+            "difficulty": 38,
+            "traffic": 63,
+            "kei": 1.66,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "злотый",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "злотый",
+            "difficulty": 40,
+            "traffic": 8,
+            "kei": 0.2,
+            "kei_level": "low"
+          },
+          {
+            "term": "гривна",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "гривна",
+            "difficulty": 14,
+            "traffic": 8,
+            "kei": 0.57,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "вона",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "вона",
+            "difficulty": 36,
+            "traffic": 58,
+            "kei": 1.61,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "песо",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "песо",
+            "difficulty": 29,
+            "traffic": 84,
+            "kei": 2.9,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "рупия",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "рупия",
+            "difficulty": 5,
+            "traffic": 8,
+            "kei": 1.6,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "converter",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "converter",
+            "difficulty": 41,
+            "traffic": 48,
+            "kei": 1.17,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "калькулятор",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "калькулятор",
+            "difficulty": 75,
+            "traffic": 79,
+            "kei": 1.05,
+            "kei_level": "excellent"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'RU', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "ru",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: Конвертер валют",
+    "subtitle": "Курсы онлайн и офлайн, графики",
+    "keywords": "обмен,доллар,евро,рубль,тенге,лира,иена,юань,бат,история,калькулятор,converter,франк,фунт,usd,eur"
+  },
+  "proposed": {
+    "title": "Waverate: Конвертер валют",
+    "subtitle": "Курсы онлайн и офлайн, графики",
+    "keywords": "рубль,тенге,лира,иена,юань,бат,франк,фунт,обмен,доллар,евро,usd,eur,калькулятор,дирхам,песо,вона",
+    "keyword_candidates": [
+      "рубль",
+      "тенге",
+      "лира",
+      "иена",
+      "юань",
+      "бат",
+      "франк",
+      "фунт",
+      "обмен",
+      "доллар",
+      "евро",
+      "usd",
+      "eur",
+      "калькулятор",
+      "дирхам",
+      "песо",
+      "вона"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — ranks #1 for 'waverate: курс валют'; конвертер/валют index from title"
+    ],
+    "subtitle": [
+      "kept — legacy phrase 'конвертер и калькулятор офлайн' still ranks #12"
+    ],
+    "keywords": [
+      "replaced 2/16 (13%): **converter** (latin word in RU store, score ~49, KEI 1.17 measured) and **история** (score ~48, d59 — subtitle's 'графики' covers the history/chart intent)",
+      "8 ranked terms protected: **лира #4**, **юань #7**, **бат #21**, **фунт #22**, **тенге #23**, иена #57, рубль #89, франк #97",
+      "added **песо** (KEI 2.9, d29/t84) and **дирхам** (1.66, d38/t63 — UAE travel corridor); вона (1.61) queued as overflow",
+      "**калькулятор** kept (score 79 ≥70): built-in calculator ships and d75 is priced in by relevance"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 25,
+    "subtitle_len": 30,
+    "keywords_len": 96
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "обмен",
+      "доллар",
+      "евро",
+      "рубль",
+      "тенге",
+      "лира",
+      "иена",
+      "юань",
+      "бат",
+      "история",
+      "калькулятор",
+      "converter",
+      "франк",
+      "фунт",
+      "usd",
+      "eur"
+    ],
+    "protected_keywords": [
+      {
+        "term": "рубль",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 89"
+        ],
+        "rank": 89,
+        "kei": 0.11,
+        "traffic": 52,
+        "difficulty": 27,
+        "delta": -9,
+        "popularity": null
+      },
+      {
+        "term": "тенге",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 23"
+        ],
+        "rank": 23,
+        "kei": 0.12,
+        "traffic": 63,
+        "difficulty": 18,
+        "delta": 2,
+        "popularity": null
+      },
+      {
+        "term": "лира",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 4"
+        ],
+        "rank": 4,
+        "kei": 0.33,
+        "traffic": 12,
+        "difficulty": 15,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "иена",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 57"
+        ],
+        "rank": 57,
+        "kei": 0.08,
+        "traffic": 12,
+        "difficulty": 44,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "юань",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 7"
+        ],
+        "rank": 7,
+        "kei": 0.26,
+        "traffic": 8,
+        "difficulty": 9,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "бат",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 21"
+        ],
+        "rank": 21,
+        "kei": 0.13,
+        "traffic": 96,
+        "difficulty": 36,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "франк",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 97"
+        ],
+        "rank": 97,
+        "kei": 0.1,
+        "traffic": 60,
+        "difficulty": 40,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "фунт",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 22"
+        ],
+        "rank": 22,
+        "kei": 0.19,
+        "traffic": 56,
+        "difficulty": 15,
+        "delta": 0,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "история",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.11"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 56,
+        "difficulty": 47,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "converter",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.17"
+        ],
+        "rank": null,
+        "kei": 1.17,
+        "traffic": 48,
+        "difficulty": 41,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'RU', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "обмен",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 96,
+        "difficulty": 48,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "доллар",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 65,
+        "difficulty": 31,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "евро",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 100,
+        "difficulty": 45,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "рубль",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 89,
+        "kei": 0.11,
+        "traffic": 52,
+        "difficulty": 27,
+        "delta": -9,
+        "popularity": null
+      },
+      {
+        "term": "тенге",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 23,
+        "kei": 0.12,
+        "traffic": 63,
+        "difficulty": 18,
+        "delta": 2,
+        "popularity": null
+      },
+      {
+        "term": "лира",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 4,
+        "kei": 0.33,
+        "traffic": 12,
+        "difficulty": 15,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "иена",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 57,
+        "kei": 0.08,
+        "traffic": 12,
+        "difficulty": 44,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "юань",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 7,
+        "kei": 0.26,
+        "traffic": 8,
+        "difficulty": 9,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "бат",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 21,
+        "kei": 0.13,
+        "traffic": 96,
+        "difficulty": 36,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "история",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 56,
+        "difficulty": 47,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "калькулятор",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.05,
+        "traffic": 79,
+        "difficulty": 75,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "converter",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.17,
+        "traffic": 48,
+        "difficulty": 41,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "франк",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 97,
+        "kei": 0.1,
+        "traffic": 60,
+        "difficulty": 40,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "фунт",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 22,
+        "kei": 0.19,
+        "traffic": 56,
+        "difficulty": 15,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.07,
+        "traffic": 79,
+        "difficulty": 50,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 100,
+        "difficulty": 47,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "дирхам",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "песо",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "вона",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'RU', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

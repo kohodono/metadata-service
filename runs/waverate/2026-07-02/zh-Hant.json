@@ -1,0 +1,794 @@
+{
+  "locale": "zh-Hant",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "zh-Hant",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "匯率",
+          "貨幣",
+          "換匯"
+        ],
+        "candidates": [
+          {
+            "term": "匯率換算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率計算機",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率全球通",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率轉換器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率換算計算機",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率通",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率轉換",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率計算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率追蹤 & 換算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "匯率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣轉換器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣換算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣換算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣轉換",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣換算 日元 韓元 美元 台幣 歐元 磅",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣兌換",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣轉換器 即時匯率 貨幣換算 貨幣匯率",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣計算機",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "貨幣匯率",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "貨幣",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "換匯計算機",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "換匯",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "換匯",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "換匯",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "換匯率",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "換匯",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "匯率",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "匯率",
+            "difficulty": 72,
+            "traffic": 78,
+            "kei": 1.08,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "匯率換算",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "匯率換算",
+            "difficulty": 54,
+            "traffic": 89,
+            "kei": 1.65,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "貨幣轉換",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "貨幣轉換",
+            "difficulty": 58,
+            "traffic": 100,
+            "kei": 1.72,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "換匯",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "換匯",
+            "difficulty": 38,
+            "traffic": 85,
+            "kei": 2.24,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "美元",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "美元",
+            "difficulty": 40,
+            "traffic": 10,
+            "kei": 0.25,
+            "kei_level": "low"
+          },
+          {
+            "term": "日圓",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "日圓",
+            "difficulty": 38,
+            "traffic": 10,
+            "kei": 0.26,
+            "kei_level": "low"
+          },
+          {
+            "term": "匯率查詢",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "匯率查詢",
+            "difficulty": 30,
+            "traffic": 68,
+            "kei": 2.27,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "外幣",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "外幣",
+            "difficulty": 46,
+            "traffic": 63,
+            "kei": 1.37,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "台幣",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "台幣",
+            "difficulty": 45,
+            "traffic": 9,
+            "kei": 0.2,
+            "kei_level": "low"
+          },
+          {
+            "term": "英鎊",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "英鎊",
+            "difficulty": 18,
+            "traffic": 8,
+            "kei": 0.44,
+            "kei_level": "moderate"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'TW', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "zh-Hant",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: 匯率換算器",
+    "subtitle": "即時匯率·離線·走勢圖·換匯",
+    "keywords": "匯率查詢,貨幣轉換,外幣,美元,日圓,歐元,英鎊,台幣,港幣,人民幣,韓元,泰銖,澳幣,加幣,出國,兌換,圖表,外幣換算,今日匯率,匯率計算,旅行,計算機",
+    "keyword_candidates": [
+      "匯率查詢",
+      "貨幣轉換",
+      "外幣",
+      "美元",
+      "日圓",
+      "歐元",
+      "英鎊",
+      "台幣",
+      "港幣",
+      "人民幣",
+      "韓元",
+      "泰銖",
+      "澳幣",
+      "加幣",
+      "出國",
+      "兌換",
+      "圖表",
+      "外幣換算",
+      "今日匯率",
+      "匯率計算",
+      "旅行",
+      "計算機"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — 匯率換算 KEI 1.65 (d54/t89) head, mirrors the proven zh-Hans title; 16/30"
+    ],
+    "subtitle": [
+      "mirrors the zh-Hans subtitle that ranks #1 in CN; 換匯 KEI 2.24 (d38/t85) indexes from here; all props shipped; 14/30"
+    ],
+    "keywords": [
+      "**匯率查詢** KEI 2.27 (d30/t68) and **貨幣轉換** 1.72 (t100) — top TW opportunities",
+      "**出國** + subtitle's 換匯 mirror the 出国换汇 combo that ranks #6 in CN",
+      "regional currencies 台幣/港幣/人民幣/韓元/泰銖/澳幣/加幣 follow the proven exotic-currency playbook",
+      "美元/日圓 measured t8-10 solo but kept: they combine with 匯率 (title) for pair queries",
+      "[intent-rebalance 2026-07-02, applyra-verified] +今日匯率 (d21/t68, KEI 3.24), +外幣換算 (d35/t82, KEI 2.34), +匯率計算 (d36/t60, KEI 1.67), +計算機 (t100, KEI 1.35), +旅行 (KEI 1.16) — field 55→77 chars (CJK compounds added explicitly, no cross-term combining assumed)",
+      "[intent-rebalance 2026-07-02, applyra-verified] 出國換匯 phrase t8 moderate — components 出國+兌換 already in field, compound not added; 韓元 KEI 2.16 kept"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 15,
+    "subtitle_len": 14,
+    "keywords_len": 77
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'TW', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "匯率查詢",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "貨幣轉換",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "外幣",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "美元",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "日圓",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "歐元",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "英鎊",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "台幣",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "港幣",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "人民幣",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "韓元",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "泰銖",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "澳幣",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "加幣",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "出國",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "兌換",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "圖表",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "外幣換算",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "今日匯率",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "匯率計算",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "旅行",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "計算機",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'TW', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

@@ -1,0 +1,974 @@
+{
+  "locale": "de-DE",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "de-DE",
+    "ranked_search_terms": [
+      {
+        "term": "rubel",
+        "rank": 34,
+        "kei": 0.28,
+        "traffic": 5,
+        "difficulty": 18,
+        "delta": -13,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "währungsumrechner offline",
+        "rank": 95,
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 40,
+        "delta": 0,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "wechselkurs",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 59,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "yuan",
+        "kei": 0.22,
+        "traffic": 5,
+        "difficulty": 23,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "yen",
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 26,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "devises",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 55,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "monnaie",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 43,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "vacances",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 67,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "ausland",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "kursverlauf",
+        "kei": 0.5,
+        "traffic": 5,
+        "difficulty": 10,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "billet",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 53,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "reise",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 75,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "waverate: devisenrechner",
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "euro",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "hors-ligne",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 61,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "umrechnen",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 52,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "etranger",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 40,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "franken",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 38,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "waverate: taux de change",
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "cours",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 35,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "graphique",
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 27,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "gbp",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "verlauf",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 42,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "calculatrice offline & voyage",
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "pfund",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 36,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "dollar",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 42,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "convertisseur",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 48,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "historique",
+        "kei": 0.2,
+        "traffic": 5,
+        "difficulty": 25,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "eur",
+        "kei": 0.22,
+        "traffic": 5,
+        "difficulty": 23,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "wechselkurs",
+          "devisen"
+        ],
+        "candidates": [
+          {
+            "term": "wechselkursrechner",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "währungsumrechner wechselkurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "wechselkurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "währungsrechner wechselkurs •",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "währungsrechner - wechselkurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "währung wechselkurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "wechselkurs. alle währungen",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "wechselkurse - alle länder",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "wechselkurse von russland",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "wechselkurse von weißrussland",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "wechselkurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "devisenrechner",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "devisen",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "währungsrechner | devisenkurse",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "devisen",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "devisenkurse & rechner",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "devisen",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "devisen",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "devisen",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "multibank-plus: devisenhandel",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "devisen",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "eur",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "eur",
+            "difficulty": 62,
+            "traffic": 100,
+            "kei": 1.61,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "usd",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "usd",
+            "difficulty": 52,
+            "traffic": 96,
+            "kei": 1.85,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "devisen",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "devisen",
+            "difficulty": 45,
+            "traffic": 59,
+            "kei": 1.31,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "geld",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "geld",
+            "difficulty": 80,
+            "traffic": 66,
+            "kei": 0.83,
+            "kei_level": "good"
+          },
+          {
+            "term": "kurs",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs",
+            "difficulty": 62,
+            "traffic": 84,
+            "kei": 1.35,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "wechselkurse",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "wechselkurse",
+            "difficulty": 40,
+            "traffic": 32,
+            "kei": 0.8,
+            "kei_level": "good"
+          },
+          {
+            "term": "reise",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "reise",
+            "difficulty": 80,
+            "traffic": 96,
+            "kei": 1.2,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "preise",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "preise",
+            "difficulty": 49,
+            "traffic": 54,
+            "kei": 1.1,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "jpy",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "jpy",
+            "difficulty": 23,
+            "traffic": 82,
+            "kei": 3.57,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "diagramm",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "diagramm",
+            "difficulty": 46,
+            "traffic": 67,
+            "kei": 1.46,
+            "kei_level": "excellent"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'DE', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "de-DE",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: Währungsrechner",
+    "subtitle": "Kurse live, offline & Reisen",
+    "keywords": "euro,dollar,yen,jpy,verlauf,diagramm,preise,umrechnen,ausland,gbp,franken,wechselkurs,rubel,yuan"
+  },
+  "proposed": {
+    "title": "Waverate: Währungsrechner",
+    "subtitle": "Kurse live, offline & Reisen",
+    "keywords": "rubel,wechselkurs,umrechnen,euro,dollar,usd,eur,yen,jpy,franken,gbp,yuan,verlauf,diagramm,ausland",
+    "keyword_candidates": [
+      "rubel",
+      "wechselkurs",
+      "umrechnen",
+      "euro",
+      "dollar",
+      "usd",
+      "eur",
+      "yen",
+      "jpy",
+      "franken",
+      "gbp",
+      "yuan",
+      "verlauf",
+      "diagramm",
+      "ausland",
+      "devisen"
+    ],
+    "dropped_overflow": [
+      "devisen"
+    ],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — Währungsrechner is the honest category head; challenger Währungsumrechner is ~10-15 pts harder at equal traffic (Applyra d50-62 vs d0 head)"
+    ],
+    "subtitle": [
+      "kept — 28/30, carries live/offline/travel props, all shipped"
+    ],
+    "keywords": [
+      "replaced **preise** (score ≈17: relevance 1, intent 1, unranked, KEI 1.1 measured — algorythm.md §5 replace <50); freed 7 chars",
+      "added **usd** (KEI 1.85, d52/t96) and **eur** (KEI 1.61, d62/t100) — doc §9 suggested additions, best measured opportunities",
+      "kept **jpy** despite doc §9 example: measured KEI 3.57 (d23/t82) — data beats the example; kept **diagramm** (KEI 1.46, test band 50-69, one more cycle)",
+      "**rubel** ranked #34 (Δ-13, watch next cycle) — protected winner leads the field",
+      "devisen (KEI 1.31) queued as overflow candidate — enters when another weak term is confirmed dead next cycle"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 25,
+    "subtitle_len": 28,
+    "keywords_len": 97
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "euro",
+      "dollar",
+      "yen",
+      "jpy",
+      "verlauf",
+      "diagramm",
+      "preise",
+      "umrechnen",
+      "ausland",
+      "gbp",
+      "franken",
+      "wechselkurs",
+      "rubel",
+      "yuan"
+    ],
+    "protected_keywords": [
+      {
+        "term": "rubel",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 34"
+        ],
+        "rank": 34,
+        "kei": 0.28,
+        "traffic": 8,
+        "difficulty": 18,
+        "delta": -13,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "preise",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.10"
+        ],
+        "rank": null,
+        "kei": 1.1,
+        "traffic": 54,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'DE', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "euro",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.13,
+        "traffic": 100,
+        "difficulty": 39,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "dollar",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.12,
+        "traffic": 81,
+        "difficulty": 42,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yen",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.19,
+        "traffic": 96,
+        "difficulty": 26,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "jpy",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 3.57,
+        "traffic": 82,
+        "difficulty": 23,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "verlauf",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 36,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "diagramm",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.46,
+        "traffic": 67,
+        "difficulty": 46,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "preise",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.1,
+        "traffic": 54,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "umrechnen",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 45,
+        "difficulty": 28,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ausland",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.17,
+        "traffic": 63,
+        "difficulty": 30,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "gbp",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.15,
+        "traffic": 92,
+        "difficulty": 34,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "franken",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.13,
+        "traffic": 68,
+        "difficulty": 38,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "wechselkurs",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 37,
+        "difficulty": 59,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "rubel",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 34,
+        "kei": 0.28,
+        "traffic": 8,
+        "difficulty": 18,
+        "delta": -13,
+        "popularity": null
+      },
+      {
+        "term": "yuan",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.22,
+        "traffic": 96,
+        "difficulty": 23,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "added",
+        "retained": true,
+        "sources": [
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.22,
+        "traffic": 5,
+        "difficulty": 23,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'DE', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

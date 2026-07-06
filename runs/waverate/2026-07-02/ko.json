@@ -1,0 +1,1180 @@
+{
+  "locale": "ko",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "ko",
+    "ranked_search_terms": [
+      {
+        "term": "waverate: 환율 계산기",
+        "rank": 1,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "캐나다달러",
+        "rank": 4,
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 42,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "환전수수료",
+        "rank": 7,
+        "kei": 0.2,
+        "traffic": 5,
+        "difficulty": 25,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "호주달러",
+        "rank": 10,
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 29,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "해외결제",
+        "rank": 25,
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 72,
+        "delta": 1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "달러원",
+        "rank": 33,
+        "kei": 0.23,
+        "traffic": 5,
+        "difficulty": 22,
+        "delta": -2,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "원달러",
+        "rank": 35,
+        "kei": 0.36,
+        "traffic": 5,
+        "difficulty": 14,
+        "delta": -1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "위안",
+        "rank": 63,
+        "kei": 0.16,
+        "traffic": 5,
+        "difficulty": 31,
+        "delta": -16,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "jpy",
+        "rank": 131,
+        "kei": 0.25,
+        "traffic": 5,
+        "difficulty": 20,
+        "delta": 1,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "달러",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 45,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "eur",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "유로",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 35,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "차트",
+        "kei": 0.16,
+        "traffic": 5,
+        "difficulty": 31,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "엔화",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 35,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "환율변환기",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "환율계산",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "외화",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "해외",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 72,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 52,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "환전",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 54,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "파운드",
+        "kei": 0.33,
+        "traffic": 5,
+        "difficulty": 15,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "외환·통화 변환·오프라인·여행",
+        "kei": 0.21,
+        "traffic": 5,
+        "difficulty": 24,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "환율",
+          "환전"
+        ],
+        "candidates": [
+          {
+            "term": "환율계산기",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율 위젯",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율 알림",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율변환기",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율플러스",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율알리미",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율계산앱",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율계산",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환율 가계부",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환율",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전계산기",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전어플",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전on",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전소",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전앱",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "우리은행 환전주머니",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "환전주머니",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "하나은행",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "하나은행 환전",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "환전",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "바트",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "바트",
+            "difficulty": 37,
+            "traffic": 10,
+            "kei": 0.27,
+            "kei_level": "low"
+          },
+          {
+            "term": "페소",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "페소",
+            "difficulty": 40,
+            "traffic": 11,
+            "kei": 0.28,
+            "kei_level": "low"
+          },
+          {
+            "term": "리라",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "리라",
+            "difficulty": 40,
+            "traffic": 11,
+            "kei": 0.28,
+            "kei_level": "low"
+          },
+          {
+            "term": "루블",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "루블",
+            "difficulty": 22,
+            "traffic": 8,
+            "kei": 0.36,
+            "kei_level": "low"
+          },
+          {
+            "term": "엔환율",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "엔환율",
+            "difficulty": 20,
+            "traffic": 8,
+            "kei": 0.4,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "위안화",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "위안화",
+            "difficulty": 9,
+            "traffic": 8,
+            "kei": 0.89,
+            "kei_level": "good"
+          },
+          {
+            "term": "해외",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "해외",
+            "difficulty": 67,
+            "traffic": 56,
+            "kei": 0.84,
+            "kei_level": "good"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'KR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "ko",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: 환율 계산기",
+    "subtitle": "실시간 환율·오프라인·차트·여행",
+    "keywords": "환전,달러,유로,엔화,파운드,위안,해외,해외결제,외화,원달러,달러원,usd,eur,jpy,외환,여행,환전수수료,환율계산,호주달러,캐나다달러"
+  },
+  "proposed": {
+    "title": "Waverate: 환율 계산기",
+    "subtitle": "실시간 환율·오프라인·차트·여행",
+    "keywords": "위안,해외결제,원달러,달러원,jpy,환전수수료,호주달러,캐나다달러,환전,달러,유로,엔화,파운드,외화,usd,eur,외환,환율계산",
+    "keyword_candidates": [
+      "위안",
+      "해외결제",
+      "원달러",
+      "달러원",
+      "jpy",
+      "환전수수료",
+      "호주달러",
+      "캐나다달러",
+      "환전",
+      "달러",
+      "유로",
+      "엔화",
+      "파운드",
+      "외화",
+      "usd",
+      "eur",
+      "외환",
+      "환율계산"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — ranks #1 for the brand phrase; 환율/계산기 index from title"
+    ],
+    "subtitle": [
+      "kept — 여행 already indexes from the subtitle, so its keyword slot is reclaimed"
+    ],
+    "keywords": [
+      "replaced 1/20 (5%): **해외** (score ~30: d67, unranked, KEI 0.84 — 해외결제 carries the intent and ranks #25)",
+      "KR is this app's strongest locale — 8 ranked terms protected: **환전수수료 #7**, **캐나다달러 #4**, **호주달러 #10**, 해외결제 #25, 달러원 #33, 원달러 #35, 위안 #63, jpy #131",
+      "여행 dropped from the field as a subtitle duplicate (wasted chars), not a removal",
+      "discovery adds (바트/페소/리라/루블) all measured t8-11 — §7 'low popularity + no rank' → not added; field stays tight at ~71 chars"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 16,
+    "subtitle_len": 17,
+    "keywords_len": 71
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "환전",
+      "달러",
+      "유로",
+      "엔화",
+      "파운드",
+      "위안",
+      "해외",
+      "해외결제",
+      "외화",
+      "원달러",
+      "달러원",
+      "usd",
+      "eur",
+      "jpy",
+      "외환",
+      "여행",
+      "환전수수료",
+      "환율계산",
+      "호주달러",
+      "캐나다달러"
+    ],
+    "protected_keywords": [
+      {
+        "term": "위안",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 63"
+        ],
+        "rank": 63,
+        "kei": 0.16,
+        "traffic": 85,
+        "difficulty": 15,
+        "delta": -16,
+        "popularity": null
+      },
+      {
+        "term": "해외결제",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 25"
+        ],
+        "rank": 25,
+        "kei": 0.07,
+        "traffic": 68,
+        "difficulty": 33,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "원달러",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 35"
+        ],
+        "rank": 35,
+        "kei": 0.36,
+        "traffic": 8,
+        "difficulty": 10,
+        "delta": -1,
+        "popularity": null
+      },
+      {
+        "term": "달러원",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 33"
+        ],
+        "rank": 33,
+        "kei": 0.23,
+        "traffic": 8,
+        "difficulty": 9,
+        "delta": -2,
+        "popularity": null
+      },
+      {
+        "term": "jpy",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 131"
+        ],
+        "rank": 131,
+        "kei": 0.25,
+        "traffic": 9,
+        "difficulty": 20,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "환전수수료",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 7"
+        ],
+        "rank": 7,
+        "kei": 0.2,
+        "traffic": 9,
+        "difficulty": 23,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "호주달러",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 10"
+        ],
+        "rank": 10,
+        "kei": 0.17,
+        "traffic": 8,
+        "difficulty": 22,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "캐나다달러",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 4"
+        ],
+        "rank": 4,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 8,
+        "delta": 0,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "해외",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.84"
+        ],
+        "rank": null,
+        "kei": 0.84,
+        "traffic": 56,
+        "difficulty": 67,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'KR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "환전",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 81,
+        "difficulty": 42,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "달러",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 82,
+        "difficulty": 33,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "유로",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.14,
+        "traffic": 8,
+        "difficulty": 35,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "엔화",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.14,
+        "traffic": 89,
+        "difficulty": 25,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "파운드",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.33,
+        "traffic": 63,
+        "difficulty": 15,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "위안",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 63,
+        "kei": 0.16,
+        "traffic": 85,
+        "difficulty": 15,
+        "delta": -16,
+        "popularity": null
+      },
+      {
+        "term": "해외",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.84,
+        "traffic": 56,
+        "difficulty": 67,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "해외결제",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 25,
+        "kei": 0.07,
+        "traffic": 68,
+        "difficulty": 33,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "외화",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.17,
+        "traffic": 8,
+        "difficulty": 30,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "원달러",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 35,
+        "kei": 0.36,
+        "traffic": 8,
+        "difficulty": 10,
+        "delta": -1,
+        "popularity": null
+      },
+      {
+        "term": "달러원",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 33,
+        "kei": 0.23,
+        "traffic": 8,
+        "difficulty": 9,
+        "delta": -2,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 96,
+        "difficulty": 45,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.15,
+        "traffic": 100,
+        "difficulty": 34,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "jpy",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 131,
+        "kei": 0.25,
+        "traffic": 9,
+        "difficulty": 20,
+        "delta": 1,
+        "popularity": null
+      },
+      {
+        "term": "외환",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 82,
+        "difficulty": 51,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "여행",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 85,
+        "difficulty": 81,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "환전수수료",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 7,
+        "kei": 0.2,
+        "traffic": 9,
+        "difficulty": 23,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "환율계산",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.13,
+        "traffic": 99,
+        "difficulty": 35,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "호주달러",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 10,
+        "kei": 0.17,
+        "traffic": 8,
+        "difficulty": 22,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "캐나다달러",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 4,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 8,
+        "delta": 0,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'KR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

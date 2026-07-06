@@ -1,0 +1,70 @@
+{
+  "locale": "es-MX",
+  "current": {
+    "name": "Waverate: Tipo de Cambio Dólar",
+    "subtitle": "Cotización en vivo y offline",
+    "keywords": "peso,hoy,vale,cuesta,mexicano,sol,calculadora,historial,grafico,viaje,usd,eur,divisa,monedas"
+  },
+  "proposed": {
+    "title": "Waverate: Tipo de Cambio Dólar",
+    "subtitle": "Conversor offline y cotización",
+    "keywords": "peso,hoy,convertidor,calculadora,historial,divisas,monedas,euro,usd,mexicano,grafico,viaje,vale,sol",
+    "keyword_candidates": [
+      "peso",
+      "hoy",
+      "convertidor",
+      "calculadora",
+      "historial",
+      "divisas",
+      "monedas",
+      "euro",
+      "usd",
+      "mexicano",
+      "grafico",
+      "eur",
+      "viaje",
+      "vale",
+      "cuesta",
+      "sol"
+    ],
+    "dropped_overflow": [
+      "cuesta"
+    ]
+  },
+  "reasoning": {
+    "title": [
+      "'tipo de cambio' is the **undisputed head term**: traffic 48, KEI **1.00 (excellent)** — best ratio of all terms inspected.",
+      "Pairing it with **'Dólar'** locks the MX-primary pair (USD/MXN) and matches the top autocomplete pattern 'dolar mx - tipo de cambio hoy'.",
+      "Exactly **30 chars** — no waste; brand 'Waverate' leads for recall while the descriptive tail does the indexing work.",
+      "Changing the title would discard any existing rank equity on 'tipo de cambio'; the current framing is already optimal."
+    ],
+    "subtitle": [
+      "'**Conversor**' is missing from every current field yet autocomplete shows 'tipo de cambio y convertidor' as a live suggestion — adding it expands coverage to that query cluster.",
+      "'**Cotización**' has difficulty **10** (very easy to rank) and KEI **0.80** — keeping it here gives it subtitle-weight indexing.",
+      "'**Offline**' is a genuine feature differentiator and a concrete UX promise; retaining it avoids losing any existing position.",
+      "Drops 'en vivo' vs current subtitle — 'live rates' is a feature description, not a search driver; the freed space goes to 'conversor' which has real autocomplete signal. Exactly **30 chars**."
+    ],
+    "keywords": [
+      "**'peso'** and **'hoy'** are top priority — autocomplete shows 'dolar mx - tipo de cambio hoy', meaning the combo of title + 'hoy' targets the single most MX-specific daily-use query.",
+      "'**convertidor**' goes in keywords too: 'conversor' is already in subtitle but Apple treats them as distinct tokens — both spellings appear in real searches.",
+      "'**calculadora**' and '**historial**' are honest to shipped features (calculator + rate history charts) and not duplicated in title/subtitle.",
+      "'**divisas**', '**monedas**', '**euro**', '**usd**', '**eur**' broaden the currency-pair surface without any overlap — 'dólar' is already in the title.",
+      "'**mexicano**', '**viaje**', '**vale**', '**cuesta**' are MX-idiomatic long-tail signals: users search 'cuánto vale/cuesta el dólar' — these terms combine with title words to cover that intent.",
+      "'**sol**' (PEN) retained: the app ships a customisable currency list including Peruvian sol; honest to claim and captures cross-border MX–PE queries."
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 30,
+    "subtitle_len": 30,
+    "keywords_len": 99
+  },
+  "rejected_offlimits": [
+    "bitcoin / crypto — feature absent, OFF-LIMITS",
+    "forex / trading / inversión — feature absent, OFF-LIMITS",
+    "envío / remesas — money-transfer absent, OFF-LIMITS",
+    "alertas / notificaciones — push alerts absent, OFF-LIMITS",
+    "apple watch — no watch app, OFF-LIMITS"
+  ]
+}

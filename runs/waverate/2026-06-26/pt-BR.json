@@ -1,0 +1,68 @@
+{
+  "locale": "pt-BR",
+  "current": {
+    "name": "Waverate: Conversor de Moedas",
+    "subtitle": "Cotação ao vivo & offline",
+    "keywords": "valor,hoje,taxa,dolar,euro,real,iene,peso,libra,yuan,franco,historico,grafico,viagem,cambio,turismo"
+  },
+  "proposed": {
+    "title": "Waverate: Conversor de Moedas",
+    "subtitle": "Câmbio, calculadora & offline",
+    "keywords": "cotação,hoje,taxa,grafico,historico,viagem,turismo,dolar,euro,libra,real,yuan,iene,peso,franco,valor",
+    "keyword_candidates": [
+      "cotação",
+      "hoje",
+      "taxa",
+      "grafico",
+      "historico",
+      "viagem",
+      "turismo",
+      "dolar",
+      "euro",
+      "libra",
+      "real",
+      "yuan",
+      "iene",
+      "peso",
+      "franco",
+      "valor"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "'conversor de moedas' is the **#1 autocomplete** result for 'conversor' in pt-BR — confirmed dominant head term",
+      "KEI **0.81** (traffic 48, difficulty 59) — highest KEI of all terms inspected; strong opportunity score",
+      "Title is unchanged at **29/30 chars** — it already anchors the primary head term cleanly; no gain from replacing"
+    ],
+    "subtitle": [
+      "'câmbio' has traffic **52** and KEI **0.79** — the second-strongest head term, but absent from current title and subtitle; only buried as unaccented 'cambio' in keywords",
+      "'calculadora' is a **shipped feature** with zero coverage in any metadata field right now — a clear indexing gap this subtitle closes",
+      "'cotação' moves to the keyword field (preserving indexing), 'offline' is retained as a key differentiator; **29/30 chars** used",
+      "Old subtitle 'ao vivo' added no indexable value beyond 'cotação' itself — swapping it for 'calculadora' nets a concrete feature keyword"
+    ],
+    "keywords": [
+      "'cotação' is promoted from old subtitle to keyword field — preserves its indexing coverage after subtitle restructure; head-adjacent term with real search intent",
+      "'hoje' and 'taxa' anchor high-intent pt-BR queries like 'dólar hoje' and 'taxa de câmbio'; 'valor' covers 'valor do dólar' tail intent",
+      "'grafico' and 'historico' are honest to the **rate history charts** feature; 'viagem' and 'turismo' are honest to the travel use case — common context for currency lookups in Brazil",
+      "Currency names (dolar, euro, libra, real, yuan, iene, peso, franco) cover long-tail intent for the **customizable currency list** feature; 'câmbio' and 'calculadora' are excluded here since they are now indexed via subtitle"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 29,
+    "subtitle_len": 29,
+    "keywords_len": 100
+  },
+  "rejected_offlimits": [
+    "bitcoin",
+    "cripto",
+    "forex",
+    "trading",
+    "transferência",
+    "remessa",
+    "alerta",
+    "notificação"
+  ]
+}

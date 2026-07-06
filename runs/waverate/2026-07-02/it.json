@@ -1,0 +1,769 @@
+{
+  "locale": "it",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "it",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "convertitore",
+          "cambio",
+          "valuta"
+        ],
+        "candidates": [
+          {
+            "term": "convertitore valuta",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore pdf gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore video in mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore valuta gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore mp3 gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore pdf",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore video mp4",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore di valuta",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertitore",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio valuta",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio voce",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio valuta gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio colore capelli gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio colore capelli",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio voce in chiamata",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio capelli gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio capelli",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio moneta",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valuta monete",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valutazione carte pokemon",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valutazione monete gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valuta carte pokemon",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valuta",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valutazione francobolli",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valuta monete gratis",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valuta prodotti",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valutazione oro",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "valutazione quadri",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "valuta",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertitore valute",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "convertitore valute",
+            "difficulty": 29,
+            "traffic": 8,
+            "kei": 0.28,
+            "kei_level": "low"
+          },
+          {
+            "term": "cambio valuta",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "cambio valuta",
+            "difficulty": 34,
+            "traffic": 53,
+            "kei": 1.56,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "tasso di cambio",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "tasso di cambio",
+            "difficulty": 28,
+            "traffic": 8,
+            "kei": 0.29,
+            "kei_level": "low"
+          },
+          {
+            "term": "valuta",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "valuta",
+            "difficulty": 63,
+            "traffic": 76,
+            "kei": 1.21,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "dollaro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "dollaro",
+            "difficulty": 15,
+            "traffic": 8,
+            "kei": 0.53,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "sterlina",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "sterlina",
+            "difficulty": 15,
+            "traffic": 25,
+            "kei": 1.67,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "euro",
+            "difficulty": 60,
+            "traffic": 100,
+            "kei": 1.67,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "franco",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "franco",
+            "difficulty": 43,
+            "traffic": 9,
+            "kei": 0.21,
+            "kei_level": "low"
+          },
+          {
+            "term": "yen",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "yen",
+            "difficulty": 67,
+            "traffic": 96,
+            "kei": 1.43,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "viaggio",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "viaggio",
+            "difficulty": 65,
+            "traffic": 39,
+            "kei": 0.6,
+            "kei_level": "good"
+          },
+          {
+            "term": "convertitore euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "convertitore euro",
+            "difficulty": 29,
+            "traffic": 8,
+            "kei": 0.28,
+            "kei_level": "low"
+          },
+          {
+            "term": "valute",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "valute",
+            "difficulty": 36,
+            "traffic": 9,
+            "kei": 0.25,
+            "kei_level": "low"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'IT', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "it",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: Cambio Valuta",
+    "subtitle": "Tassi live, offline e viaggi",
+    "keywords": "convertitore,euro,dollaro,sterlina,yen,usd,grafico,storico,lira,corona,oggi,calcolatore,convertire",
+    "keyword_candidates": [
+      "convertitore",
+      "euro",
+      "dollaro",
+      "sterlina",
+      "yen",
+      "usd",
+      "grafico",
+      "storico",
+      "lira",
+      "corona",
+      "oggi",
+      "calcolatore",
+      "convertire"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — 'cambio valuta' is the measured head (KEI 1.56, d34/t53) vs 'convertitore valute' (t8); brand + honest category, 23/30"
+    ],
+    "subtitle": [
+      "live/offline/travel props, all shipped; 28/30"
+    ],
+    "keywords": [
+      "initial set built from Applyra IT discovery: **euro** KEI 1.67 (t100), **sterlina** 1.67, **yen** 1.43, **valuta** head covered by title",
+      "**convertitore** (0.96-band) carries the converter category since the title uses 'cambio'",
+      "currency names (dollaro/franco/lira/corona/rublo) follow the RU/CN exotic-currency playbook that produced top-10 ranks",
+      "viaggio left out: subtitle's 'viaggi' already indexes travel",
+      "[intent-rebalance 2026-07-02, applyra-verified] +oggi (d50/t99, KEI 1.98 — 'today' intent), +calcolatore (KEI 1.41); −rublo (t13, KEI 0.30 low)",
+      "[intent-rebalance 2026-07-02, applyra-verified] corona KEI 2.00 — doc drop-hint refuted, kept; 'convertitore valuta' (KEI 0.93) covered by field 'convertitore' + title 'Valuta'; cambio/tassi/viaggi NOT added — title/subtitle own them (§3.3)",
+      "[final-polish 2026-07-02, applyra-verified] +convertire (d33/t53 KEI 1.61 excellent); −franco (t9 KEI 0.21 — the actually-weak currency; doc suggested cutting lira/corona but data says opposite: lira KEI 2.74, corona 2.00, sterlina 1.67 — all kept)",
+      "[final-polish 2026-07-02, applyra-verified] valuta/cambio/tassi NOT added — exact tokens of title 'Cambio Valuta' + subtitle 'Tassi' (§4.3); offline NOT added — IT subtitle already contains literal 'offline'; viaggio d65/t39 — subtitle 'viaggi' covers, skipped"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 23,
+    "subtitle_len": 28,
+    "keywords_len": 98
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'IT', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "convertitore",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "dollaro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "sterlina",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yen",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "grafico",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "storico",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "lira",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "corona",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "oggi",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "calcolatore",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "convertire",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'IT', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

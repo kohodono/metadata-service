@@ -1,0 +1,73 @@
+{
+  "locale": "es-ES",
+  "current": {
+    "name": "Waverate: Conversor de divisas",
+    "subtitle": "Cambio en vivo y modo offline",
+    "keywords": "moneda,usd,eur,peso,dolar,historial,grafico,calculadora,cotizacion,libra,yuan,tasa,viaje,real,yen"
+  },
+  "proposed": {
+    "title": "Waverate: Conversor Moneda",
+    "subtitle": "Tipo de cambio y modo offline",
+    "keywords": "divisas,cotizacion,tasa,historial,calculadora,grafico,viaje,euro,usd,dolar,libra,yen,yuan,peso,real",
+    "keyword_candidates": [
+      "divisas",
+      "cotizacion",
+      "tasa",
+      "historial",
+      "calculadora",
+      "grafico",
+      "viaje",
+      "euro",
+      "eur",
+      "usd",
+      "dolar",
+      "libra",
+      "yen",
+      "yuan",
+      "peso",
+      "real"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "**'conversor moneda'** is the #1 autocomplete result and scores KEI 1.2 (excellent) vs 0.48 for current 'conversor de divisas'",
+      "Traffic **54** vs 22 — more than double the volume for only marginally more difficulty (45 vs 46)",
+      "Dropping 'de divisas' from title **frees the word 'divisas'** for the keyword field, capturing 'conversor divisas' searches too",
+      "26 chars — **4 chars shorter** than current, clean and scannable in search results"
+    ],
+    "subtitle": [
+      "**'tipo de cambio'** is a distinct high-value head term (traffic 25, difficulty 38, KEI **0.66**) not captured anywhere in current metadata",
+      "Zero word overlap with title — Apple indexes all three fields independently, so this adds net-new signals",
+      "'**offline**' is a genuine differentiator (ships list) that converts users scanning results, kept from current subtitle",
+      "29 chars — fits within limit, natural Spanish phrasing used by Spanish users in Spain"
+    ],
+    "keywords": [
+      "**'divisas'** moves from title to keywords — autocomplete shows 'conversor divisas' is a real query; combined with 'conversor' in title, Apple indexes the phrase pair",
+      "**'cotizacion'** and **'tasa'** are high-intent Spanish synonyms for exchange rate; kept from live list as they cover 'cotización en vivo' and 'tasa de cambio' long-tails",
+      "**'historial'**, **'grafico'**, **'calculadora'** map directly to shipped features (history charts, calculator) — retained from live keywords for feature honesty",
+      "**'viaje'** retained as a legitimate use-case modifier ('conversor moneda viaje' is a common search pattern); currency codes (usd/eur/dolar/libra/yen/yuan/peso/real) cover direct currency-pair lookups and are kept from live list — none repeat title or subtitle words"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 26,
+    "subtitle_len": 29,
+    "keywords_len": 99
+  },
+  "rejected_offlimits": [
+    "bitcoin",
+    "cripto",
+    "criptomoneda",
+    "forex",
+    "trading",
+    "bolsa",
+    "transferencia",
+    "remesa",
+    "alertas",
+    "notificaciones",
+    "apple watch",
+    "gratis"
+  ]
+}

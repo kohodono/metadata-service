@@ -6,9 +6,6 @@ __pycache__/
 dist/
 build/
 
-# Per-run artifacts may contain unpublished metadata
-runs/
-
 # Never commit secrets
 .secret/
 *.p8

@@ -1,0 +1,763 @@
+{
+  "locale": "vi",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "vi",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "tỷ giá",
+          "đổi tiền",
+          "chuyển đổi"
+        ],
+        "candidates": [
+          {
+            "term": "tỷ giá ngoại tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tỷ giá vàng",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tỷ giá usd",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tỷ giá",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "giá vàng tỷ giá",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "giá vàng tỷ giá ngoại tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tỷ giá vn",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "đổi tỷ giá",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tỷ giá - giá vàng",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "giá vàng - tỷ giá ngoại tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi tiền tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "app đổi tiền tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "quy đổi tiền tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "đổi tiền",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "đổi tiền tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "áp đổi tiền",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "đổi tiền đô",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi tiền",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "game đổi tiền thật",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "máy tính quy đổi tiền tệ titi",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi video sang mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi tiền tệ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi giọng nói",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi mp3 máy cắt mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi pdf sang word",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi video sang âm thanh",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi ip",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "chuyển đổi đơn vị",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "chuyển đổi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tỷ giá",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "tỷ giá",
+            "difficulty": 51,
+            "traffic": 90,
+            "kei": 1.76,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "đổi tiền",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "đổi tiền",
+            "difficulty": 63,
+            "traffic": 69,
+            "kei": 1.1,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "tỷ giá hối đoái",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "tỷ giá hối đoái",
+            "difficulty": 28,
+            "traffic": 8,
+            "kei": 0.29,
+            "kei_level": "low"
+          },
+          {
+            "term": "chuyển đổi tiền tệ",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "chuyển đổi tiền tệ",
+            "difficulty": 54,
+            "traffic": 41,
+            "kei": 0.76,
+            "kei_level": "good"
+          },
+          {
+            "term": "usd",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "usd",
+            "difficulty": 45,
+            "traffic": 82,
+            "kei": 1.82,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "đô la",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "đô la",
+            "difficulty": 52,
+            "traffic": 14,
+            "kei": 0.27,
+            "kei_level": "low"
+          },
+          {
+            "term": "ngoại tệ",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "ngoại tệ",
+            "difficulty": 53,
+            "traffic": 48,
+            "kei": 0.91,
+            "kei_level": "good"
+          },
+          {
+            "term": "tỷ giá usd",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "tỷ giá usd",
+            "difficulty": 21,
+            "traffic": 60,
+            "kei": 2.86,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "euro",
+            "difficulty": 56,
+            "traffic": 92,
+            "kei": 1.64,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "yên",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "yên",
+            "difficulty": 51,
+            "traffic": 60,
+            "kei": 1.18,
+            "kei_level": "excellent"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'VN', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "vi",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: Tỷ Giá Ngoại Tệ",
+    "subtitle": "Chuyển đổi tiền tệ & biểu đồ",
+    "keywords": "usd,eur,euro,yên,won,aud,cad,sgd,bảng,vnd,quy đổi,hôm nay,lịch sử,máy tính",
+    "keyword_candidates": [
+      "usd",
+      "eur",
+      "euro",
+      "yên",
+      "won",
+      "aud",
+      "cad",
+      "sgd",
+      "bảng",
+      "vnd",
+      "quy đổi",
+      "hôm nay",
+      "lịch sử",
+      "máy tính"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — tỷ giá KEI 1.76 (d51/t90) is the VN head; ngoại tệ (0.91) completes the honest FX-rate phrase; 25/30"
+    ],
+    "subtitle": [
+      "chuyển đổi tiền tệ = currency conversion (0.76, honest — conversion, not money exchange) + biểu đồ (charts); 28/30"
+    ],
+    "keywords": [
+      "**tỷ giá usd** KEI 2.86 (d21/t60) — title's 'tỷ giá' + keyword 'usd' form the phrase",
+      "**usd** standalone KEI 1.82 (d45/t82), euro 1.64, yên 1.18",
+      "single words only (hối đoái is two words → indexes poorly as a keyword; the title phrase covers it)",
+      "đổi tiền (1.1) left out of metadata text: reads as physical money exchange — honesty risk",
+      "[intent-rebalance 2026-07-02, applyra-verified] +vnd (d46/t96, KEI 2.09 — home currency code was missing), +quy đổi (d28/t66, KEI 2.36), +hôm nay (KEI 1.38), +lịch sử (KEI 1.31), +máy tính (t100, KEI 1.37); −rúp (t8, KEI 0.22)",
+      "[intent-rebalance 2026-07-02, applyra-verified] Vietnamese phrases kept with natural spaces (doc §4-vi note); 'tỷ giá' t90 and 'ngoại tệ' already indexed by title; 'đô la' t14 low — skipped, usd code covers it",
+      "[final-polish 2026-07-02, applyra-verified] −jpy (t8 KEI 0.36), −krw (t8 — KEI 1.6 is misleading at floor traffic); aud verified d63/t96 KEI 1.52 — kept",
+      "[final-polish 2026-07-02, applyra-verified] doc replacement intent words (tỷ giá/ngoại tệ/chuyển đổi/tiền tệ/biểu đồ) are ALL exact tokens of title 'Tỷ Giá Ngoại Tệ' + subtitle 'Chuyển đổi tiền tệ & biểu đồ' — not duplicated; non-diacritic variants tested dead: 'ty gia' t8, 'ngoai te' t9, 'quy doi' t8 (iOS keyboard auto-applies diacritics); field 74/100 flagged underfilled — every remaining candidate is a dup or t8-dead"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 25,
+    "subtitle_len": 28,
+    "keywords_len": 74
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'VN', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yên",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "won",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "aud",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "cad",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "sgd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "bảng",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "vnd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "quy đổi",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "hôm nay",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "lịch sử",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "máy tính",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'VN', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": [
+    "đổi tiền — reads as physical money-exchange service"
+  ]
+}

@@ -1,0 +1,841 @@
+{
+  "locale": "tr",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "tr",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "kur",
+          "dolar",
+          "çevirici"
+        ],
+        "candidates": [
+          {
+            "term": "kuran widgets",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kur'an-ı kerim",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuran-ı kerim türkçe meali",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuran öğreniyorum",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuran okuyan",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurt adam",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuran kütüphanesi",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuran",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuran meali",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kuranı kerim",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar euro döviz çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar altın takip",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar takip",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar hesaplama",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar kuru",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar euro takip",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar tl",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar euro",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dólarreal: cotação e câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dil çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "çevirici klavye",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "morselab: mors çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "döviz çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "pdf çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "ekran çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "google çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kedi çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kur çevirici",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "çevirici",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "döviz çevirici",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "döviz çevirici",
+            "difficulty": 61,
+            "traffic": 66,
+            "kei": 1.08,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "döviz kurları",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "döviz kurları",
+            "difficulty": 48,
+            "traffic": 53,
+            "kei": 1.1,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kur hesaplama",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kur hesaplama",
+            "difficulty": 34,
+            "traffic": 52,
+            "kei": 1.53,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "dolar",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "dolar",
+            "difficulty": 44,
+            "traffic": 37,
+            "kei": 0.84,
+            "kei_level": "good"
+          },
+          {
+            "term": "euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "euro",
+            "difficulty": 56,
+            "traffic": 100,
+            "kei": 1.79,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "sterlin",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "sterlin",
+            "difficulty": 45,
+            "traffic": 73,
+            "kei": 1.62,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "dolar kuru",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "dolar kuru",
+            "difficulty": 46,
+            "traffic": 25,
+            "kei": 0.54,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "lira",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "lira",
+            "difficulty": 35,
+            "traffic": 84,
+            "kei": 2.4,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "çevirici",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "çevirici",
+            "difficulty": 64,
+            "traffic": 43,
+            "kei": 0.67,
+            "kei_level": "good"
+          },
+          {
+            "term": "döviz",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "döviz",
+            "difficulty": 79,
+            "traffic": 89,
+            "kei": 1.13,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kur",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kur",
+            "difficulty": 70,
+            "traffic": 96,
+            "kei": 1.37,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "para çevirici",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "para çevirici",
+            "difficulty": 34,
+            "traffic": 25,
+            "kei": 0.74,
+            "kei_level": "good"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'TR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "tr",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: Döviz Çevirici",
+    "subtitle": "Canlı kur, çevrimdışı, grafik",
+    "keywords": "hesaplama,dolar,euro,sterlin,lira,usd,eur,tl,frank,yen,ruble,takip,gbp,bugün,kuru,para,birim,offline",
+    "keyword_candidates": [
+      "hesaplama",
+      "dolar",
+      "euro",
+      "sterlin",
+      "lira",
+      "usd",
+      "eur",
+      "tl",
+      "frank",
+      "yen",
+      "ruble",
+      "takip",
+      "gbp",
+      "bugün",
+      "kuru",
+      "para",
+      "birim",
+      "offline"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — 'döviz çevirici' is the measured category head (KEI 1.08 excellent, d61/t66, autocomplete-confirmed); 24/30"
+    ],
+    "subtitle": [
+      "canlı kur (live rate, 'kur' t96) + çevrimdışı (offline) + grafik (charts) — all shipped; 29/30"
+    ],
+    "keywords": [
+      "**lira** KEI 2.4 (d35/t84), **euro** 1.79 (t100), **sterlin** 1.62 (d45/t73) — top TR opportunities",
+      "**hesaplama** ('kur hesaplama' KEI 1.53, d34/t52) combines with title's kur/çevirici family",
+      "**takip** — 'dolar takip' is a top TR autocomplete; rate tracking is a shipped feature (honest)",
+      "altın (gold) rejected — dominant TR search theme but the app has no gold prices (off-limits)",
+      "[intent-rebalance 2026-07-02, applyra-verified] +bugün (d48/t72, KEI 1.50 — today), +kuru (completes exact top query 'döviz kuru': title 'Döviz' + field 'kuru'; phrase d38/t25), +para ('para birimi' d44/t25 — para only, birimi skipped) — field 74→90",
+      "[intent-rebalance 2026-07-02, applyra-verified] 'kur hesaplama' (KEI 1.53) already covered: subtitle 'kur' + field 'hesaplama'; ruble KEI 1.68 / frank KEI 1.34 — doc drop-hints refuted, kept",
+      "[final-polish 2026-07-02, applyra-verified] +birim (d48/t43 KEI 0.90 — completes 'para birimi'), +offline (d58/t89 KEI 1.53, NOT a dup: subtitle uses Turkish 'çevrimdışı'); −cad (untested on TR storefront)",
+      "[final-polish 2026-07-02, applyra-verified] kuru KEPT / kur NOT added — doc swap declined: 'kur' is an exact subtitle token (duplicate = wasted chars), 'kuru' completes the #1 query 'döviz kuru' exactly (title 'Döviz' + field 'kuru')"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 24,
+    "subtitle_len": 29,
+    "keywords_len": 100
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'TR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "hesaplama",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "dolar",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "sterlin",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "lira",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "tl",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "frank",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yen",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ruble",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "takip",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "gbp",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "bugün",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "kuru",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "para",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "birim",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "offline",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'TR', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": [
+    "altın — gold prices not a shipped feature"
+  ]
+}

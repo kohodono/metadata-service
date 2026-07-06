@@ -1,0 +1,1129 @@
+{
+  "locale": "ja",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "ja",
+    "ranked_search_terms": [
+      {
+        "term": "waverate: 為替レート・両替",
+        "rank": 1,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "通貨換算・履歴チャート・オフライン",
+        "rank": 13,
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "外貨換算",
+        "rank": 43,
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 59,
+        "delta": 2,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "通貨コンバータ",
+        "rank": 83,
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "delta": -1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "ユーロ円",
+        "rank": 91,
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 48,
+        "delta": -1,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "円",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 55,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "元",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 57,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "ドル円",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 69,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "ドル",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 65,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 57,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "リアルタイム",
+        "kei": 0.16,
+        "traffic": 5,
+        "difficulty": 32,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "海外旅行",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 76,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "外貨",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 61,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "為替換算",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 56,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "計算",
+        "kei": 0.79,
+        "traffic": 54,
+        "difficulty": 68,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "ポンド",
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 27,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "グラフ",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 49,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "計算機",
+        "kei": 1.05,
+        "traffic": 66,
+        "difficulty": 63,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "ユーロ",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 29,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "為替計算機",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 55,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "eur",
+        "kei": 0.28,
+        "traffic": 5,
+        "difficulty": 18,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "旅行",
+        "kei": 0.76,
+        "traffic": 61,
+        "difficulty": 80,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "為替",
+          "通貨"
+        ],
+        "candidates": [
+          {
+            "term": "為替",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替レート",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替レート 無料",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替計算機",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替情報",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替チャート",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替情報 lite",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替ドットコム",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替アラート",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "為替計算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "為替",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨換算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨計算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨換算ツール",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨変換",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨強弱",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "旅行用-通貨両替電卓",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨換算アプリ",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨両替電卓",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "通貨換算プラス",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "通貨",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "ウォン",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "ウォン",
+            "difficulty": 36,
+            "traffic": 92,
+            "kei": 2.56,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "豪ドル",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "豪ドル",
+            "difficulty": 24,
+            "traffic": 8,
+            "kei": 0.33,
+            "kei_level": "low"
+          },
+          {
+            "term": "スイスフラン",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "スイスフラン",
+            "difficulty": 21,
+            "traffic": 8,
+            "kei": 0.38,
+            "kei_level": "low"
+          },
+          {
+            "term": "円高",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "円高",
+            "difficulty": 40,
+            "traffic": 11,
+            "kei": 0.28,
+            "kei_level": "low"
+          },
+          {
+            "term": "レート",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "レート",
+            "difficulty": 57,
+            "traffic": 96,
+            "kei": 1.68,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "旅行",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "旅行",
+            "difficulty": 81,
+            "traffic": 100,
+            "kei": 1.23,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "海外旅行",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "海外旅行",
+            "difficulty": 58,
+            "traffic": 78,
+            "kei": 1.34,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "計算",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "計算",
+            "difficulty": 79,
+            "traffic": 96,
+            "kei": 1.22,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "グラフ",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "グラフ",
+            "difficulty": 68,
+            "traffic": 56,
+            "kei": 0.82,
+            "kei_level": "good"
+          }
+        ],
+        "source_errors": [
+          "inspect '人民元': HTTPSConnectionPool(host='www.applyra.io', port=443): Read timed out. (read timeout=30)"
+        ]
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'JP', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "ja",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: 為替レート・通貨換算",
+    "subtitle": "ライブ為替・オフライン・両替・履歴",
+    "keywords": "計算,ドル,円,ユーロ,usd,eur,外貨,チャート,外貨換算,通貨コンバータ,リアルタイム,為替換算,ポンド,元,ドル円,ユーロ円,海外旅行,旅行,グラフ,為替計算"
+  },
+  "proposed": {
+    "title": "Waverate: 為替レート・通貨換算",
+    "subtitle": "ライブ為替・オフライン・両替・履歴",
+    "keywords": "外貨換算,通貨コンバータ,ユーロ円,ドル,円,ユーロ,usd,eur,外貨,チャート,為替換算,ポンド,元,ドル円,為替計算,計算,リアルタイム,海外旅行,ウォン",
+    "keyword_candidates": [
+      "外貨換算",
+      "通貨コンバータ",
+      "ユーロ円",
+      "ドル",
+      "円",
+      "ユーロ",
+      "usd",
+      "eur",
+      "外貨",
+      "チャート",
+      "為替換算",
+      "ポンド",
+      "元",
+      "ドル円",
+      "為替計算",
+      "計算",
+      "リアルタイム",
+      "海外旅行",
+      "ウォン",
+      "レート"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — 為替レート/通貨換算 both index from title; brand phrase ranks #1"
+    ],
+    "subtitle": [
+      "kept — legacy subtitle phrase '通貨換算・履歴チャート・オフライン' still ranks #13; current one carries ライブ/オフライン/両替/履歴"
+    ],
+    "keywords": [
+      "replaced 2/20 (10%): **旅行** (d81/t100, score ~41 — broad travel, §7 high-pop/high-diff not core) and **グラフ** (KEI 0.82, チャート already covers charts)",
+      "added **ウォン** (KEI 2.56, d36/t92 — KRW interest is hot) and **レート** (1.68, d57/t96, distinct token from title's 為替レート)",
+      "protected winners kept: **外貨換算** #43, **通貨コンバータ** #83, **ユーロ円** #91",
+      "計算 (68) and 海外旅行 (54) land in the 50-69 test band — one more cycle each"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 20,
+    "subtitle_len": 17,
+    "keywords_len": 81
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "計算",
+      "ドル",
+      "円",
+      "ユーロ",
+      "usd",
+      "eur",
+      "外貨",
+      "チャート",
+      "外貨換算",
+      "通貨コンバータ",
+      "リアルタイム",
+      "為替換算",
+      "ポンド",
+      "元",
+      "ドル円",
+      "ユーロ円",
+      "海外旅行",
+      "旅行",
+      "グラフ",
+      "為替計算"
+    ],
+    "protected_keywords": [
+      {
+        "term": "外貨換算",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 43"
+        ],
+        "rank": 43,
+        "kei": 0.08,
+        "traffic": 66,
+        "difficulty": 28,
+        "delta": 2,
+        "popularity": null
+      },
+      {
+        "term": "通貨コンバータ",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 83"
+        ],
+        "rank": 83,
+        "kei": 0.15,
+        "traffic": 92,
+        "difficulty": 33,
+        "delta": -1,
+        "popularity": null
+      },
+      {
+        "term": "ユーロ円",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 91"
+        ],
+        "rank": 91,
+        "kei": 0.1,
+        "traffic": 8,
+        "difficulty": 23,
+        "delta": -1,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "旅行",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.23"
+        ],
+        "rank": null,
+        "kei": 1.23,
+        "traffic": 100,
+        "difficulty": 80,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "グラフ",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.82"
+        ],
+        "rank": null,
+        "kei": 0.82,
+        "traffic": 56,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'JP', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "計算",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.22,
+        "traffic": 96,
+        "difficulty": 68,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ドル",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 82,
+        "difficulty": 58,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "円",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 55,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ユーロ",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.17,
+        "traffic": 96,
+        "difficulty": 29,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 96,
+        "difficulty": 46,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.28,
+        "traffic": 96,
+        "difficulty": 18,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "外貨",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 89,
+        "difficulty": 52,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "チャート",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 55,
+        "difficulty": 64,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "外貨換算",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 43,
+        "kei": 0.08,
+        "traffic": 66,
+        "difficulty": 28,
+        "delta": 2,
+        "popularity": null
+      },
+      {
+        "term": "通貨コンバータ",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 83,
+        "kei": 0.15,
+        "traffic": 92,
+        "difficulty": 33,
+        "delta": -1,
+        "popularity": null
+      },
+      {
+        "term": "リアルタイム",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.16,
+        "traffic": 63,
+        "difficulty": 32,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "為替換算",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 68,
+        "difficulty": 30,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ポンド",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.19,
+        "traffic": 82,
+        "difficulty": 27,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 57,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ドル円",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.07,
+        "traffic": 89,
+        "difficulty": 47,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ユーロ円",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 91,
+        "kei": 0.1,
+        "traffic": 8,
+        "difficulty": 23,
+        "delta": -1,
+        "popularity": null
+      },
+      {
+        "term": "海外旅行",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.34,
+        "traffic": 78,
+        "difficulty": 58,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "旅行",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.23,
+        "traffic": 100,
+        "difficulty": 80,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "グラフ",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.82,
+        "traffic": 56,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "為替計算",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 66,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ウォン",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'JP', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

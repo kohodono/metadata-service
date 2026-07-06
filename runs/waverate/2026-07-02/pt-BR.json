@@ -1,0 +1,1004 @@
+{
+  "locale": "pt-BR",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "pt-BR",
+    "ranked_search_terms": [
+      {
+        "term": "waverate: conversor de moedas",
+        "rank": 1,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "libra",
+        "kei": 0.22,
+        "traffic": 5,
+        "difficulty": 23,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "taxa",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 51,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "dolar",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 67,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "euro",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 57,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "gráfico",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 29,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "hoje",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 59,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "conversão",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 51,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "câmbio",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 68,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "histórico",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 51,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "valor",
+        "kei": 0.18,
+        "traffic": 5,
+        "difficulty": 28,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "divisas",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 44,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "turismo",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 68,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "calculadora & offline",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 37,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "real",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 62,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "yuan",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "cotação",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "viagem",
+        "kei": 0.06,
+        "traffic": 5,
+        "difficulty": 83,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "cambio",
+          "cotacao"
+        ],
+        "candidates": [
+          {
+            "term": "cambio automatico do brasil",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotação câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambios chaco",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio dolar",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "confidence câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio hoje",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "rendimento câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dólarreal: cotação e câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "al cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotação câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotação rendimento cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotacao dolar",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotacao ouro",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotação café",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotacao soja",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotacao",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotação hoje",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cotação café do brasil",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dólarreal: cotação e câmbio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cotacao",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "rupia",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "rupia",
+            "difficulty": 33,
+            "traffic": 9,
+            "kei": 0.27,
+            "kei_level": "low"
+          },
+          {
+            "term": "rublo",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "rublo",
+            "difficulty": 43,
+            "traffic": 65,
+            "kei": 1.51,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "won",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "won",
+            "difficulty": 52,
+            "traffic": 96,
+            "kei": 1.85,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "lira",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "lira",
+            "difficulty": 35,
+            "traffic": 73,
+            "kei": 2.09,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "coroa",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "coroa",
+            "difficulty": 44,
+            "traffic": 70,
+            "kei": 1.59,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "conversor",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "conversor",
+            "difficulty": 75,
+            "traffic": 67,
+            "kei": 0.89,
+            "kei_level": "good"
+          },
+          {
+            "term": "viagem",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "viagem",
+            "difficulty": 68,
+            "traffic": 55,
+            "kei": 0.81,
+            "kei_level": "good"
+          },
+          {
+            "term": "peso",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "peso",
+            "difficulty": 74,
+            "traffic": 61,
+            "kei": 0.82,
+            "kei_level": "good"
+          },
+          {
+            "term": "turismo",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "turismo",
+            "difficulty": 59,
+            "traffic": 58,
+            "kei": 0.98,
+            "kei_level": "good"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'BR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "pt-BR",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: Conversor de Moedas",
+    "subtitle": "Cotação ao vivo & offline",
+    "keywords": "valor,hoje,taxa,dolar,euro,real,iene,peso,libra,yuan,franco,historico,grafico,viagem,cambio,turismo"
+  },
+  "proposed": {
+    "title": "Waverate: Conversor de Moedas",
+    "subtitle": "Cotação ao vivo & offline",
+    "keywords": "valor,hoje,taxa,dolar,euro,real,iene,libra,yuan,franco,historico,grafico,cambio,won,lira,rublo,coroa",
+    "keyword_candidates": [
+      "valor",
+      "hoje",
+      "taxa",
+      "dolar",
+      "euro",
+      "real",
+      "iene",
+      "libra",
+      "yuan",
+      "franco",
+      "historico",
+      "grafico",
+      "cambio",
+      "won",
+      "lira",
+      "rublo",
+      "coroa"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — ranks #1 for the brand phrase; conversor/moedas index from title"
+    ],
+    "subtitle": [
+      "kept — cotação indexes from subtitle"
+    ],
+    "keywords": [
+      "replaced 3/16 (19%): **viagem** (KEI 0.81, d68), **turismo** (0.98, d59), **peso** (0.82, d74) — broad/weak, all KEI-measured",
+      "added **lira** (KEI 2.09, d35/t73), **won** (1.85, t96), **coroa** (1.59, t70), **rublo** (1.51, t65) — currency names with the §8 target profile",
+      "kept the working combo family: dolar+hoje ('dólar hoje'), valor, taxa, cambio; iene d21/t84 is the best keep"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 29,
+    "subtitle_len": 25,
+    "keywords_len": 100
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "valor",
+      "hoje",
+      "taxa",
+      "dolar",
+      "euro",
+      "real",
+      "iene",
+      "peso",
+      "libra",
+      "yuan",
+      "franco",
+      "historico",
+      "grafico",
+      "viagem",
+      "cambio",
+      "turismo"
+    ],
+    "protected_keywords": [],
+    "removed_current": [
+      {
+        "term": "peso",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.82"
+        ],
+        "rank": null,
+        "kei": 0.82,
+        "traffic": 61,
+        "difficulty": 74,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "viagem",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.81"
+        ],
+        "rank": null,
+        "kei": 0.81,
+        "traffic": 55,
+        "difficulty": 68,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "turismo",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.98"
+        ],
+        "rank": null,
+        "kei": 0.98,
+        "traffic": 58,
+        "difficulty": 59,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'BR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "valor",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.18,
+        "traffic": 84,
+        "difficulty": 28,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "hoje",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 92,
+        "difficulty": 59,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "taxa",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 84,
+        "difficulty": 51,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "dolar",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.07,
+        "traffic": 55,
+        "difficulty": 56,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 99,
+        "difficulty": 57,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "real",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 76,
+        "difficulty": 62,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "iene",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 84,
+        "difficulty": 21,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "peso",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.82,
+        "traffic": 61,
+        "difficulty": 74,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "libra",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.22,
+        "traffic": 70,
+        "difficulty": 23,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yuan",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.17,
+        "traffic": 96,
+        "difficulty": 24,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "franco",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 25,
+        "difficulty": 41,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "historico",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 22,
+        "difficulty": 41,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "grafico",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 51,
+        "difficulty": 57,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "viagem",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.81,
+        "traffic": 55,
+        "difficulty": 68,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "cambio",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 60,
+        "difficulty": 65,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "turismo",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.98,
+        "traffic": 58,
+        "difficulty": 59,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "won",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "lira",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "rublo",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "coroa",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'BR', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

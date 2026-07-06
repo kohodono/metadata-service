@@ -1,0 +1,72 @@
+{
+  "locale": "en-CA",
+  "current": {
+    "name": "Waverate: CAD & USD Converter",
+    "subtitle": "CAD/USD Rates, Live & Offline",
+    "keywords": "cad,usd,eur,gbp,jpy,inr,cny,aud,offline,travel,trip,abroad,vacation,money,calc,foreign,exchange"
+  },
+  "proposed": {
+    "title": "Waverate: Currency Converter",
+    "subtitle": "CAD/USD Exchange Rate, Offline",
+    "keywords": "travel,foreign,money,calculator,history,chart,live,eur,gbp,jpy,aud,inr,cny,abroad,vacation,trip,calc",
+    "keyword_candidates": [
+      "travel",
+      "foreign",
+      "money",
+      "calculator",
+      "history",
+      "chart",
+      "live",
+      "eur",
+      "gbp",
+      "jpy",
+      "aud",
+      "inr",
+      "cny",
+      "abroad",
+      "vacation",
+      "trip",
+      "calc"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "'currency converter' scores **traffic 85 / difficulty 69 / KEI 1.23 (excellent)** — highest-traffic term inspected",
+      "Title carries the **strongest indexing weight**; owning the category head term here beats keeping it in keywords",
+      "Dropping 'CAD & USD' from title frees those tokens for the subtitle where they **seed KEI 1.81–1.92 directional queries**",
+      "**28 chars** — comfortably within the 30-char limit, no truncation risk"
+    ],
+    "subtitle": [
+      "'CAD/USD' seeds both 'usd to cad' (**traffic 65, diff 36, KEI 1.81**) and 'cad to usd' (**traffic 48, diff 25, KEI 1.92**) — the two best-KEI terms found, both excellent",
+      "'exchange rate' contributes **traffic 50, difficulty 54, KEI 0.93 (good)** as a second indexed head term without repeating 'currency' or 'converter'",
+      "'Offline' retains the key **differentiator signal** present in prior metadata — honest to the ships feature and relevant to travel-intent queries",
+      "Exactly **30 chars** — full field utilised"
+    ],
+    "keywords": [
+      "'travel', 'abroad', 'vacation', 'trip' cover the **offline/travel intent cluster** — all honest to the offline-mode and customisable-currency-list features; carried over from prior metadata where they were already present",
+      "'history' and 'chart' surface the **rate history charts** differentiator — terms typical competitors skip in title/subtitle, low-competition opportunity",
+      "Currency codes **eur, gbp, jpy, aud, inr, cny** are feature-honest (customisable list ships) and serve low-difficulty long-tail matching; 'cad' and 'usd' are already indexed via the subtitle so excluded here",
+      "'calculator' (full word) ranked above 'calc' (abbreviation) for **complete-match indexing**; 'calc' kept last as a 4-char packing fallback if the field runs tight"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 28,
+    "subtitle_len": 30,
+    "keywords_len": 100
+  },
+  "rejected_offlimits": [
+    "crypto",
+    "bitcoin",
+    "forex",
+    "trading",
+    "stocks",
+    "transfer",
+    "remittance",
+    "watch",
+    "alerts",
+    "notifications"
+  ]
+}

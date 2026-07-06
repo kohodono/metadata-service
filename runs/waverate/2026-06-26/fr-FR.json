@@ -1,0 +1,73 @@
+{
+  "locale": "fr-FR",
+  "current": {
+    "name": "Waverate: Convertisseur",
+    "subtitle": "Taux live, hors-ligne & voyage",
+    "keywords": "devise,change,calculatrice,graphique,historique,usd,eur,yen,monnaie,cours,billet,vacances,etranger"
+  },
+  "proposed": {
+    "title": "Waverate: Taux de Change",
+    "subtitle": "Convertisseur monnaie & voyage",
+    "keywords": "hors-ligne,devise,calculatrice,graphique,historique,cours,convertir,vacances,etranger,liste,billet",
+    "keyword_candidates": [
+      "hors-ligne",
+      "devise",
+      "devises",
+      "calculatrice",
+      "graphique",
+      "historique",
+      "cours",
+      "convertir",
+      "vacances",
+      "etranger",
+      "liste",
+      "billet",
+      "eur",
+      "usd",
+      "yen",
+      "abonnement"
+    ],
+    "dropped_overflow": [
+      "eur",
+      "usd",
+      "yen",
+      "abonnement"
+    ]
+  },
+  "reasoning": {
+    "title": [
+      "**'taux de change'** is the dominant fr-FR head term: traffic **75**, KEI **1.44** (excellent) — 9× the traffic of 'convertisseur de devises'",
+      "Displaces generic 'Convertisseur' from old title; Apple indexes every word, so owning this phrase at title position maximises rank weight",
+      "24 chars — leaves room, brand retained"
+    ],
+    "subtitle": [
+      "**'convertisseur monnaie'** is the second-best head term: traffic **56**, KEI **1.04** (excellent) — no word overlap with new title",
+      "'monnaie' replaces the weaker 'devise' slot in the old subtitle without sacrificing the category signal",
+      "'voyage' is honest (travel/trip use case SHIPs), differentiates from B2B tools, and absorbs the travel-intent queries from old 'vacances' slot",
+      "Exactly **30 chars** — at the limit, zero waste"
+    ],
+    "keywords": [
+      "**'hors-ligne'** leads — offline mode is a genuine SHIPS differentiator; freed from old subtitle, it now earns its own keyword slot",
+      "**'calculatrice'** kept: difficulty only **24** (very low) with an honest feature match — easy rank, cheap win",
+      "'graphique' + 'historique' cover the rate-history-charts SHIPS feature; neither appears in title/subtitle so no indexing waste",
+      "'convertir' (verb form) and 'devises' (plural) extend reach beyond the subtitle's 'convertisseur'/'monnaie' stems — Apple indexes inflected forms separately",
+      "'liste' + 'abonnement' surface the customizable-currency-list and premium/subscription SHIPS features not covered elsewhere",
+      "Currency codes **eur, usd, yen** retained from live metadata — low difficulty, honest, capture direct currency-pair searches; 'cours' + 'billet' + 'etranger' + 'vacances' preserved from ranked live keywords for continuity"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 24,
+    "subtitle_len": 30,
+    "keywords_len": 98
+  },
+  "rejected_offlimits": [
+    "forex (appeared in autocomplete 'taux de change sur le forex' — OFF-LIMITS: trading/forex)",
+    "crypto / bitcoin (OFF-LIMITS: crypto class absent)",
+    "transfert / virement (OFF-LIMITS: money transfer absent)",
+    "alerte / notification (OFF-LIMITS: push alerts absent)",
+    "widget (not in SHIPS list)",
+    "montre (OFF-LIMITS: watch app absent)"
+  ]
+}

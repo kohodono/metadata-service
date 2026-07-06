@@ -1,0 +1,59 @@
+{
+  "core": "multi-currency converter with live rates, historical charts, and built-in calculator",
+  "ships": [
+    "live exchange rates (auto-refresh every hour, custom backend API)",
+    "offline mode — cached rates served when network is down or stale, with offline badge",
+    "160+ currency catalog (seeded locally, refreshed from remote catalog API)",
+    "real-time multi-currency conversion (all rows update instantly as you type)",
+    "built-in calculator with full arithmetic and expression display",
+    "rate history charts with periods: 1W, 1M, 6M, YTD, 1Y, 5Y",
+    "interactive chart tooltip (long-press scrub to any data point)",
+    "sparkline mini-charts on each currency row",
+    "drag-to-reorder currencies",
+    "searchable add/remove currency sheet",
+    "country-aware first-launch currency presets (device region + App Store storefront)",
+    "pull-to-refresh rates",
+    "premium subscription via RevenueCat — monthly, yearly, lifetime plans",
+    "3-day free trial",
+    "free tier: 2 currencies max + 1W/1M chart history only",
+    "premium unlocks: unlimited currencies + full chart history (6M-5Y)",
+    "16 selectable in-app UI languages",
+    "light / dark / system color scheme setting",
+    "customizable sheet color themes",
+    "in-app rate-the-app prompt",
+    "email support contact"
+  ],
+  "off_limits": [
+    "crypto / bitcoin",
+    "forex trading / stocks / investing",
+    "money transfer / remittance / sending money",
+    "currency exchange as a service (physically exchanging money)",
+    "bank accounts / debit or credit cards",
+    "loans or financial products",
+    "widgets (no WidgetKit target)",
+    "Apple Watch app (no watchOS target)",
+    "push notifications (no UNUserNotificationCenter / APNs setup)",
+    "rate alerts or price notifications"
+  ],
+  "seed_hints": [
+    "currency converter",
+    "exchange rate",
+    "currency calculator",
+    "travel money",
+    "foreign exchange",
+    "currency tracker"
+  ],
+  "evidence": {
+    "live exchange rates": "CurrencyRepository.swift -> fetchRates(), ratesStalenessInterval = 3600",
+    "offline mode": "CurrencyRepository.swift -> hasNetworkIssue(at:), staleAfterSeconds = 3h",
+    "built-in calculator": "CalculatorSheet.swift -> CalculatorKey enum",
+    "rate history charts": "ChartSheet.swift -> periods 1W..5Y",
+    "premium subscription": "SubscriptionManager.swift -> RevenueCat",
+    "3-day free trial + 2-currency free cap": "TrialManager.swift -> trialDuration, freeCurrencyLimit = 2",
+    "16 UI languages": "AppLanguage.swift"
+  },
+  "source_files_scanned": 48,
+  "notes": [
+    "manual file — edit to correct the agent or pin the inventory"
+  ]
+}

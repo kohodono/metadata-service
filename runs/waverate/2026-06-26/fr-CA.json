@@ -1,0 +1,78 @@
+{
+  "locale": "fr-CA",
+  "current": {
+    "name": "Waverate: Convertisseur CAD",
+    "subtitle": "Taux CAD/USD live, hors-ligne",
+    "keywords": "dollar,canadien,cad,usd,eur,change,calculatrice,graphique,historique,argent,voyage,vacances,billet"
+  },
+  "proposed": {
+    "title": "Waverate: Taux de Change",
+    "subtitle": "Convertisseur devises, offline",
+    "keywords": "monnaie,cours,hors-ligne,calculatrice,historique,graphique,dollar,canadien,voyage,vacances,argent",
+    "keyword_candidates": [
+      "monnaie",
+      "cours",
+      "hors-ligne",
+      "calculatrice",
+      "historique",
+      "graphique",
+      "dollar",
+      "canadien",
+      "voyage",
+      "vacances",
+      "argent",
+      "euro",
+      "multidevise",
+      "cad",
+      "usd",
+      "eur",
+      "billet",
+      "yen",
+      "franc"
+    ],
+    "dropped_overflow": [
+      "euro",
+      "multidevise",
+      "cad",
+      "usd",
+      "eur",
+      "billet",
+      "yen",
+      "franc"
+    ]
+  },
+  "reasoning": {
+    "title": [
+      "**'taux de change'** is the top-ranked head term: traffic **65**, difficulty **50**, KEI **1.3** (excellent) — best opportunity in this locale.",
+      "Previous title used **'Convertisseur CAD'** which scores lower; geo-qualifier 'CAD' is better placed in the keyword field where it costs nothing.",
+      "At **24 chars** the title stays well under the 30-char cap, leaving room for the brand name 'Waverate' to anchor brand searches."
+    ],
+    "subtitle": [
+      "**'convertisseur de devises'** is the second-best cluster (traffic **52**, KEI **0.9** good); placing 'convertisseur' + 'devises' in the subtitle means Apple indexes both words without repeating any title token.",
+      "**'offline'** (bilingual fr-CA audience understands this; Apple also indexes English terms in French-CA store) surfaces the app's strongest differentiator — offline mode — which competitors often lack.",
+      "Exactly **30 chars** — uses the full budget; 'hors-ligne' (10 chars with hyphen) would push it to 32, so 'offline' is the only way to fit the differentiator cleanly.",
+      "No overlap with title tokens (waverate / taux / de / change) — all four subtitle words are net-new index signals."
+    ],
+    "keywords": [
+      "**'monnaie'** and **'cours'** are high-frequency French synonyms for currency / exchange rate not yet covered in title or subtitle — filed first for maximum coverage.",
+      "**'hors-ligne'** is the correct French-CA spelling for offline; keeps the locale native even though the subtitle uses 'offline'; Apple indexes both forms.",
+      "**'calculatrice'** and **'graphique'** / **'historique'** target users who search by feature (calculator, charts, history) — all three features ship, so they pass the honesty gate.",
+      "Currency codes (**cad, usd, eur**) and names (**dollar, canadien, euro, yen, franc**) are low-difficulty long-tail terms that individually cost few chars but together capture intent for specific pairs; **'multidevise'** covers the customisable-list feature.",
+      "**'voyage'** and **'vacances'** capture travel-intent queries (honest: the app's offline mode is specifically useful abroad); **'argent'** and **'billet'** add broader money-category signals retained from the existing list."
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 24,
+    "subtitle_len": 30,
+    "keywords_len": 97
+  },
+  "rejected_offlimits": [
+    "crypto / bitcoin — feature absent, OFF-LIMITS",
+    "alerte / notification — push alerts absent, OFF-LIMITS",
+    "montre / apple watch — watch app absent, OFF-LIMITS",
+    "virement / transfert / remise — money transfer absent, OFF-LIMITS",
+    "trading / forex / bourse — trading feature absent, OFF-LIMITS"
+  ]
+}

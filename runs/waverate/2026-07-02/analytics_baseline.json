@@ -1,0 +1,23 @@
+{
+  "captured_on": "2026-07-03",
+  "window_days": 14,
+  "metrics": {
+    "impressions": null,
+    "product_page_views": null,
+    "first_time_downloads": null,
+    "redownloads": null,
+    "updates": null,
+    "downloads": null,
+    "installs": null,
+    "proceeds_usd": null,
+    "paying_users": null,
+    "in_app_purchases": null,
+    "product_page_conversion": null
+  },
+  "reports_used": [],
+  "source_notes": [],
+  "source_errors": [
+    "analytics report request creation failed: POST https://api.appstoreconnect.apple.com/v1/analyticsReportRequests -> 403\n{\n  \"errors\" : [ {\n    \"id\" : \"86f324c4-79d6-4247-beb0-ec62952724e9\",\n    \"status\" : \"403\",\n    \"code\" : \"FORBIDDEN_ERROR\",\n    \"title\" : \"This request is forbidden for security reasons\",\n    \"detail\" : \"The API key in use does not allow this request\"\n  } ]\n}",
+    "no analytics report requests found for app"
+  ]
+}

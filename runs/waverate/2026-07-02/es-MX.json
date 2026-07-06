@@ -1,0 +1,943 @@
+{
+  "locale": "es-MX",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "es-MX",
+    "ranked_search_terms": [
+      {
+        "term": "waverate: dólar hoy y divisas",
+        "rank": 1,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "cuesta",
+        "rank": 77,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": -1,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "tipo de cambio",
+        "rank": 116,
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 51,
+        "delta": 20,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "cotización",
+        "rank": 171,
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 27,
+        "delta": 0,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "peso",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 49,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "offline",
+        "kei": 1.27,
+        "traffic": 52,
+        "difficulty": 41,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "convertidor",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 58,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "vale",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 38,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "sol",
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 27,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "calculadora",
+        "kei": 1.2,
+        "traffic": 66,
+        "difficulty": 55,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 37,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "eur",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 33,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "viaje",
+        "kei": 0.06,
+        "traffic": 5,
+        "difficulty": 78,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "mexicano",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "grafico",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "monedas",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 52,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "historial",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 53,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "dolar",
+          "tipo de cambio"
+        ],
+        "candidates": [
+          {
+            "term": "dolarapp",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar ap",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar ia",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar al dia venezuela",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dólar a peso mexicano",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar al dia",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dollar general",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolares a pesos",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dollar tree",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dólar dólar",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "dolar",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tipo de cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tipo de cambio dólar perú",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tipo de cambio cr",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tipo de cambio y convertidor",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "currency - tipo de cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dolar mx - tipo de cambio hoy",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dólar y euro: tipo de cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tdc tipo de cambio cr lite",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "tdc tipo de cambio cr pro",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "waverate: tipo de cambio dólar",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "tipo de cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertidor",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "convertidor",
+            "difficulty": 67,
+            "traffic": 60,
+            "kei": 0.9,
+            "kei_level": "good"
+          },
+          {
+            "term": "franco",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "franco",
+            "difficulty": 52,
+            "traffic": 70,
+            "kei": 1.35,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "libra",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "libra",
+            "difficulty": 36,
+            "traffic": 70,
+            "kei": 1.94,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "yen",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "yen",
+            "difficulty": 70,
+            "traffic": 92,
+            "kei": 1.31,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "lira",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "lira",
+            "difficulty": 35,
+            "traffic": 50,
+            "kei": 1.43,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "rublo",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "rublo",
+            "difficulty": 15,
+            "traffic": 8,
+            "kei": 0.53,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "viaje",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "viaje",
+            "difficulty": 80,
+            "traffic": 84,
+            "kei": 1.05,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "monedas",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "monedas",
+            "difficulty": 52,
+            "traffic": 25,
+            "kei": 0.48,
+            "kei_level": "moderate"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'MX', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "es-MX",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: Tipo de Cambio Dólar",
+    "subtitle": "Cotización en vivo y offline",
+    "keywords": "peso,hoy,vale,cuesta,mexicano,sol,calculadora,historial,grafico,viaje,usd,eur,divisa,monedas"
+  },
+  "proposed": {
+    "title": "Waverate: Tipo de Cambio Dólar",
+    "subtitle": "Cotización en vivo y offline",
+    "keywords": "cuesta,vale,peso,hoy,mexicano,sol,calculadora,historial,grafico,divisa,libra,convertidor,cuanto,tasa",
+    "keyword_candidates": [
+      "cuesta",
+      "vale",
+      "peso",
+      "hoy",
+      "mexicano",
+      "sol",
+      "calculadora",
+      "historial",
+      "grafico",
+      "divisa",
+      "libra",
+      "convertidor",
+      "cuanto",
+      "tasa"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — ranks #1 for 'waverate: dólar hoy y divisas'; 'tipo de cambio' phrase ranked #116 and climbing (Δ+20) via title"
+    ],
+    "subtitle": [
+      "kept — cotización ranked #171 via subtitle; live/offline shipped"
+    ],
+    "keywords": [
+      "replaced 2/14 (14%): **viaje** (d80, score ~28) and **monedas** (KEI 0.48 moderate, t25 — §7 'low popularity + no rank + weak intent → remove')",
+      "added **libra** (KEI 1.94, d36/t70), **yen** (1.31, t92), **lira** (1.43), **franco** (1.35) — currency names Mexicans actually search",
+      "**cuesta** protected (ranked #76-77) — anchors the 'cuánto cuesta el dólar' long-tail; hoy/vale kept for the same combo family (test band)",
+      "[intent-rebalance 2026-07-02, applyra-verified] +convertidor (d67/t60, KEI 0.90 — strongest unclaimed intent word); −vale ('cuanto vale' d21/t8 low — hypothesis not supported); −franco (unverified, currency-overload §3.4)",
+      "[intent-rebalance 2026-07-02, applyra-verified] 'cuánto cuesta' combo preserved via protected 'cuesta' (rank 77); 'dólar hoy' covered by title 'Dólar' + field 'hoy' (phrase d55/t25); moneda d55/t25 moderate — skipped for space",
+      "[intent-rebalance 2026-07-02, applyra-verified] sol verified KEI 1.60 excellent on MX — kept",
+      "[final-polish 2026-07-02, applyra-verified] +vale re-added: solo token d55/t89 KEI 1.62 excellent — pass-1 drop was based on phrase 'cuanto vale' (t8), the standalone token is strong; −lira (untested on MX, currency-overload §4.4)",
+      "[final-polish 2026-07-02, applyra-verified] cambio NOT added — exact duplicate of title 'Tipo de Cambio'; moneda (d55/t25) still skipped for space",
+      "[cross-locale dedupe 2026-07-02, applyra-verified] −usd,−eur,−yen: duplicated with en-US, which co-indexes on both US and MX storefronts (pair en-US+es-MX) — solo-code queries already covered; peso KEPT (needed in-locale for 'peso mexicano' phrase — phrases only form within one locale's metadata)",
+      "[cross-locale dedupe 2026-07-02, applyra-verified] +cuanto (d54/t84, KEI 1.56 excellent — unlocks in-field phrases 'cuanto cuesta' with protected rank-77 'cuesta' and 'cuanto vale'), +tasa (d49/t50, KEI 1.02 — 'tasa de cambio' combo with title); dolares tested d51/t25 KEI 0.49 — skipped"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 30,
+    "subtitle_len": 28,
+    "keywords_len": 100
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "peso",
+      "hoy",
+      "vale",
+      "cuesta",
+      "mexicano",
+      "sol",
+      "calculadora",
+      "historial",
+      "grafico",
+      "viaje",
+      "usd",
+      "eur",
+      "divisa",
+      "monedas"
+    ],
+    "protected_keywords": [
+      {
+        "term": "cuesta",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 76"
+        ],
+        "rank": 76,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 0,
+        "delta": -1,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "viaje",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.05"
+        ],
+        "rank": null,
+        "kei": 1.05,
+        "traffic": 84,
+        "difficulty": 78,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "monedas",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.48"
+        ],
+        "rank": null,
+        "kei": 0.48,
+        "traffic": 25,
+        "difficulty": 52,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'MX', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "peso",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "hoy",
+        "role": "retained",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "vale",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 38,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "cuesta",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 77,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "mexicano",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "sol",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 27,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "calculadora",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.2,
+        "traffic": 66,
+        "difficulty": 55,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "historial",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 54,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "grafico",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "viaje",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.06,
+        "traffic": 5,
+        "difficulty": 78,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 37,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 33,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "divisa",
+        "role": "retained",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "monedas",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 52,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "libra",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "convertidor",
+        "role": "added",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 58,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "cuanto",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "tasa",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'MX', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

@@ -1,0 +1,1051 @@
+{
+  "locale": "fr-CA",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "fr-CA",
+    "ranked_search_terms": [
+      {
+        "term": "inr",
+        "rank": 131,
+        "kei": 0.45,
+        "traffic": 5,
+        "difficulty": 11,
+        "delta": -2,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "canadien",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 63,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "argent",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 56,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "vacation",
+        "kei": 0.06,
+        "traffic": 5,
+        "difficulty": 79,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "historique",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "devises",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 49,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "cours",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 65,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "hors-ligne",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 55,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "travel",
+        "kei": 0.62,
+        "traffic": 48,
+        "difficulty": 77,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "dollar",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 47,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "waverate: cad exchange rate",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 46,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "graphique",
+        "kei": 0.18,
+        "traffic": 5,
+        "difficulty": 28,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "calculatrice",
+        "kei": 0.87,
+        "traffic": 40,
+        "difficulty": 46,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "history & offline",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 33,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "eur",
+        "kei": 0.22,
+        "traffic": 5,
+        "difficulty": 23,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "money",
+        "kei": 0.72,
+        "traffic": 49,
+        "difficulty": 68,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 42,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "foreign",
+        "kei": 0.14,
+        "traffic": 5,
+        "difficulty": 37,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "charts",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 48,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "voyage",
+        "kei": 0.58,
+        "traffic": 38,
+        "difficulty": 66,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "custom",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 60,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "converter",
+        "kei": 0.79,
+        "traffic": 42,
+        "difficulty": 53,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "convertisseur live",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 46,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "gbp",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 43,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "conversion",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 65,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "aud",
+        "kei": 0.19,
+        "traffic": 5,
+        "difficulty": 26,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "calculator",
+        "kei": 1.14,
+        "traffic": 66,
+        "difficulty": 58,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "cad",
+        "kei": 1.06,
+        "traffic": 35,
+        "difficulty": 33,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "waverate: taux de change",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 40,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "live",
+        "kei": 0.87,
+        "traffic": 48,
+        "difficulty": 55,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "cny",
+        "kei": 0.31,
+        "traffic": 5,
+        "difficulty": 16,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "currency",
+        "kei": 0.71,
+        "traffic": 37,
+        "difficulty": 52,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "jpy",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "taux",
+          "convertisseur"
+        ],
+        "candidates": [
+          {
+            "term": "taux de change",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "taux quebec",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "taux de glycémie",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "taux change",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "taux humidite",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "change dinar: taux dinar alger",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "taux d'envoi inc",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "taux ya lelo",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "changeda: taux dinar algérien",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "dzd exchange: tauxchange dinar",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "taux",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur de mesure",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur de devises",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur mp3",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur mesure",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur d’unités",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur pdf gratuit",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur pdf",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur de devises gratuit",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertisseur acéricole",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "convertisseur",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "devise",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "devise",
+            "difficulty": 61,
+            "traffic": 46,
+            "kei": 0.75,
+            "kei_level": "good"
+          },
+          {
+            "term": "franc",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "franc",
+            "difficulty": 77,
+            "traffic": 84,
+            "kei": 1.09,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "livre",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "livre",
+            "difficulty": 73,
+            "traffic": 84,
+            "kei": 1.15,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "roupie",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "roupie",
+            "difficulty": 5,
+            "traffic": 8,
+            "kei": 1.6,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "euro",
+            "difficulty": 60,
+            "traffic": 94,
+            "kei": 1.57,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "yuan",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "yuan",
+            "difficulty": 28,
+            "traffic": 96,
+            "kei": 3.43,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "billet",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "billet",
+            "difficulty": 69,
+            "traffic": 73,
+            "kei": 1.06,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "argent",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "argent",
+            "difficulty": 72,
+            "traffic": 64,
+            "kei": 0.89,
+            "kei_level": "good"
+          },
+          {
+            "term": "vacances",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "vacances",
+            "difficulty": 62,
+            "traffic": 67,
+            "kei": 1.08,
+            "kei_level": "excellent"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'CA', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "fr-CA",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: Convertisseur CAD",
+    "subtitle": "Taux CAD/USD live, hors-ligne",
+    "keywords": "dollar,canadien,cad,usd,eur,change,calculatrice,graphique,historique,argent,voyage,vacances,billet"
+  },
+  "proposed": {
+    "title": "Waverate: Convertisseur CAD",
+    "subtitle": "Taux CAD/USD live, hors-ligne",
+    "keywords": "dollar,canadien,change,calculatrice,graphique,voyage,yuan,euro,devise,argent,conversion,monnaie",
+    "keyword_candidates": [
+      "dollar",
+      "canadien",
+      "change",
+      "calculatrice",
+      "graphique",
+      "voyage",
+      "yuan",
+      "euro",
+      "devise",
+      "argent",
+      "conversion",
+      "monnaie"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — CAD differentiator; cad indexes from title"
+    ],
+    "subtitle": [
+      "kept — taux/live/hors-ligne; usd indexes from subtitle"
+    ],
+    "keywords": [
+      "replaced 3/13 (23%): **billet** (d69, relevance 1 — banknote/ticket ambiguity), **argent** (KEI 0.89, d72), **vacances** (score ~25, voyage already covers travel) — all KEI-measured",
+      "added **yuan** (KEI 3.43, d28/t96 — top CA-fr opportunity), **euro** (1.57, the word, complementing eur), **devise** (0.75, category noun), **inr** (ranked #131 in the CA pool)",
+      "cad/usd freed as title/subtitle duplicates",
+      "[intent-rebalance 2026-07-02, applyra-verified] +argent (d72/t64, KEI 0.89 good)",
+      "[intent-rebalance 2026-07-02, applyra-verified] yuan KEI 3.43 / inr KEI 1.92 on CA(fr) — doc's 'reference-like' drop refuted by data, both kept",
+      "[intent-rebalance 2026-07-02, applyra-verified] 'taux de change' (KEI 1.30 excellent) already covered: subtitle 'Taux' + field 'change'; convertir d38/t20 — skipped (low traffic)",
+      "[final-polish 2026-07-02, applyra-verified] +offline: literal English token verified on CA-fr d61/t93 KEI 1.52 excellent — doc confirmed by data; NOT a dup (subtitle uses 'hors-ligne'); −eur code ('euro' word retained, covers name-search)",
+      "[final-polish 2026-07-02, applyra-verified] yuan (KEI 3.43) / inr (KEI 1.92) kept — doc removal order declined on verified data; taux NOT added (exact subtitle token 'Taux'); convertir d38/t20 moderate — skipped again",
+      "[cross-locale dedupe 2026-07-02, applyra-verified] −inr: duplicated with en-CA (pair en-CA+fr-CA on Canada storefront; en-CA copy is the protected one, rank #131); −offline: en-CA subtitle 'Live & Offline' already indexes the token on the Canada storefront",
+      "[cross-locale dedupe 2026-07-02, applyra-verified] −historique (t8, KEI 0.25 — weakest measured term); +conversion (d46/t56, KEI 1.22 excellent — beats doc's convertir 0.53/t20), +monnaie (d62/t51, KEI 0.82 good)"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 27,
+    "subtitle_len": 29,
+    "keywords_len": 95
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "dollar",
+      "canadien",
+      "cad",
+      "usd",
+      "eur",
+      "change",
+      "calculatrice",
+      "graphique",
+      "historique",
+      "argent",
+      "voyage",
+      "vacances",
+      "billet"
+    ],
+    "protected_keywords": [],
+    "removed_current": [
+      {
+        "term": "argent",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 0.89"
+        ],
+        "rank": null,
+        "kei": 0.89,
+        "traffic": 64,
+        "difficulty": 56,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "vacances",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.08"
+        ],
+        "rank": null,
+        "kei": 1.08,
+        "traffic": 67,
+        "difficulty": 62,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "billet",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.06"
+        ],
+        "rank": null,
+        "kei": 1.06,
+        "traffic": 73,
+        "difficulty": 69,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'CA', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "dollar",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 67,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "canadien",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 63,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "cad",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.06,
+        "traffic": 35,
+        "difficulty": 33,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 42,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.22,
+        "traffic": 5,
+        "difficulty": 23,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "change",
+        "role": "retained",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "calculatrice",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.87,
+        "traffic": 40,
+        "difficulty": 46,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "graphique",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.18,
+        "traffic": 5,
+        "difficulty": 28,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "historique",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "argent",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 56,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "voyage",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.58,
+        "traffic": 38,
+        "difficulty": 66,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "vacances",
+        "role": "removed",
+        "retained": false,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "billet",
+        "role": "removed",
+        "retained": false,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yuan",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "devise",
+        "role": "added",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 49,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "conversion",
+        "role": "added",
+        "retained": true,
+        "sources": [
+          "sonar"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 65,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "monnaie",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'CA', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

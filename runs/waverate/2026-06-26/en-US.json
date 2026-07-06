@@ -1,0 +1,68 @@
+{
+  "locale": "en-US",
+  "current": {
+    "name": "Waverate: Currency Converter",
+    "subtitle": "Exchange Rates: Live & Offline",
+    "keywords": "calc,money,offline,travel,trip,abroad,vacation,foreign,usd,eur,gbp,jpy,cad,aud,inr,cny,yen,rub,sgd"
+  },
+  "proposed": {
+    "title": "Waverate: Currency Converter",
+    "subtitle": "Live Exchange Rate Calculator",
+    "keywords": "offline,money,travel,history,chart,trip,abroad,vacation,foreign,usd,eur,gbp,jpy,cad,aud,inr,cny,yen",
+    "keyword_candidates": [
+      "offline",
+      "money",
+      "travel",
+      "history",
+      "chart",
+      "trip",
+      "abroad",
+      "vacation",
+      "foreign",
+      "usd",
+      "eur",
+      "gbp",
+      "jpy",
+      "cad",
+      "aud",
+      "inr",
+      "cny",
+      "yen"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "'currency converter' has **traffic 75, KEI 0.95** — the category-defining head term; title is the right home despite difficulty **79**",
+      "Autocomplete confirms it as the **#1 suggestion** prefix, validating exact-phrase user intent",
+      "Brand name 'Waverate' anchors recall; colon format is Apple-idiomatic and unchanged from live"
+    ],
+    "subtitle": [
+      "'exchange rate' has the **best KEI of all terms tested (0.98)** at difficulty **56** vs 79 for the title term — lower competition, solid traffic 55",
+      "Adding 'calculator' (traffic **37**, KEI **0.66**) captures a second distinct search intent beyond converter",
+      "'live' differentiates from offline-only apps without costing a keyword slot",
+      "Dropping 'offline' from subtitle **eliminates the duplicate** it had with the keyword field, freeing that slot for 'history' and 'chart'"
+    ],
+    "keywords": [
+      "'history' + 'chart' surface the **rate history charts** feature — completely absent from current metadata, pure incremental index coverage",
+      "'offline' migrates here from subtitle to fix the **duplicate slot waste**; it is still fully indexed by Apple",
+      "Currency codes (usd–cny) kept for long-tail queries like 'usd to eur'; 'yen' added as the **natural English word** for JPY, searched independently from the code",
+      "'rub' and 'sgd' dropped vs current — low US-traveler relevance; space reallocated to **'history' and 'chart'** which map to a shipped feature"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 28,
+    "subtitle_len": 29,
+    "keywords_len": 99
+  },
+  "rejected_offlimits": [
+    "forex — explicitly off-limits",
+    "fx — forex-adjacent, off-limits by class",
+    "trading — off-limits",
+    "crypto / bitcoin — off-limits",
+    "transfer / remittance — feature not shipped",
+    "rate tracker — implies push alerts / notifications, feature not shipped"
+  ]
+}

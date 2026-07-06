@@ -1,0 +1,1304 @@
+{
+  "locale": "zh-Hans",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "zh-Hans",
+    "ranked_search_terms": [
+      {
+        "term": "实时换汇·离线·走势图·多货币",
+        "rank": 1,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "waverate：汇率计算器",
+        "rank": 1,
+        "kei": null,
+        "traffic": 5,
+        "difficulty": 0,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "印度卢比",
+        "rank": 4,
+        "kei": 0.31,
+        "traffic": 5,
+        "difficulty": 16,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "出国换汇",
+        "rank": 6,
+        "kei": 0.29,
+        "traffic": 5,
+        "difficulty": 17,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "澳元",
+        "rank": 18,
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 41,
+        "delta": 0,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "港元",
+        "rank": 54,
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 59,
+        "delta": -4,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "日元",
+        "rank": 123,
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "delta": -12,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "英镑",
+        "rank": 156,
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 43,
+        "delta": -3,
+        "source": "sonar_ranked"
+      },
+      {
+        "term": "离线汇率",
+        "rank": 49,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 19,
+        "delta": null,
+        "source": "applyra_tracked"
+      },
+      {
+        "term": "多币种",
+        "rank": 100,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 26,
+        "delta": null,
+        "source": "applyra_tracked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "换算",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 57,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "汇率换算",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 47,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "兑换",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 62,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "旅游",
+        "kei": 0.77,
+        "traffic": 66,
+        "difficulty": 86,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "人民币",
+        "kei": 0.09,
+        "traffic": 5,
+        "difficulty": 56,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "欧元",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 51,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "韩元",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 40,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "币种转换",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 59,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "货币转换",
+        "kei": 0.13,
+        "traffic": 5,
+        "difficulty": 39,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "外币",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "汇率查询",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 46,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "加元",
+        "kei": 0.08,
+        "traffic": 5,
+        "difficulty": 64,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "货币兑换",
+        "kei": 0.12,
+        "traffic": 5,
+        "difficulty": 43,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "美元",
+        "kei": 0.07,
+        "traffic": 5,
+        "difficulty": 69,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "汇率",
+          "货币"
+        ],
+        "candidates": [
+          {
+            "term": "汇率换算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率计算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率即时查",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率换算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率查询",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率转换",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率转换器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率计算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "汇率追踪 & 换算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "汇率",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币转换器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币换算",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币交易平台",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币汇率",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币换算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币计算器",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币转换",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币兑换",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "货币基金",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "货币",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "泰铢",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "泰铢",
+            "difficulty": 39,
+            "traffic": 79,
+            "kei": 2.03,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "新台币",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "新台币",
+            "difficulty": 6,
+            "traffic": 8,
+            "kei": 1.33,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "卢布",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "卢布",
+            "difficulty": 35,
+            "traffic": 11,
+            "kei": 0.31,
+            "kei_level": "low"
+          },
+          {
+            "term": "里拉",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "里拉",
+            "difficulty": 40,
+            "traffic": 10,
+            "kei": 0.25,
+            "kei_level": "low"
+          },
+          {
+            "term": "汇率计算",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "汇率计算",
+            "difficulty": 41,
+            "traffic": 60,
+            "kei": 1.46,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "汇率换算",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "汇率换算",
+            "difficulty": 63,
+            "traffic": 78,
+            "kei": 1.24,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "旅游",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "旅游",
+            "difficulty": 80,
+            "traffic": 96,
+            "kei": 1.2,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "计算器",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "计算器",
+            "difficulty": 87,
+            "traffic": 100,
+            "kei": 1.15,
+            "kei_level": "excellent"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'CN', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "zh-Hans",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate：汇率转换器",
+    "subtitle": "实时汇率·离线·走势图·旅行换汇",
+    "keywords": "换算,计算器,货币换算,币种转换,出国换汇,美元,欧元,日元,英镑,港元,人民币,韩元,外币,多币种,兑换,换汇,日元汇率,澳元,欧元汇率,加元,印度卢比,离线汇率,旅游"
+  },
+  "proposed": {
+    "title": "Waverate：汇率转换器",
+    "subtitle": "实时汇率·离线·走势图·旅行换汇",
+    "keywords": "出国换汇,日元,英镑,港元,多币种,澳元,印度卢比,离线汇率,换算,货币换算,币种转换,美元,欧元,人民币,韩元,外币,兑换,日元汇率,欧元汇率,加元,计算器,泰铢,汇率计算,新台币",
+    "keyword_candidates": [
+      "出国换汇",
+      "日元",
+      "英镑",
+      "港元",
+      "多币种",
+      "澳元",
+      "印度卢比",
+      "离线汇率",
+      "换算",
+      "货币换算",
+      "币种转换",
+      "美元",
+      "欧元",
+      "人民币",
+      "韩元",
+      "外币",
+      "兑换",
+      "换汇",
+      "日元汇率",
+      "欧元汇率",
+      "加元",
+      "计算器",
+      "泰铢",
+      "汇率计算",
+      "新台币"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — ranks #1 for the brand phrase"
+    ],
+    "subtitle": [
+      "kept — '实时换汇·离线·走势图·多货币' legacy phrase ranks #1; current subtitle carries the same shipped props"
+    ],
+    "keywords": [
+      "replaced 1/23 (4%): **旅游** (d80/t96, score ~39 — broad travel; 出国换汇 #6 already owns the travel-FX intent)",
+      "6+2 ranked terms protected: **出国换汇 #6**, **印度卢比 #4**, **澳元 #18**, 港元 #54, 日元 #123, 英镑 #156, plus Applyra-ranked 离线汇率 #49 and 多币种 #100",
+      "added **泰铢** (KEI 2.03, d39/t79), **汇率计算** (1.46, d41/t60), **新台币** (1.33, d6 — near-zero difficulty)",
+      "计算器 kept in test band (56): t100 traffic, calculator ships; re-evaluate next cycle"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 14,
+    "subtitle_len": 16,
+    "keywords_len": 91
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "换算",
+      "计算器",
+      "货币换算",
+      "币种转换",
+      "出国换汇",
+      "美元",
+      "欧元",
+      "日元",
+      "英镑",
+      "港元",
+      "人民币",
+      "韩元",
+      "外币",
+      "多币种",
+      "兑换",
+      "换汇",
+      "日元汇率",
+      "澳元",
+      "欧元汇率",
+      "加元",
+      "印度卢比",
+      "离线汇率",
+      "旅游"
+    ],
+    "protected_keywords": [
+      {
+        "term": "出国换汇",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 6"
+        ],
+        "rank": 6,
+        "kei": 0.29,
+        "traffic": 8,
+        "difficulty": 15,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "日元",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 123"
+        ],
+        "rank": 123,
+        "kei": 0.13,
+        "traffic": 8,
+        "difficulty": 39,
+        "delta": -12,
+        "popularity": null
+      },
+      {
+        "term": "英镑",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 156"
+        ],
+        "rank": 156,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 27,
+        "delta": -3,
+        "popularity": null
+      },
+      {
+        "term": "港元",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 54"
+        ],
+        "rank": 54,
+        "kei": 0.08,
+        "traffic": 8,
+        "difficulty": 26,
+        "delta": -4,
+        "popularity": null
+      },
+      {
+        "term": "多币种",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 100"
+        ],
+        "rank": 100,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 26,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "澳元",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 18"
+        ],
+        "rank": 18,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 32,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "印度卢比",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 4"
+        ],
+        "rank": 4,
+        "kei": 0.31,
+        "traffic": 8,
+        "difficulty": 13,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "离线汇率",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 49"
+        ],
+        "rank": 49,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 19,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "旅游",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.20"
+        ],
+        "rank": null,
+        "kei": 1.2,
+        "traffic": 96,
+        "difficulty": 80,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'CN', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "换算",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 82,
+        "difficulty": 57,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "计算器",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.15,
+        "traffic": 100,
+        "difficulty": 87,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "货币换算",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 82,
+        "difficulty": 44,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "币种转换",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 11,
+        "difficulty": 39,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "出国换汇",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 6,
+        "kei": 0.29,
+        "traffic": 8,
+        "difficulty": 15,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "美元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.07,
+        "traffic": 75,
+        "difficulty": 46,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "欧元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.1,
+        "traffic": 9,
+        "difficulty": 43,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "日元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 123,
+        "kei": 0.13,
+        "traffic": 8,
+        "difficulty": 39,
+        "delta": -12,
+        "popularity": null
+      },
+      {
+        "term": "英镑",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 156,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 27,
+        "delta": -3,
+        "popularity": null
+      },
+      {
+        "term": "港元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 54,
+        "kei": 0.08,
+        "traffic": 8,
+        "difficulty": 26,
+        "delta": -4,
+        "popularity": null
+      },
+      {
+        "term": "人民币",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.09,
+        "traffic": 96,
+        "difficulty": 55,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "韩元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.12,
+        "traffic": 9,
+        "difficulty": 37,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "外币",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.15,
+        "traffic": 72,
+        "difficulty": 34,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "多币种",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 100,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 26,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "兑换",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 83,
+        "difficulty": 51,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "换汇",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 82,
+        "difficulty": 28,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "日元汇率",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 82,
+        "difficulty": 30,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "澳元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 18,
+        "kei": 0.12,
+        "traffic": 8,
+        "difficulty": 32,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "欧元汇率",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 85,
+        "difficulty": 27,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "加元",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.08,
+        "traffic": 9,
+        "difficulty": 31,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "印度卢比",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 4,
+        "kei": 0.31,
+        "traffic": 8,
+        "difficulty": 13,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "离线汇率",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 49,
+        "kei": null,
+        "traffic": 8,
+        "difficulty": 19,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "旅游",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.2,
+        "traffic": 96,
+        "difficulty": 80,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "泰铢",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "汇率计算",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "新台币",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'CN', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

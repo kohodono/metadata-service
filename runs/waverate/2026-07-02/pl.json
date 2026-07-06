@@ -1,0 +1,645 @@
+{
+  "locale": "pl",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "pl",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "przelicznik",
+          "kurs",
+          "waluty"
+        ],
+        "candidates": [
+          {
+            "term": "przelicznik walut",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "przelicznik",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "przelicznik kalorii",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "przelicznik",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "przelicznik jednostek",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "przelicznik",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "przelicznik",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "przelicznik",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "przelicznik walutowy",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "przelicznik",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursy walut",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs na prawo jazdy",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs walut",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs zlota",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursi.ge",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs kpp",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs angielskiego",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs prawa jazdy",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursy",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursy walut online",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "waluty",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "waluty",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "przelicznik walut",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "przelicznik walut",
+            "difficulty": 56,
+            "traffic": 50,
+            "kei": 0.89,
+            "kei_level": "good"
+          },
+          {
+            "term": "kurs walut",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs walut",
+            "difficulty": 41,
+            "traffic": 52,
+            "kei": 1.27,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kalkulator walut",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kalkulator walut",
+            "difficulty": 25,
+            "traffic": 37,
+            "kei": 1.48,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "waluty",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "waluty",
+            "difficulty": 34,
+            "traffic": 52,
+            "kei": 1.53,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kursy walut",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kursy walut",
+            "difficulty": 40,
+            "traffic": 65,
+            "kei": 1.63,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "dolar",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "dolar",
+            "difficulty": 43,
+            "traffic": 48,
+            "kei": 1.12,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "euro",
+            "difficulty": 57,
+            "traffic": 100,
+            "kei": 1.75,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "funt",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "funt",
+            "difficulty": 29,
+            "traffic": 84,
+            "kei": 2.9,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "frank",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "frank",
+            "difficulty": 39,
+            "traffic": 84,
+            "kei": 2.15,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kantor",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kantor",
+            "difficulty": 42,
+            "traffic": 72,
+            "kei": 1.71,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kurs euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs euro",
+            "difficulty": 17,
+            "traffic": 8,
+            "kei": 0.47,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "przelicznik",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "przelicznik",
+            "difficulty": 55,
+            "traffic": 48,
+            "kei": 0.87,
+            "kei_level": "good"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'PL', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "pl",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: Kursy Walut",
+    "subtitle": "Przelicznik, wykresy, offline",
+    "keywords": "kalkulator,euro,dolar,funt,frank,usd,eur,korona,jen,wymiana,historia,pieniadze,kurs,wykres,waluta",
+    "keyword_candidates": [
+      "kalkulator",
+      "euro",
+      "dolar",
+      "funt",
+      "frank",
+      "usd",
+      "eur",
+      "korona",
+      "jen",
+      "wymiana",
+      "historia",
+      "pieniadze",
+      "kurs",
+      "wykres",
+      "waluta"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — 'kursy walut' KEI 1.63 (d40/t65) beats 'kurs walut' 1.27 and 'przelicznik walut' 0.89; 21/30"
+    ],
+    "subtitle": [
+      "przelicznik (converter head, d56/t50) + wykresy (charts) + offline — all shipped; 29/30"
+    ],
+    "keywords": [
+      "**funt** KEI 2.9 (d29/t84) and **frank** 2.15 (d39/t84) are the standout PL opportunities",
+      "kalkulator walut measured KEI 1.48 — 'kalkulator' keyword + title 'walut' form the phrase",
+      "euro 1.75 (t100), dolar 1.12; korona/jen/rubel/lira follow the exotic-currency playbook",
+      "kantor rejected (off-limits: implies a physical exchange office service the app is not)",
+      "[intent-rebalance 2026-07-02, applyra-verified] +wymiana ('wymiana walut' d12 — cheap win via title 'Walut'), +historia (KEI 1.69), +pieniadze (d54/t58, KEI 1.07) — field 62→89 chars",
+      "[intent-rebalance 2026-07-02, applyra-verified] przelicznik NOT duplicated — subtitle owns it (§3.3); korona KEI 3.26 excellent — kept; 'kurs dolara' (KEI 1.6) rides title 'Kursy' + field 'dolar'",
+      "[final-polish 2026-07-02, applyra-verified] +wykres (d29/t82 KEI 2.83), +waluta (d35/t61 KEI 1.74), +kurs (d54/t60 KEI 1.11) — all inflected variants distinct from title 'Kursy Walut' / subtitle 'wykresy' as exact tokens, enabling exact matches 'kurs dolara', 'wykres kursu', 'waluta'; −rubel (t8), −lira (untested, overload)",
+      "[final-polish 2026-07-02, applyra-verified] przelicznik NOT duplicated — exact subtitle token; doc's 'strategically important to repeat' declined: Apple guidance — repeated tokens are wasted characters; offline NOT added — exact subtitle token"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 21,
+    "subtitle_len": 29,
+    "keywords_len": 97
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'PL', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "kalkulator",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "dolar",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "funt",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "frank",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "korona",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "jen",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "wymiana",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "historia",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "pieniadze",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "kurs",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "wykres",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "waluta",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'PL', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": [
+    "kantor — implies physical currency-exchange service"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "locale": "ja",
+  "current": {
+    "name": "Waverate: 為替レート・通貨換算",
+    "subtitle": "ライブ為替・オフライン・両替・履歴",
+    "keywords": "計算,ドル,円,ユーロ,usd,eur,外貨,チャート,外貨換算,通貨コンバータ,リアルタイム,為替換算,ポンド,元,ドル円,ユーロ円,海外旅行,旅行,グラフ,為替計算"
+  },
+  "proposed": {
+    "title": "Waverate: 為替レート・両替",
+    "subtitle": "通貨換算・チャート・オフライン対応",
+    "keywords": "外貨,計算機,計算,グラフ,リアルタイム,履歴,海外旅行,旅行,ドル円,ユーロ円,コンバータ,ドル,円,ユーロ,ポンド,元,usd,eur",
+    "keyword_candidates": [
+      "外貨",
+      "計算機",
+      "計算",
+      "グラフ",
+      "リアルタイム",
+      "履歴",
+      "海外旅行",
+      "旅行",
+      "ドル円",
+      "ユーロ円",
+      "コンバータ",
+      "ドル",
+      "円",
+      "ユーロ",
+      "ポンド",
+      "元",
+      "usd",
+      "eur"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "**為替レート** anchors the title: traffic **100**, difficulty 40, KEI 2.5 — undisputed #1 head term in JP",
+      "**両替** replaces 通貨換算 in slot 2: traffic **96** (vs 74) and best KEI **2.67** of all terms inspected",
+      "18 chars — efficient; leaves zero wasted space and no word overlap with subtitle"
+    ],
+    "subtitle": [
+      "**通貨換算** rescued from title (traffic 74, difficulty 33) — still indexed prominently in a title-level field",
+      "**チャート** directly maps to 'rate history charts' SHIP feature AND matches autocomplete hit '為替チャート'; removes the old subtitle's duplicate 為替 word",
+      "**オフライン対応** surfaces the offline-mode SHIP feature; 'ライブ為替' in old subtitle was wasting the 為替 word already owned by the title"
+    ],
+    "keywords": [
+      "**外貨** (rank 1): lowest-difficulty path — difficulty **27** — Apple combines it with 換算 already in subtitle to index 外貨換算 (KEI 2.44) without spending a full phrase slot",
+      "**計算機** (rank 2): autocomplete confirmed '為替計算機' as a real user query; Apple combines it with 為替 from title → phrase indexed at near-zero extra cost",
+      "**計算** (rank 3): unlocks '為替計算' and '外貨計算' (both in autocomplete) via cross-field combination; グラフ is a synonym for チャート in subtitle — adding both covers chart-seeking users using either word",
+      "**Currency codes + pairs** (ドル円, ユーロ円, ドル, 円, ユーロ, ポンド, 元, usd, eur) retained at lower priority — long-tail but honest to customizable currency list SHIP feature; 海外旅行 kept despite difficulty 52 because traffic 78 is real and travel is the primary use-case context"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 18,
+    "subtitle_len": 17,
+    "keywords_len": 69
+  },
+  "rejected_offlimits": [
+    "為替アラート — appeared in autocomplete but app has no push alerts (OFF-LIMITS)",
+    "仮想通貨 / ビットコイン — crypto class, OFF-LIMITS",
+    "FX / 外国為替取引 — forex/trading class, OFF-LIMITS",
+    "送金 — money transfer/remittance, OFF-LIMITS"
+  ]
+}

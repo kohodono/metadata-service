@@ -1,0 +1,73 @@
+{
+  "locale": "de-DE",
+  "current": {
+    "name": "Waverate: Währungsrechner",
+    "subtitle": "Kurse live, offline & Reisen",
+    "keywords": "euro,dollar,yen,jpy,verlauf,diagramm,preise,umrechnen,ausland,gbp,franken,wechselkurs,rubel,yuan"
+  },
+  "proposed": {
+    "title": "Waverate: Währungsrechner",
+    "subtitle": "Umrechner, Verlauf & offline",
+    "keywords": "währungsumrechner,devisenrechner,wechselkurs,euro,dollar,diagramm,ausland,reise,franken,pfund,yen",
+    "keyword_candidates": [
+      "währungsumrechner",
+      "umrechnen",
+      "devisenrechner",
+      "wechselkurs",
+      "euro",
+      "dollar",
+      "diagramm",
+      "ausland",
+      "reise",
+      "franken",
+      "pfund",
+      "yen",
+      "yuan",
+      "rubel",
+      "preise",
+      "gbp",
+      "jpy",
+      "kurs"
+    ],
+    "dropped_overflow": [
+      "yuan",
+      "rubel",
+      "preise",
+      "gbp",
+      "jpy",
+      "kurs"
+    ]
+  },
+  "reasoning": {
+    "title": [
+      "**währungsrechner** is the top German head term: traffic=**100**, KEI=**1.47** (excellent) — no other inspected term comes close on raw reach",
+      "Difficulty=**68** is high but already paid for: it is the current live title, so ranking equity is inherited, not rebuilt from zero",
+      "Brand prefix 'Waverate' retained for brand-name search continuity; the 25-char total leaves room within the 30-char limit"
+    ],
+    "subtitle": [
+      "**umrechner** is the highest-KEI term inspected (KEI=**1.59**, traffic=**92**, difficulty=**58**) — too valuable to bury in the keyword field",
+      "Subtitle carries higher index weight than the keyword field; moving it here unlocks that signal without overlapping the title stem 'Währungsrechner'",
+      "**verlauf** (rate history charts ✓) and **offline** (offline mode ✓) add two more feature-honest concepts — zero wasted chars, all three ideas absent from the title",
+      "Drops 'Reisen' from subtitle (moves to keyword field as 'reise') to make room for the stronger 'Umrechner' head term"
+    ],
+    "keywords": [
+      "**währungsumrechner** leads: KEI=**1.40** excellent, difficulty=**47** — **21 pts easier** than the title term, strong second head-term slot not covered by title or subtitle",
+      "**devisenrechner** is the stealth pick: difficulty=**21** (lowest of all inspected terms), KEI=**1.19** excellent — minimal competition for a still-indexed query",
+      "**umrechnen** (verb 'to convert') complements subtitle noun 'Umrechner' — different query form, Apple indexes them separately, catches action-intent searches",
+      "Currency names (euro, dollar, yen, franken, yuan, rubel, pfund) cover direct currency-pair searches and are all feature-honest; codes (gbp, jpy) kept at tail for code-search coverage"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 25,
+    "subtitle_len": 28,
+    "keywords_len": 97
+  },
+  "rejected_offlimits": [
+    "kostenlos — app has a premium/subscription tier; claiming 'free' would be misleading",
+    "widget — not present in the SHIPS list",
+    "bitcoin / kryptowährung — OFF-LIMITS (crypto class)",
+    "forex / trading — OFF-LIMITS"
+  ]
+}

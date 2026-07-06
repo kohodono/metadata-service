@@ -1,0 +1,720 @@
+{
+  "locale": "id",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "id",
+    "ranked_search_terms": [],
+    "tracked_terms": [],
+    "discovery": [
+      {
+        "seeds": [
+          "kurs",
+          "konversi",
+          "mata uang"
+        ],
+        "candidates": [
+          {
+            "term": "kurs. semua mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "calculator kurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursus bahasa inggris",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kalkulator kurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "fi kurs",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursor",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursus mobil",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "ayat kursi",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kursus estetika dan kecantikan",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "kurs",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi jpg",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi video",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi pdf",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi foto",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi satuan",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi pdf ke word",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "konversi",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs. semua mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "mata uang",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kalkulator mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "mata uang",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konversi mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "mata uang",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "mata uang",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "converter mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "mata uang",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "konverter mata uang",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "mata uang",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "kurs",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs",
+            "difficulty": 32,
+            "traffic": 45,
+            "kei": 1.41,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kurs dolar",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs dolar",
+            "difficulty": 27,
+            "traffic": 8,
+            "kei": 0.3,
+            "kei_level": "low"
+          },
+          {
+            "term": "konversi mata uang",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "konversi mata uang",
+            "difficulty": 37,
+            "traffic": 50,
+            "kei": 1.35,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kalkulator kurs",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kalkulator kurs",
+            "difficulty": 29,
+            "traffic": 8,
+            "kei": 0.28,
+            "kei_level": "low"
+          },
+          {
+            "term": "mata uang",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "mata uang",
+            "difficulty": 57,
+            "traffic": 37,
+            "kei": 0.65,
+            "kei_level": "good"
+          },
+          {
+            "term": "tukar uang",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "tukar uang",
+            "difficulty": 26,
+            "traffic": 8,
+            "kei": 0.31,
+            "kei_level": "low"
+          },
+          {
+            "term": "kurs rupiah",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs rupiah",
+            "difficulty": 29,
+            "traffic": 10,
+            "kei": 0.34,
+            "kei_level": "low"
+          },
+          {
+            "term": "kurs hari ini",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs hari ini",
+            "difficulty": 5,
+            "traffic": 8,
+            "kei": 1.6,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "dolar",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "dolar",
+            "difficulty": 47,
+            "traffic": 73,
+            "kei": 1.55,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "kurs euro",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "kurs euro",
+            "difficulty": 13,
+            "traffic": 8,
+            "kei": 0.62,
+            "kei_level": "good"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'ID', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "id",
+  "is_initial_metadata": true,
+  "current": {
+    "name": null,
+    "subtitle": null,
+    "keywords": null
+  },
+  "proposed": {
+    "title": "Waverate: Kurs Mata Uang",
+    "subtitle": "Konversi, kalkulator & grafik",
+    "keywords": "dolar,euro,rupiah,usd,eur,valas,yen,won,ringgit,baht,hari,ini,riwayat,tukar,harga,konverter",
+    "keyword_candidates": [
+      "dolar",
+      "euro",
+      "rupiah",
+      "usd",
+      "eur",
+      "valas",
+      "yen",
+      "won",
+      "ringgit",
+      "baht",
+      "hari",
+      "ini",
+      "riwayat",
+      "tukar",
+      "harga",
+      "konverter"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "initial metadata — kurs KEI 1.41 (d32/t45) + mata uang: the two ID category heads in one honest title; 24/30"
+    ],
+    "subtitle": [
+      "konversi mata uang measured 1.35 — subtitle konversi + title mata uang form it; kalkulator & grafik are shipped; 29/30"
+    ],
+    "keywords": [
+      "**dolar** KEI 1.55 (d47/t73) top single; rupiah/ringgit/baht/won/yen regional currencies",
+      "**hari**+**ini** — 'kurs hari ini' measured KEI 1.6 (d5!) — title's kurs + these two words form the phrase",
+      "valas (foreign exchange) covers the FX-category synonym",
+      "[intent-rebalance 2026-07-02, applyra-verified] +riwayat (KEI 1.84), +harga (d49/t84, KEI 1.71), +konverter (KEI 1.16), +tukar ('tukar uang' rides title 'Uang') — field 61→91 chars",
+      "[intent-rebalance 2026-07-02, applyra-verified] 'kurs hari ini' (KEI 1.6) already covered: title 'Kurs' + field 'hari,ini'; asing t9 low — skipped despite doc; won KEI 2.56 kept"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 24,
+    "subtitle_len": 29,
+    "keywords_len": 91
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [],
+    "protected_keywords": [],
+    "removed_current": [],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'ID', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar performance unavailable: GET /apps/6cca2f7f-5fcb-4163-8a8f-d8cce32bbcf8/rankings -> 402: {\"error\":{\"code\":\"insufficient_credits\",\"message\":\"Daily plan limit (150) reached and credit balance (0) is below this call's cost (1). Top up at /settings/credits or wait for the daily reset. Trials ",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-03",
+    "earliest_check_on": "2026-07-10",
+    "recommended_check_on": "2026-07-17",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "dolar",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "euro",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "rupiah",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "valas",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yen",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "won",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ringgit",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "baht",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "hari",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "ini",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "riwayat",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "tukar",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "harga",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "konverter",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures unavailable: GET /aso {'products': '338539449760', 'countries': 'ID', 'start_date': '2026-06-20', 'end_date': '2026-07-03', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

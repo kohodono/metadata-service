@@ -1,0 +1,941 @@
+{
+  "locale": "es-ES",
+  "status": "valid",
+  "lifecycle": {
+    "stage": "proposed",
+    "applied_to_app_store": true,
+    "measurement_eligible": false,
+    "applied_at": "2026-07-04T13:01:07+00:00"
+  },
+  "asc_source": {
+    "kind": "app_store_connect_metadata",
+    "version": "1.1.1",
+    "version_id": "f4fe8c4c-d00c-411b-b9b3-489a2ccee2b0",
+    "version_state": "READY_FOR_SALE",
+    "fetched_at": "2026-07-02T05:51:50.431707+00:00"
+  },
+  "research_sources": {
+    "locale": "es-ES",
+    "ranked_search_terms": [
+      {
+        "term": "cotizacion",
+        "rank": 126,
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 34,
+        "delta": 0,
+        "source": "sonar_ranked"
+      }
+    ],
+    "tracked_terms": [
+      {
+        "term": "divisas",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 48,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "waverate: tipo de cambio",
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "calculadora",
+        "kei": 1.24,
+        "traffic": 62,
+        "difficulty": 50,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "historial",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 46,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "convertidor de moneda offline",
+        "kei": 0.17,
+        "traffic": 5,
+        "difficulty": 30,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "conversor",
+        "kei": 0.15,
+        "traffic": 5,
+        "difficulty": 33,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "personalizar",
+        "kei": 0.1,
+        "traffic": 5,
+        "difficulty": 50,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "grafico",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 46,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "usd",
+        "kei": 0.11,
+        "traffic": 5,
+        "difficulty": 44,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "sin conexion",
+        "kei": 0.76,
+        "traffic": 53,
+        "difficulty": 70,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "tasa",
+        "kei": 0.28,
+        "traffic": 5,
+        "difficulty": 18,
+        "source": "sonar_tracked"
+      },
+      {
+        "term": "viaje",
+        "kei": 0.06,
+        "traffic": 5,
+        "difficulty": 79,
+        "source": "sonar_tracked"
+      }
+    ],
+    "discovery": [
+      {
+        "seeds": [
+          "cambio",
+          "divisas"
+        ],
+        "candidates": [
+          {
+            "term": "cambio moneda",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio de monedas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio de voz",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio cromos",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio divisa",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio de pelo",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio de look cabello virtual peluquería editor",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio fisico",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio color pelo",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "cambio",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "conversor divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "calculadora divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertidor divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "cambio de divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "calculadora: conversor divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "conversor de divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertidor de divisas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "divisas, conversor de monedas",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "divisas san jorge",
+            "sources": [
+              "autocomplete"
+            ],
+            "seed": "divisas",
+            "difficulty": null,
+            "traffic": null,
+            "kei": null,
+            "kei_level": null
+          },
+          {
+            "term": "convertidor",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "convertidor",
+            "difficulty": 57,
+            "traffic": 55,
+            "kei": 0.96,
+            "kei_level": "good"
+          },
+          {
+            "term": "franco",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "franco",
+            "difficulty": 39,
+            "traffic": 8,
+            "kei": 0.21,
+            "kei_level": "low"
+          },
+          {
+            "term": "rublo",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "rublo",
+            "difficulty": 10,
+            "traffic": 8,
+            "kei": 0.8,
+            "kei_level": "good"
+          },
+          {
+            "term": "sol",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "sol",
+            "difficulty": 57,
+            "traffic": 96,
+            "kei": 1.68,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "rupia",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "rupia",
+            "difficulty": 20,
+            "traffic": 8,
+            "kei": 0.4,
+            "kei_level": "moderate"
+          },
+          {
+            "term": "lira",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "lira",
+            "difficulty": 39,
+            "traffic": 58,
+            "kei": 1.49,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "viaje",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "viaje",
+            "difficulty": 74,
+            "traffic": 79,
+            "kei": 1.07,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "real",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "real",
+            "difficulty": 70,
+            "traffic": 96,
+            "kei": 1.37,
+            "kei_level": "excellent"
+          },
+          {
+            "term": "peso",
+            "sources": [
+              "inspect"
+            ],
+            "seed": "peso",
+            "difficulty": 66,
+            "traffic": 70,
+            "kei": 1.06,
+            "kei_level": "excellent"
+          }
+        ],
+        "source_errors": []
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'ES', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "repair": {
+    "attempted": false,
+    "original_issues": []
+  },
+  "declared_locale": "es-ES",
+  "is_initial_metadata": false,
+  "current": {
+    "name": "Waverate: Conversor de divisas",
+    "subtitle": "Cambio en vivo y modo offline",
+    "keywords": "moneda,usd,eur,peso,dolar,historial,grafico,calculadora,cotizacion,libra,yuan,tasa,viaje,real,yen"
+  },
+  "proposed": {
+    "title": "Waverate: Conversor de divisas",
+    "subtitle": "Cambio en vivo y modo offline",
+    "keywords": "cotizacion,moneda,usd,eur,dolar,historial,grafico,calculadora,libra,yuan,tasa,yen,lira,convertidor",
+    "keyword_candidates": [
+      "cotizacion",
+      "moneda",
+      "usd",
+      "eur",
+      "dolar",
+      "historial",
+      "grafico",
+      "calculadora",
+      "libra",
+      "yuan",
+      "tasa",
+      "yen",
+      "lira",
+      "convertidor"
+    ],
+    "dropped_overflow": [],
+    "description": null
+  },
+  "reasoning": {
+    "title": [
+      "kept — category head; conversor/divisas index from title"
+    ],
+    "subtitle": [
+      "kept — cambio + live/offline props"
+    ],
+    "keywords": [
+      "replaced 3/15 (20%): **viaje** (d74, score ~30), **real** (d70 — 'real' traffic in ES is Real-Madrid noise, relevance 1-2), **peso** (d66, weak local intent in Spain) — all unranked with measured KEI",
+      "added **lira** (KEI 1.49, d39/t58) and **convertidor** (0.96, distinct stem from title's 'conversor')",
+      "**cotizacion** protected (ranked #126, climbing); yuan d16/t96 is the field's best keep",
+      "sol (KEI 1.68) rejected: traffic is sun/weather noise, install intent for currency ~1"
+    ],
+    "description": []
+  },
+  "description_meta": null,
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "hard_blockers": [],
+    "review_required": [],
+    "warnings": [],
+    "title_len": 30,
+    "subtitle_len": 29,
+    "keywords_len": 98
+  },
+  "protection": {
+    "review_required": false,
+    "current_keywords": [
+      "moneda",
+      "usd",
+      "eur",
+      "peso",
+      "dolar",
+      "historial",
+      "grafico",
+      "calculadora",
+      "cotizacion",
+      "libra",
+      "yuan",
+      "tasa",
+      "viaje",
+      "real",
+      "yen"
+    ],
+    "protected_keywords": [
+      {
+        "term": "cotizacion",
+        "protected": true,
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "ranked keyword, best rank 126"
+        ],
+        "rank": 126,
+        "kei": 0.15,
+        "traffic": 78,
+        "difficulty": 34,
+        "delta": 0,
+        "popularity": null
+      }
+    ],
+    "removed_current": [
+      {
+        "term": "peso",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.06"
+        ],
+        "rank": null,
+        "kei": 1.06,
+        "traffic": 70,
+        "difficulty": 66,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "viaje",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.07"
+        ],
+        "rank": null,
+        "kei": 1.07,
+        "traffic": 79,
+        "difficulty": 74,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "real",
+        "protected": false,
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "reasons": [
+          "unranked opportunity KEI 1.37"
+        ],
+        "rank": null,
+        "kei": 1.37,
+        "traffic": 96,
+        "difficulty": 70,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "removed_protected": [],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'ES', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "measurement": {
+    "captured_on": "2026-07-02",
+    "earliest_check_on": "2026-07-09",
+    "recommended_check_on": "2026-07-16",
+    "observation_days": 14,
+    "primary_metrics": [
+      "rank_delta",
+      "visibility_delta"
+    ],
+    "secondary_metrics": [
+      "impressions",
+      "product_page_views",
+      "downloads",
+      "installs",
+      "product_page_conversion"
+    ],
+    "terms": [
+      {
+        "term": "moneda",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 50,
+        "difficulty": 56,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "usd",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 96,
+        "difficulty": 44,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "eur",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 100,
+        "difficulty": 55,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "peso",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.06,
+        "traffic": 70,
+        "difficulty": 66,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "dolar",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 78,
+        "difficulty": 51,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "historial",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 42,
+        "difficulty": 37,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "grafico",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.11,
+        "traffic": 10,
+        "difficulty": 46,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "calculadora",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.24,
+        "traffic": 84,
+        "difficulty": 50,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "cotizacion",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_ranked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": 126,
+        "kei": 0.15,
+        "traffic": 78,
+        "difficulty": 34,
+        "delta": 0,
+        "popularity": null
+      },
+      {
+        "term": "libra",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 73,
+        "difficulty": 41,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yuan",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 96,
+        "difficulty": 16,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "tasa",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 0.28,
+        "traffic": 84,
+        "difficulty": 18,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "viaje",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked",
+          "sonar_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.07,
+        "traffic": 79,
+        "difficulty": 74,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "real",
+        "role": "removed",
+        "retained": false,
+        "sources": [
+          "applyra_inspect",
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": 1.37,
+        "traffic": 96,
+        "difficulty": 70,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "yen",
+        "role": "retained",
+        "retained": true,
+        "sources": [
+          "applyra_tracked"
+        ],
+        "scopes": [
+          "locale_exact"
+        ],
+        "rank": null,
+        "kei": null,
+        "traffic": 96,
+        "difficulty": 63,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "lira",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      },
+      {
+        "term": "convertidor",
+        "role": "added",
+        "retained": true,
+        "sources": [],
+        "scopes": [],
+        "rank": null,
+        "kei": null,
+        "traffic": null,
+        "difficulty": null,
+        "delta": null,
+        "popularity": null
+      }
+    ],
+    "source_errors": [
+      "appfigures_ranked unavailable: GET /aso {'products': '338539449760', 'countries': 'ES', 'start_date': '2026-06-19', 'end_date': '2026-07-02', 'group_by': 'keyword'} -> 400\n{\r\n  \"status\": 400,\r\n  \"message\": \"Granularity not allowed for account\",\r\n  \"error_description\": \"Granularity not allowed for account\",\r\n  \"additional\": \"bad-request\",\r\n  \"reference\": \"\",\r\n  \"error_type\": \"bad-request\",\r\n  \"error\": \"bad-request\"\r\n}",
+      "sonar competitor scan unavailable: daily plan limit (150) reached after rank collection; competitor peek skipped this run"
+    ]
+  },
+  "audit": null,
+  "rejected_offlimits": []
+}

@@ -1,0 +1,72 @@
+{
+  "locale": "ko",
+  "current": {
+    "name": "Waverate: 환율 계산기",
+    "subtitle": "실시간 환율·오프라인·차트·여행",
+    "keywords": "환전,달러,유로,엔화,파운드,위안,해외,해외결제,외화,원달러,달러원,usd,eur,jpy,외환,여행,환전수수료,환율계산,호주달러,캐나다달러"
+  },
+  "proposed": {
+    "title": "Waverate: 환율 계산기",
+    "subtitle": "실시간 통화 변환기·오프라인·차트",
+    "keywords": "환전,외환,해외결제,환전수수료,달러,유로,엔화,파운드,위안,외화,원달러,여행,해외직구,usd,eur,jpy,gbp,호주달러,캐나다달러,원화,cny,krw,chf,스위스프랑",
+    "keyword_candidates": [
+      "환전",
+      "외환",
+      "해외결제",
+      "환전수수료",
+      "달러",
+      "유로",
+      "엔화",
+      "파운드",
+      "위안",
+      "외화",
+      "원달러",
+      "여행",
+      "해외직구",
+      "usd",
+      "eur",
+      "jpy",
+      "gbp",
+      "호주달러",
+      "캐나다달러",
+      "원화",
+      "cny",
+      "krw",
+      "chf",
+      "스위스프랑"
+    ],
+    "dropped_overflow": []
+  },
+  "reasoning": {
+    "title": [
+      "**환율** scores traffic **99**/100 — the highest-volume term in this locale; the title anchors it at maximum index weight",
+      "**환율 계산기** has difficulty **23**, KEI **2.96** (excellent) — low competition against strong demand",
+      "Keeping the current framing avoids disrupting any accumulated ranking equity on the top head term"
+    ],
+    "subtitle": [
+      "**통화 변환기** is the best KEI term found: traffic **84**, difficulty **23**, KEI **3.65** — beats both 환율 계산기 and 환전 on opportunity score",
+      "**실시간** (real-time) differentiates against static or offline-only calculators; adds a unique indexable word not in the title",
+      "**오프라인·차트** surface two distinct shipped features in 18 chars, with zero word overlap vs the title"
+    ],
+    "keywords": [
+      "**환전** (traffic 81, KEI 2.53 excellent) leads the list — highest-value unique term not covered by title or subtitle",
+      "**해외직구** added: overseas direct purchase is one of the top Korean App Store intents, and a currency calculator is honest to that use case",
+      "Dropped **해외** (subsumed by 해외결제), **달러원** (near-duplicate of 원달러), **환율계산** (환율 already in title, 계산기 already in title — double-redundant)",
+      "Added **gbp, cny, krw, chf, 스위스프랑** to expand currency breadth; field totals **96 chars** across 24 terms, leaving headroom for downstream dedup"
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "issues": [],
+    "title_len": 16,
+    "subtitle_len": 18,
+    "keywords_len": 95
+  },
+  "rejected_offlimits": [
+    "환율 위젯 — widget not a shipped feature",
+    "환율 알림 / 환율알리미 — push notifications explicitly off-limits",
+    "환율 가계부 — household expense tracker, not shipped",
+    "환율플러스 — competitor app name, not a feature term",
+    "여행 환전 — traffic only 8, KEI 0.38 (low); not worth a slot over higher-volume terms"
+  ]
+}
