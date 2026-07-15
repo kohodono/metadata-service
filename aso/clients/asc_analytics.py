@@ -92,7 +92,11 @@ def collect_asc_analytics_snapshot(
     app_id: str,
     *,
     window_days: int = 14,
-    max_segments: int = 30,
+    # ASC splits each daily "Discovery and Engagement" instance across dozens of
+    # segments (by source type, page type, device, …). A low cap silently drops
+    # segments and undercounts impressions/page views by an order of magnitude
+    # (observed 89 vs 1587 impressions at cap 5 vs 500), so keep this generous.
+    max_segments: int = 500,
     ensure_report_request: bool = False,
     report_request_access_type: str = "BOTH",
 ) -> ASCAnalyticsSnapshot:

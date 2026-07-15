@@ -66,7 +66,7 @@ def main() -> None:
         choices=["ONGOING", "ONE_TIME_SNAPSHOT"],
         help="ASC report request access type for --init",
     )
-    p_analytics.add_argument("--max-segments", type=int, default=5, help="segment download cap for this check")
+    p_analytics.add_argument("--max-segments", type=int, default=500, help="segment download cap (ASC splits impressions across many segments; low caps undercount)")
 
     p_web = sub.add_parser("web", help="launch the local web UI")
     p_web.add_argument("--port", type=int, default=8765)
